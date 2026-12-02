@@ -409,6 +409,48 @@
       "admin": "Admin key",
       "adminNote": "whoever holds it can point the proxy at new rules"
     },
+    "demo": {
+      "tabs": { "redeploy": "Immutable redeploy", "proxy": "Upgradeable proxy" },
+      "tabNotes": { "redeploy": "what immutability forces", "proxy": "what the proxy pattern changes" },
+      "reset": "Reset",
+      "users": "1,240 users",
+      "funds": "3,500 ETH",
+      "noUsers": "0 users",
+      "noFunds": "0 ETH",
+      "redeploy": {
+        "intro": "A bug is found in v1. Deployed code cannot be edited, so the only fix is a new contract.",
+        "deploy": "Deploy the fix as v2",
+        "v1": "Contract v1",
+        "v2": "Contract v2",
+        "slot": "v2 is not deployed yet",
+        "live": "live",
+        "old": "old · still on-chain",
+        "fresh": "new · starts empty",
+        "stop": "stop using",
+        "switch": "everyone must switch",
+        "outcomes": [
+          { "title": "A different address", "desc": "v2 is a separate contract. Nothing on-chain links it to v1." },
+          { "title": "The old state stays behind", "desc": "v1 still exists with every user, balance and record. v2 starts at zero." },
+          { "title": "Every user must move", "desc": "Wallets, apps and partners all have to be told to switch to the new address." }
+        ]
+      },
+      "proxy": {
+        "whoLabel": "Who authorises the upgrade?",
+        "options": [
+          { "label": "Admin key", "rule": "1 signature", "note": "One key decides. Fast, but a single point of failure: whoever steals or misuses it changes the rules at once." },
+          { "label": "Multisig", "rule": "3 of 5 signatures", "note": "Several signers must agree. No single person can upgrade, but you still trust a small group." },
+          { "label": "DAO vote", "rule": "token-holder vote + timelock", "note": "Token holders decide in the open. The most decentralised and the slowest; votes can be bought or borrowed (Beanstalk)." }
+        ],
+        "upgrade": "Upgrade to Logic v2",
+        "approving": "Collecting approval…",
+        "active": "in use",
+        "standby": "deployed, not in use",
+        "retired": "no longer used",
+        "same": "unchanged",
+        "hint": "Pick who authorises the upgrade, then run it.",
+        "result": "Same address, same data, new behaviour. No user had to move."
+      }
+    },
     "points": [
       { "title": "What it is", "desc": "A proxy is a fixed front door that forwards calls to a separate logic contract. The admin key is the permission to change which logic the door points to." },
       { "title": "Why it exists", "desc": "Deployed code cannot be patched. Teams add a proxy so they can fix bugs and ship features without asking every user to move." },

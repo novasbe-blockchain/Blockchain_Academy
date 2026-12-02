@@ -417,16 +417,6 @@ function SFTile({ item, Icon, okLabel, koLabel, small = false }: { item: SFItem;
   );
 }
 
-// Legend row for the tile slides, so the ✓ / ✗ blocks are named once instead of on every tile.
-function SFLegend({ okLabel, koLabel }: { okLabel: string; koLabel: string }) {
-  return (
-    <div className="shrink-0 flex items-center gap-6 mt-3">
-      <SFLabel ok>{okLabel}</SFLabel>
-      <SFLabel ok={false}>{koLabel}</SFLabel>
-    </div>
-  );
-}
-
 // Illustrative J-curve: both paths pay the upfront cost; they split on whether the network gets used.
 function CostCurve({ labels }: { labels: { title: string; build: string; launch: string; breakeven: string; time: string; ok: string; ko: string } }) {
   return (
@@ -870,12 +860,8 @@ export function SC_Section4() {
         {/* ═══════ PILLAR 2 — TECHNICAL INFRASTRUCTURE ═══════ */}
         <div id="s4-adoption-tech" className="h-full flex flex-col p-6 lg:p-10">
           <SlideHead kicker={t('adoptionTech.kicker')} heading={t('adoptionTech.heading')} subtitle={t('adoptionTech.subtitle')} />
-          <SFLegend okLabel={okLabel} koLabel={koLabel} />
-          <div className="flex-1 min-h-0 grid grid-cols-3 grid-rows-2 gap-3 mt-3">
-            {techItems.map((item, i) => (
-              <SFTile key={item.title} item={item} Icon={TECH_ICONS[i]} okLabel={okLabel} koLabel={koLabel} small={longest(techItems) > 78} />
-            ))}
-          </div>
+          <VersusRows dense items={techItems} icons={TECH_ICONS} okLabel={okLabel} koLabel={koLabel} />
+          <NoteBand color={FAIL} label={t('sf.caseLabel')}>{' '}{pillars[1].caseName}: {pillars[1].caseNote}.</NoteBand>
           <KeyPointBar text={t('keyPoints.s4-adoption-tech')} className="mt-3" />
         </div>
 
