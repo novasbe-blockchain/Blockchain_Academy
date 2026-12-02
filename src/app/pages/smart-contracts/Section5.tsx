@@ -1,4 +1,4 @@
-import { Fragment, useState, useMemo, type ReactNode } from 'react';
+import { Fragment, useEffect, useState, useMemo, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { motion } from 'motion/react';
 import { TitleSlide } from '../../components/templates/TitleSlide';
@@ -10,7 +10,7 @@ import { KeyPointBar } from '../../components/shared/KeyPointBar';
 import {
   ShieldAlert, ShieldCheck, KeyRound, ArrowRight, ArrowDown, ArrowUp, BookOpen, ExternalLink,
   Link2, Cloud, Check, X, Scale, Rocket, Repeat, Lock, Users, Timer, Ban, Bug, CircleCheck,
-  Zap, CornerUpLeft,
+  Zap, CornerUpLeft, Coins, Vote, RotateCcw, type LucideIcon,
 } from 'lucide-react';
 import { PageLabelRow } from '../../components/shared/PageLabel';
 
@@ -269,6 +269,345 @@ function DefendOracleExercise() {
 }
 
 // ─── Failures: six case files, one open at a time ───────────────────────────
+// ─── Admin keys: immutable redeploy vs upgradeable proxy ────────────────────
+// Language-neutral: the two addresses and, per authoriser, icon, colour and how many
+// of its signers must approve (0 signers = a vote, drawn as a bar instead of pips).
+const ADDR_OLD = '0xA1b2…7e4D';
+const ADDR_NEW = '0xF9c3…21Bc';
+const AUTH_META: { Icon: LucideIcon; color: string; signers: number; needed: number }[] = [
+  { Icon: KeyRound, color: '#f59e0b', signers: 1, needed: 1 },
+  { Icon: Users,    color: '#6366f1', signers: 5, needed: 3 },
+  { Icon: Vote,     color: '#8b5cf6', signers: 0, needed: 0 },
+];
+const OUTCOME_COLORS = ['#39B54A', '#ED1C24', '#f59e0b'];
+
+function AddressChip({ address, color }: { address: string; color: string }) {
+  return (
+    <span className="font-mono text-xs font-black px-2 py-0.5 rounded-md whitespace-nowrap" style={{ color, backgroundColor: color + '1c' }}>{address}</span>
+  );
+}
+
+// What a contract holds: its users and their funds.
+function StateChips({ users, funds, color }: { users: string; funds: string; color: string }) {
+  const chip = 'inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[11px] font-bold text-foreground whitespace-nowrap';
+  const style = { borderColor: color + '60', backgroundColor: color + '12' };
+  return (
+    <div className="flex flex-wrap justify-center gap-1.5">
+      <span className={chip} style={style}><Users className="size-3" style={{ color }} />{users}</span>
+      <span className={chip} style={style}><Coins className="size-3" style={{ color }} />{funds}</span>
+    </div>
+  );
+}
+
+function ProxyUpgradeDemo() {
+  const { t } = useTranslation('smart-contracts/section-5');
+  const [mode, setMode] = useState<'redeploy' | 'proxy'>('redeploy');
+  const [deployed, setDeployed] = useState(false);
+  const [auth, setAuth] = useState(0);
+  const [phase, setPhase] = useState<'idle' | 'approving' | 'done'>('idle');
+  const upgraded = phase === 'done';
+
+  // The approval takes a moment, so the class sees who signs before the pointer moves.
+  useEffect(() => {
+    if (phase !== 'approving') return;
+    const id = window.setTimeout(() => setPhase('done'), 1100);
+    return () => window.clearTimeout(id);
+  }, [phase]);
+
+  const outcomes = t('adminKey.demo.redeploy.outcomes', { returnObjects: true }) as { title: string; desc: string }[];
+  const options = t('adminKey.demo.proxy.options', { returnObjects: true }) as { label: string; rule: string; note: string }[];
+  const users = t('adminKey.demo.users');
+  const funds = t('adminKey.demo.funds');
+  const authColor = AUTH_META[auth].color;
+  const reset = () => { setDeployed(false); setPhase('idle'); };
+
+  const logicBox = (label: string, state: 'active' | 'standby' | 'retired') => (
+    <div
+      className={`flex-1 flex flex-col items-center justify-center gap-0.5 px-2 py-2 rounded-xl border-2 text-center transition-colors duration-300 ${state === 'active' ? '' : 'border-dashed border-border bg-muted/40'}`}
+      style={state === 'active' ? { borderColor: '#39B54A', backgroundColor: '#39B54A14' } : undefined}
+    >
+      <span className={`text-sm ${state === 'active' ? 'font-black text-foreground' : 'font-bold text-muted-foreground'} ${state === 'retired' ? 'line-through' : ''}`}>{label}</span>
+      <span className="text-[10px] font-black uppercase tracking-wider leading-tight" style={{ color: state === 'active' ? '#39B54A' : 'var(--muted-foreground)' }}>
+        {t(`adminKey.demo.proxy.${state}`)}
+      </span>
+    </div>
+  );
+
+  return (
+    <div className="col-span-3 min-h-0 flex flex-col gap-3 rounded-2xl border border-border bg-card/50 p-4">
+      {/* Mode switch + reset */}
+      <div className="shrink-0 flex items-stretch gap-2">
+        <div role="tablist" className="flex-1 grid grid-cols-2 gap-1 p-1 rounded-xl border border-border bg-muted/50">
+          {(['redeploy', 'proxy'] as const).map((m) => {
+            const active = m === mode;
+            const Icon = m === 'redeploy' ? Lock : Repeat;
+            return (
+              <button
+                key={m}
+                type="button"
+                role="tab"
+                aria-selected={active}
+                onClick={() => setMode(m)}
+                className={`flex items-center gap-2.5 rounded-lg px-3 py-1.5 text-left cursor-pointer transition-colors ${active ? 'bg-card shadow-sm ring-2 ring-[#6366f1]' : 'hover:bg-card/60'}`}
+              >
+                <Icon className={`size-4 shrink-0 ${active ? 'text-[#6366f1]' : 'text-muted-foreground'}`} />
+                <span className="min-w-0">
+                  <span className={`block font-black text-sm leading-tight ${active ? 'text-foreground' : 'text-muted-foreground'}`}>{t(`adminKey.demo.tabs.${m}`)}</span>
+                  <span className="block text-[11px] text-muted-foreground leading-tight">{t(`adminKey.demo.tabNotes.${m}`)}</span>
+                </span>
+              </button>
+            );
+          })}
+        </div>
+        <button
+          type="button"
+          onClick={reset}
+          className="shrink-0 inline-flex items-center gap-1.5 rounded-xl border border-border bg-card px-3 text-xs font-bold text-muted-foreground hover:text-foreground cursor-pointer transition-colors"
+        >
+          <RotateCcw className="size-3.5" />{t('adminKey.demo.reset')}
+        </button>
+      </div>
+
+      {mode === 'redeploy' ? (
+        /* ── Mode 1: a plain contract can only be replaced, never edited ── */
+        <motion.div
+          key="redeploy"
+          role="tabpanel"
+          initial={{ opacity: 0, y: 8 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.2 }}
+          className="flex-1 min-h-0 flex flex-col gap-3 justify-center"
+        >
+          <p className="text-sm text-foreground leading-snug">{t('adminKey.demo.redeploy.intro')}</p>
+
+          <div className="grid grid-cols-[minmax(0,0.75fr)_6.5rem_minmax(0,1.7fr)] items-stretch gap-x-2 gap-y-2.5">
+            <div className="row-span-2 flex flex-col items-center justify-center gap-1 p-3 rounded-xl border border-border bg-card text-center">
+              <Users className="size-6 text-muted-foreground" />
+              <div className="font-black text-sm text-foreground">{users}</div>
+            </div>
+
+            <div className="flex flex-col items-center justify-center gap-0.5">
+              <ArrowRight className="size-5 transition-colors" style={{ color: deployed ? '#ED1C24' : 'var(--muted-foreground)' }} />
+              {deployed && (
+                <span className="inline-flex items-center gap-1 text-[10px] font-black uppercase tracking-wider text-[#ED1C24] text-center leading-tight">
+                  <Ban className="size-3 shrink-0" />{t('adminKey.demo.redeploy.stop')}
+                </span>
+              )}
+            </div>
+            <div
+              className="flex flex-col items-center gap-1.5 p-3 rounded-xl border-2 text-center transition-colors duration-300"
+              style={deployed ? { borderColor: '#ED1C24', backgroundColor: '#ED1C240d' } : { borderColor: '#6366f1', backgroundColor: '#6366f10d' }}
+            >
+              <div className="flex items-center justify-center gap-2 flex-wrap">
+                <span className="font-black text-sm text-foreground">{t('adminKey.demo.redeploy.v1')}</span>
+                <span className="text-[10px] font-black uppercase tracking-wider" style={{ color: deployed ? '#ED1C24' : '#6366f1' }}>
+                  {t(deployed ? 'adminKey.demo.redeploy.old' : 'adminKey.demo.redeploy.live')}
+                </span>
+              </div>
+              <AddressChip address={ADDR_OLD} color="#6366f1" />
+              <StateChips users={users} funds={funds} color={deployed ? '#ED1C24' : '#6366f1'} />
+            </div>
+
+            <div className="flex flex-col items-center justify-center gap-0.5">
+              {deployed && (
+                <>
+                  <ArrowRight className="size-5 text-[#f59e0b]" />
+                  <span className="text-[10px] font-black uppercase tracking-wider text-[#f59e0b] text-center leading-tight">{t('adminKey.demo.redeploy.switch')}</span>
+                </>
+              )}
+            </div>
+            {deployed ? (
+              <motion.div
+                initial={{ opacity: 0, scale: 0.94 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ duration: 0.3 }}
+                className="flex flex-col items-center gap-1.5 p-3 rounded-xl border-2 border-[#39B54A] text-center"
+                style={{ backgroundColor: '#39B54A0d' }}
+              >
+                <div className="flex items-center justify-center gap-2 flex-wrap">
+                  <span className="font-black text-sm text-foreground">{t('adminKey.demo.redeploy.v2')}</span>
+                  <span className="text-[10px] font-black uppercase tracking-wider text-[#39B54A]">{t('adminKey.demo.redeploy.fresh')}</span>
+                </div>
+                <AddressChip address={ADDR_NEW} color="#39B54A" />
+                <StateChips users={t('adminKey.demo.noUsers')} funds={t('adminKey.demo.noFunds')} color="#94a3b8" />
+              </motion.div>
+            ) : (
+              <div className="flex flex-col items-center justify-center gap-2 p-3 rounded-xl border-2 border-dashed border-border text-center">
+                <span className="text-xs text-muted-foreground">{t('adminKey.demo.redeploy.slot')}</span>
+                <button
+                  type="button"
+                  onClick={() => setDeployed(true)}
+                  className="inline-flex items-center gap-2 rounded-xl bg-[#6366f1] px-4 py-2 text-sm font-black text-white hover:brightness-110 cursor-pointer transition"
+                >
+                  <Rocket className="size-4" />{t('adminKey.demo.redeploy.deploy')}
+                </button>
+              </div>
+            )}
+          </div>
+
+          {/* What the redeploy costs: dimmed until v2 is deployed */}
+          <div className="grid grid-cols-3 gap-2.5">
+            {outcomes.map((o, i) => (
+              <motion.div
+                key={o.title}
+                initial={false}
+                animate={{ opacity: deployed ? 1 : 0.3 }}
+                transition={{ duration: 0.3, delay: deployed ? 0.15 + i * 0.15 : 0 }}
+                className="p-2.5 rounded-xl border bg-card border-l-4"
+                style={{ borderColor: OUTCOME_COLORS[i] + '50', borderLeftColor: OUTCOME_COLORS[i] }}
+              >
+                <div className="font-black text-xs text-foreground leading-tight">{o.title}</div>
+                <div className="text-xs text-muted-foreground mt-1 leading-snug">{o.desc}</div>
+              </motion.div>
+            ))}
+          </div>
+        </motion.div>
+      ) : (
+        /* ── Mode 2: the proxy keeps address and data; only the logic pointer moves ── */
+        <motion.div
+          key="proxy"
+          role="tabpanel"
+          initial={{ opacity: 0, y: 8 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.2 }}
+          className="flex-1 min-h-0 flex flex-col gap-2 justify-center"
+        >
+          <div>
+            <div className="text-xs font-semibold text-muted-foreground uppercase tracking-widest mb-1.5">{t('adminKey.demo.proxy.whoLabel')}</div>
+            <div className="grid grid-cols-3 gap-2">
+              {options.map((o, i) => {
+                const m = AUTH_META[i];
+                const active = i === auth;
+                const lit = active && phase !== 'idle';
+                return (
+                  <button
+                    key={o.label}
+                    type="button"
+                    aria-pressed={active}
+                    onClick={() => { setAuth(i); setPhase('idle'); }}
+                    className={`relative flex items-center gap-2.5 rounded-xl border-2 px-3 py-2 text-left cursor-pointer transition-colors ${active ? 'border-dashed' : 'border-border bg-card/40 hover:bg-card'}`}
+                    style={active ? { borderColor: m.color, backgroundColor: m.color + '14' } : undefined}
+                  >
+                    <m.Icon className="size-5 shrink-0" style={{ color: m.color }} />
+                    <span className="min-w-0 flex-1">
+                      <span className="block font-black text-sm text-foreground leading-tight">{o.label}</span>
+                      <span className="block text-[11px] text-muted-foreground leading-tight">{o.rule}</span>
+                    </span>
+                    {active && (m.signers ? (
+                      <span className="absolute top-2 right-2.5 flex gap-1" aria-hidden>
+                        {Array.from({ length: m.signers }).map((_, k) => (
+                          <motion.span
+                            key={k}
+                            className="size-2 rounded-full"
+                            style={{ backgroundColor: m.color }}
+                            initial={false}
+                            animate={{ opacity: lit && k < m.needed ? 1 : 0.22 }}
+                            transition={{ duration: 0.2, delay: lit ? k * 0.25 : 0 }}
+                          />
+                        ))}
+                      </span>
+                    ) : (
+                      <span className="absolute top-2 right-2.5 h-2 w-10 rounded-full overflow-hidden" style={{ backgroundColor: m.color + '38' }} aria-hidden>
+                        <motion.span
+                          className="block h-full rounded-full"
+                          style={{ backgroundColor: m.color }}
+                          initial={false}
+                          animate={{ width: lit ? '64%' : '0%' }}
+                          transition={{ duration: lit ? 0.9 : 0.2 }}
+                        />
+                      </span>
+                    ))}
+                  </button>
+                );
+              })}
+            </div>
+            <p className="mt-1.5 pl-2.5 border-l-2 text-xs text-foreground leading-snug" style={{ borderColor: authColor }}>{options[auth].note}</p>
+          </div>
+
+          <div className="flex justify-center"><ArrowDown className="size-5" style={{ color: authColor }} /></div>
+
+          <div className="flex items-stretch gap-2">
+            <div className="flex-[0.8] min-w-0 flex flex-col justify-center p-3 rounded-xl border border-border bg-card text-center">
+              <div className="font-black text-sm text-foreground">{t('adminKey.diagram.user')}</div>
+              <div className="text-xs text-muted-foreground mt-1 leading-snug">{t('adminKey.diagram.userNote')}</div>
+            </div>
+            <ArrowRight className="size-5 text-muted-foreground self-center shrink-0" />
+            <div className="flex-[1.7] min-w-0 flex flex-col items-center justify-center gap-1.5 p-3 rounded-xl border-2 border-[#6366f1] text-center" style={{ backgroundColor: '#6366f10d' }}>
+              <div className="flex items-center justify-center gap-2 flex-wrap">
+                <span className="font-black text-sm text-[#6366f1]">{t('adminKey.diagram.proxy')}</span>
+                <AddressChip address={ADDR_OLD} color="#6366f1" />
+              </div>
+              <StateChips users={users} funds={funds} color="#6366f1" />
+              <motion.div
+                initial={false}
+                animate={{ opacity: upgraded ? 1 : 0, scale: upgraded ? 1 : 0.9 }}
+                transition={{ duration: 0.25, delay: upgraded ? 0.35 : 0 }}
+                className="inline-flex items-center gap-1 text-[10px] font-black uppercase tracking-wider text-[#39B54A]"
+                aria-hidden={!upgraded}
+              >
+                <CircleCheck className="size-3.5" />{t('adminKey.demo.proxy.same')}
+              </motion.div>
+              <div className="text-[11px] text-muted-foreground leading-snug">{t('adminKey.diagram.proxyNote')}</div>
+            </div>
+            {/* The pointer: slides from the v1 row to the v2 row on upgrade */}
+            <div className="relative w-8 shrink-0 self-stretch" aria-hidden>
+              <motion.div
+                className="absolute inset-x-0 flex justify-center"
+                style={{ y: '-50%' }}
+                initial={false}
+                animate={{ top: upgraded ? '75%' : '25%' }}
+                transition={{ type: 'spring', stiffness: 170, damping: 20 }}
+              >
+                <ArrowRight className="size-6 transition-colors duration-300" strokeWidth={3} style={{ color: upgraded ? '#39B54A' : '#6366f1' }} />
+              </motion.div>
+            </div>
+            <div className="flex-1 min-w-0 flex flex-col gap-2">
+              {logicBox(t('adminKey.diagram.logicOld'), upgraded ? 'retired' : 'active')}
+              {logicBox(t('adminKey.diagram.logicNew'), upgraded ? 'active' : 'standby')}
+            </div>
+          </div>
+          <div className="text-[11px] text-muted-foreground text-right -mt-0.5">{t('adminKey.diagram.logicNote')}</div>
+
+          <div className="flex items-center gap-3">
+            <button
+              type="button"
+              disabled={phase !== 'idle'}
+              onClick={() => setPhase('approving')}
+              className="shrink-0 inline-flex items-center gap-2 rounded-xl bg-[#6366f1] px-4 py-2 text-sm font-black text-white hover:brightness-110 cursor-pointer transition disabled:opacity-50 disabled:cursor-default"
+            >
+              <Repeat className="size-4" />{t(phase === 'approving' ? 'adminKey.demo.proxy.approving' : 'adminKey.demo.proxy.upgrade')}
+            </button>
+            {upgraded ? (
+              <motion.div
+                initial={{ opacity: 0, x: -8 }}
+                animate={{ opacity: 1, x: 0 }}
+                transition={{ duration: 0.25, delay: 0.35 }}
+                className="flex-1 min-w-0 flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-semibold text-foreground leading-snug"
+                style={{ backgroundColor: '#39B54A14' }}
+              >
+                <CircleCheck className="size-4 shrink-0 text-[#39B54A]" />{t('adminKey.demo.proxy.result')}
+              </motion.div>
+            ) : (
+              <p className="flex-1 min-w-0 text-xs text-muted-foreground leading-snug">{t('adminKey.demo.proxy.hint')}</p>
+            )}
+          </div>
+        </motion.div>
+      )}
+    </div>
+  );
+}
+
+// ─── Cost risks: where each concern sits on the lifecycle ───────────────────
+// Positions are % of the time axis (project start → ongoing operation); deploy sits at COST_DEPLOY_AT.
+// `tail` = the concern keeps running after its band ends on the chart.
+const COST_DEPLOY_AT = 38;
+const COST_BANDS = [
+  { item: 1, left: 0,  width: 62, tail: true },
+  { item: 3, left: 13, width: 62, tail: false },
+  { item: 0, left: 26, width: 62, tail: true },
+  { item: 2, left: 38, width: 62, tail: false },
+];
+
 function FailureCaseFiles() {
   const { t } = useTranslation('smart-contracts/section-5');
   const items = t('failures.items', { returnObjects: true }) as FailureItem[];
@@ -480,13 +819,6 @@ export function SC_Section5() {
     { emoji: '🛠️', color: '#f59e0b' },
     { emoji: '⛽', color: '#8b5cf6' },
     { emoji: '⚖️', color: '#6366f1' },
-  ];
-  // Reading order on the lifecycle: left column = upfront, right column = ongoing.
-  const COST_LAYOUT = [
-    { item: 1, phase: '#f59e0b' },
-    { item: 2, phase: '#6366f1' },
-    { item: 3, phase: '#f59e0b' },
-    { item: 0, phase: '#6366f1' },
   ];
 
   const regulatoryItems = t('regulatory.items', { returnObjects: true }) as RegulatoryItem[];
@@ -823,38 +1155,10 @@ export function SC_Section5() {
             <p className="text-muted-foreground text-sm mt-1">{t('adminKey.subtitle')}</p>
           </div>
 
-          <div className="flex-1 min-h-0 grid grid-cols-5 gap-6 content-center">
+          <div className="flex-1 min-h-0 grid grid-cols-5 gap-6">
 
-            {/* Diagram: admin key → proxy → swappable logic */}
-            <div className="col-span-3 flex flex-col gap-3 justify-center">
-              <div className="flex justify-center">
-                <div className="flex items-center gap-3 px-4 py-2.5 rounded-xl border-2 border-dashed border-[#f59e0b] bg-[#f59e0b]/10">
-                  <KeyRound className="size-5 text-[#f59e0b] shrink-0" />
-                  <div>
-                    <div className="font-black text-sm text-foreground leading-tight">{t('adminKey.diagram.admin')}</div>
-                    <div className="text-xs text-muted-foreground">{t('adminKey.diagram.adminNote')}</div>
-                  </div>
-                </div>
-              </div>
-              <div className="flex justify-center"><ArrowDown className="size-5 text-[#f59e0b]" /></div>
-              <div className="flex items-stretch gap-3">
-                <div className="flex-1 flex flex-col justify-center p-4 rounded-xl border border-border bg-card text-center">
-                  <div className="font-black text-sm text-foreground">{t('adminKey.diagram.user')}</div>
-                  <div className="text-xs text-muted-foreground mt-1">{t('adminKey.diagram.userNote')}</div>
-                </div>
-                <ArrowRight className="size-5 text-muted-foreground self-center shrink-0" />
-                <div className="flex-[1.4] flex flex-col justify-center p-4 rounded-xl border-2 border-[#6366f1] text-center" style={{ backgroundColor: '#6366f10d' }}>
-                  <div className="font-black text-sm text-[#6366f1]">{t('adminKey.diagram.proxy')}</div>
-                  <div className="text-xs text-muted-foreground mt-1">{t('adminKey.diagram.proxyNote')}</div>
-                </div>
-                <ArrowRight className="size-5 text-muted-foreground self-center shrink-0" />
-                <div className="flex-1 flex flex-col gap-2 justify-center">
-                  <div className="p-3 rounded-xl border border-border bg-muted/40 text-center text-sm font-bold text-muted-foreground line-through">{t('adminKey.diagram.logicOld')}</div>
-                  <div className="p-3 rounded-xl border-2 border-[#39B54A] text-center text-sm font-black text-foreground" style={{ backgroundColor: '#39B54A14' }}>{t('adminKey.diagram.logicNew')}</div>
-                  <div className="text-xs text-muted-foreground text-center">{t('adminKey.diagram.logicNote')}</div>
-                </div>
-              </div>
-            </div>
+            {/* Interactive: immutable redeploy vs upgradeable proxy */}
+            <ProxyUpgradeDemo />
 
             {/* Three plain points + the due-diligence checklist */}
             <div className="col-span-2 flex flex-col gap-3 justify-center">
@@ -908,61 +1212,82 @@ export function SC_Section5() {
             <p className="text-muted-foreground text-sm mt-1">{t('cost.subtitle')}</p>
           </div>
 
-          {/* Lifecycle rail: upfront ── deploy ── ongoing */}
-          <div className="shrink-0 grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-3 mb-3">
-            <div className="flex items-center gap-2.5 min-w-0">
-              <span className="shrink-0 text-sm font-black uppercase tracking-widest text-[#f59e0b]">{t('cost.phases.upfront')}</span>
-              <span className="shrink-0 text-xs text-muted-foreground">{t('cost.phases.upfrontNote')}</span>
-              <span className="flex-1 h-1 rounded-full" style={{ background: 'linear-gradient(90deg, #f59e0b33, #f59e0b)' }} />
-            </div>
-            <div className="flex items-center gap-2 rounded-full border-2 border-[#39B54A] px-3.5 py-1.5" style={{ backgroundColor: '#39B54A14' }}>
-              <Rocket className="size-4 text-[#39B54A]" />
-              <span className="text-sm font-black text-foreground">{t('cost.phases.deploy')}</span>
-              <span className="text-xs text-muted-foreground">· {t('cost.phases.deployNote')}</span>
-            </div>
-            <div className="flex items-center gap-2.5 min-w-0">
-              <span className="flex-1 h-1 rounded-full" style={{ background: 'linear-gradient(90deg, #6366f1, #6366f133)' }} />
-              <Repeat className="size-4 shrink-0 text-[#6366f1]" />
-              <span className="shrink-0 text-sm font-black uppercase tracking-widest text-[#6366f1]">{t('cost.phases.ongoing')}</span>
-              <span className="shrink-0 text-xs text-muted-foreground">{t('cost.phases.ongoingNote')}</span>
-            </div>
-          </div>
+          {/* Scale-timeline: project start → ongoing operation, one overlapping band per concern */}
+          <div className="flex-1 min-h-0 flex flex-col justify-center">
+            <div className="relative">
+              {/* Time axis: upfront ── deploy ── ongoing */}
+              <div className="relative h-9 flex items-center mb-2">
+                <div className="flex items-center gap-2.5 min-w-0 pr-28" style={{ width: `${COST_DEPLOY_AT}%` }}>
+                  <span className="shrink-0 text-sm font-black uppercase tracking-widest text-[#f59e0b]">{t('cost.phases.upfront')}</span>
+                  <span className="shrink-0 text-xs text-muted-foreground">{t('cost.phases.upfrontNote')}</span>
+                  <span className="flex-1 h-1 rounded-full" style={{ background: 'linear-gradient(90deg, #f59e0b33, #f59e0b)' }} />
+                </div>
+                <div
+                  className="absolute top-1/2 -translate-x-1/2 -translate-y-1/2 flex items-center gap-2 rounded-full border-2 border-[#39B54A] px-3.5 py-1.5 whitespace-nowrap"
+                  style={{ left: `${COST_DEPLOY_AT}%`, backgroundColor: '#39B54A14' }}
+                >
+                  <Rocket className="size-4 text-[#39B54A]" />
+                  <span className="text-sm font-black text-foreground">{t('cost.phases.deploy')}</span>
+                  <span className="text-xs text-muted-foreground">· {t('cost.phases.deployNote')}</span>
+                </div>
+                <div className="flex-1 flex items-center gap-2.5 min-w-0 pl-28">
+                  <span className="flex-1 h-1 rounded-full" style={{ background: 'linear-gradient(90deg, #6366f1, #6366f133)' }} />
+                  <Repeat className="size-4 shrink-0 text-[#6366f1]" />
+                  <span className="shrink-0 text-sm font-black uppercase tracking-widest text-[#6366f1]">{t('cost.phases.ongoing')}</span>
+                  <span className="shrink-0 text-xs text-muted-foreground">{t('cost.phases.ongoingNote')}</span>
+                </div>
+              </div>
+              <span className="absolute top-8 bottom-0 border-l-2 border-dashed" style={{ left: `${COST_DEPLOY_AT}%`, borderColor: '#39B54A80' }} aria-hidden />
 
-          <div className="relative flex-1 min-h-0 grid grid-cols-2 grid-rows-2 gap-x-10 gap-y-3">
-            <span className="absolute left-1/2 top-0 bottom-0 border-l-2 border-dashed" style={{ borderColor: '#39B54A80' }} aria-hidden />
-            {COST_LAYOUT.map(({ item, phase }) => {
-              const c = costItems[item];
-              return (
-              <motion.div
-                key={c.title}
-                initial={{ opacity: 0, y: 12 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.3 }}
-                className="min-h-0 flex flex-col gap-2.5 justify-center rounded-xl border border-border border-l-4 bg-card/60 px-5 py-3"
-                style={{ borderLeftColor: phase }}
-              >
-                <div className="flex items-center gap-3">
-                  <div className="size-10 rounded-xl flex items-center justify-center text-xl shrink-0" style={{ backgroundColor: phase + '18' }}>{costMeta[item].emoji}</div>
-                  <div className="min-w-0">
-                    <div className="font-black text-base text-foreground leading-tight">{c.title}</div>
-                    <div className="text-sm font-semibold mt-0.5 leading-snug" style={{ color: phase }}>{c.what}</div>
+              {COST_BANDS.map(({ item, left, width, tail }, i) => {
+                const c = costItems[item];
+                // Where the deploy line cuts this band: amber before it, indigo after.
+                const split = Math.max(0, ((COST_DEPLOY_AT - left) / width) * 100);
+                const phase = left < COST_DEPLOY_AT ? '#f59e0b' : '#6366f1';
+                return (
+                  <div key={c.title} className={`relative ${i ? '-mt-2' : ''}`} style={{ zIndex: i + 1 }}>
+                    {tail && (
+                      <div className="absolute top-1/2 right-0 -translate-y-1/2 flex items-center" style={{ left: `${left + width}%` }} aria-hidden>
+                        <span className="flex-1 h-1" style={{ background: 'linear-gradient(90deg, #6366f1, #6366f155)' }} />
+                        <ArrowRight className="size-4 -ml-1.5 shrink-0 text-[#6366f1]" />
+                      </div>
+                    )}
+                    <motion.div
+                      initial={{ opacity: 0, x: -12 }}
+                      whileInView={{ opacity: 1, x: 0 }}
+                      viewport={{ once: true }}
+                      transition={{ duration: 0.3, delay: i * 0.08 }}
+                      className="relative rounded-xl border border-border bg-card shadow-md overflow-hidden"
+                      style={{ marginLeft: `${left}%`, width: `${width}%` }}
+                    >
+                      <div className="h-1.5" style={{ background: `linear-gradient(90deg, #f59e0b ${split}%, #6366f1 ${split}%)` }} />
+                      <div className="px-4 pt-1.5 pb-3.5 flex flex-col gap-1">
+                        <div className="flex items-center gap-2.5">
+                          <span className="size-8 rounded-lg flex items-center justify-center text-base shrink-0" style={{ backgroundColor: phase + '18' }}>{costMeta[item].emoji}</span>
+                          <div className="min-w-0 flex items-baseline gap-x-2.5 flex-wrap">
+                            <span className="font-black text-base text-foreground leading-tight">{c.title}</span>
+                            <span className="text-sm font-semibold leading-snug" style={{ color: phase }}>{c.what}</span>
+                          </div>
+                        </div>
+                        <div className="grid grid-cols-2 gap-3 items-start">
+                          <p className="text-sm text-foreground leading-snug">
+                            <span className="text-[10px] font-black uppercase tracking-widest text-muted-foreground mr-2">{t('cost.whyLabel')}</span>{c.why}
+                          </p>
+                          <div className="flex items-start gap-2 rounded-lg px-2.5 py-1.5" style={{ backgroundColor: '#39B54A12' }}>
+                            <span className="mt-0.5 size-4 shrink-0 rounded border-2 border-[#39B54A] flex items-center justify-center">
+                              <Check className="size-3 text-[#39B54A]" strokeWidth={4} />
+                            </span>
+                            <p className="text-sm text-foreground leading-snug">
+                              <span className="text-[10px] font-black uppercase tracking-widest text-[#39B54A] mr-2">{t('cost.fixLabel')}</span>{c.fix}
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </motion.div>
                   </div>
-                </div>
-                <p className="text-sm text-foreground leading-snug">
-                  <span className="text-[10px] font-black uppercase tracking-widest text-muted-foreground mr-2">{t('cost.whyLabel')}</span>{c.why}
-                </p>
-                <div className="flex items-start gap-2.5 rounded-lg px-3 py-2" style={{ backgroundColor: '#39B54A12' }}>
-                  <span className="mt-0.5 size-4 shrink-0 rounded border-2 border-[#39B54A] flex items-center justify-center">
-                    <Check className="size-3 text-[#39B54A]" strokeWidth={4} />
-                  </span>
-                  <p className="text-sm text-foreground leading-snug">
-                    <span className="text-[10px] font-black uppercase tracking-widest text-[#39B54A] mr-2">{t('cost.fixLabel')}</span>{c.fix}
-                  </p>
-                </div>
-              </motion.div>
-              );
-            })}
+                );
+              })}
+            </div>
           </div>
           <KeyPointBar text={t('keyPoints.s5-risks-cost')} className="mt-3" />
         </div>

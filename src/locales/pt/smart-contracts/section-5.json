@@ -409,6 +409,48 @@
       "admin": "Admin key",
       "adminNote": "quem a tiver pode apontar o proxy para novas regras"
     },
+    "demo": {
+      "tabs": { "redeploy": "Reimplementação imutável", "proxy": "Proxy atualizável" },
+      "tabNotes": { "redeploy": "o que a imutabilidade obriga", "proxy": "o que o padrão proxy muda" },
+      "reset": "Repor",
+      "users": "1 240 utilizadores",
+      "funds": "3 500 ETH",
+      "noUsers": "0 utilizadores",
+      "noFunds": "0 ETH",
+      "redeploy": {
+        "intro": "É encontrado um bug na v1. O código implementado não pode ser editado, por isso a única correção é um novo contrato.",
+        "deploy": "Fazer deploy da correção como v2",
+        "v1": "Contrato v1",
+        "v2": "Contrato v2",
+        "slot": "a v2 ainda não foi implementada",
+        "live": "ativo",
+        "old": "antigo · continua on-chain",
+        "fresh": "novo · começa vazio",
+        "stop": "deixar de usar",
+        "switch": "todos têm de mudar",
+        "outcomes": [
+          { "title": "Um endereço diferente", "desc": "A v2 é um contrato separado. Nada on-chain a liga à v1." },
+          { "title": "O estado antigo fica para trás", "desc": "A v1 continua a existir com todos os utilizadores, saldos e registos. A v2 começa do zero." },
+          { "title": "Todos os utilizadores têm de migrar", "desc": "Carteiras, aplicações e parceiros têm de ser avisados para mudar para o novo endereço." }
+        ]
+      },
+      "proxy": {
+        "whoLabel": "Quem autoriza a atualização?",
+        "options": [
+          { "label": "Admin key", "rule": "1 assinatura", "note": "Uma única chave decide. Rápido, mas é um ponto único de falha: quem a roubar ou usar mal muda as regras de imediato." },
+          { "label": "Multisig", "rule": "3 de 5 assinaturas", "note": "Vários signatários têm de concordar. Ninguém atualiza sozinho, mas continuas a confiar num grupo pequeno." },
+          { "label": "Voto da DAO", "rule": "voto dos detentores de tokens + timelock", "note": "Os detentores de tokens decidem às claras. É a opção mais descentralizada e a mais lenta; os votos podem ser comprados ou emprestados (Beanstalk)." }
+        ],
+        "upgrade": "Atualizar para a Lógica v2",
+        "approving": "A recolher aprovação…",
+        "active": "em uso",
+        "standby": "implementada, sem uso",
+        "retired": "já não é usada",
+        "same": "inalterado",
+        "hint": "Escolhe quem autoriza a atualização e depois executa-a.",
+        "result": "O mesmo endereço, os mesmos dados, novo comportamento. Nenhum utilizador teve de migrar."
+      }
+    },
     "points": [
       { "title": "O que é", "desc": "Um proxy é uma porta de entrada fixa que reencaminha chamadas para um contrato de lógica separado. A admin key é a permissão para mudar a lógica para onde a porta aponta." },
       { "title": "Porque existe", "desc": "O código implementado não pode ser corrigido. As equipas adicionam um proxy para corrigir bugs e lançar funcionalidades sem pedir a cada utilizador que migre." },
