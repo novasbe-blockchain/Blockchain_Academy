@@ -54,13 +54,25 @@ export const HASH_IDENTIFIER: boolean = ENV.VITE_HASH_IDENTIFIER !== 'false';
 /**
  * WalletConnect (Reown) project id — needed for the QR-code / mobile-wallet connection.
  * It is a public identifier, not a secret. Create one for free at https://cloud.reown.com
- * and add the site's domain to its allow-list. While empty, only browser-extension
- * (injected) wallets and wallet in-app browsers can connect.
+ * and add the site's domain to its allow-list.
+ *
+ * The id below is used unless the build sets VITE_WALLETCONNECT_PROJECT_ID to another one.
+ * An EMPTY variable (an unset CI secret, say) is ignored, so it cannot switch the QR code off
+ * by accident. To switch it off on purpose, build with a value that is not an id, e.g.
+ * VITE_WALLETCONNECT_PROJECT_ID=off: the wizard then says "WalletConnect is not configured"
+ * and only browser-extension wallets and wallet in-app browsers can connect.
  */
-// TODO: set a WalletConnect project id (or build with VITE_WALLETCONNECT_PROJECT_ID).
 const DEFAULT_WALLETCONNECT_PROJECT_ID = 'cee4447d3f9a73c710644ec093d843c0';
 
-export const WALLETCONNECT_PROJECT_ID: string = (ENV.VITE_WALLETCONNECT_PROJECT_ID ?? DEFAULT_WALLETCONNECT_PROJECT_ID).trim();
+export const WALLETCONNECT_PROJECT_ID: string = (ENV.VITE_WALLETCONNECT_PROJECT_ID ?? '').trim() || DEFAULT_WALLETCONNECT_PROJECT_ID.trim();
+
+/**
+ * True when the id looks like one: Reown issues 32 hex digits today, and the test is kept a
+ * little wider than that so a future format is not refused. Anything else, such as an empty
+ * string or a word like "off", counts as "not configured". Whether the id is VALID is only
+ * known to the relay: `npm run walletconnect:test` asks it.
+ */
+export const WALLETCONNECT_READY = /^[0-9a-z_-]{16,}$/i.test(WALLETCONNECT_PROJECT_ID);
 
 /**
  * How the site introduces itself to a wallet during a WalletConnect pairing: the name,

@@ -108,7 +108,7 @@
     "phoneBody": "Shows a QR code (WalletConnect) to scan with a wallet app such as Rabby mobile. Some networks block this connection: if no code appears, use the browser extension.",
     "phoneButton": "Show QR code",
     "connected": "Connected",
-    "manage": "Change",
+    "manage": "Disconnect",
     "network": "Network",
     "onSepolia": "{{name}} · chain ID {{id}}",
     "wrongNetwork": "Your wallet is on another network (chain ID {{id}}).",
@@ -147,8 +147,23 @@
     "toFaucets": "Back to the faucets",
     "ready": "Connected and ready.",
     "continue": "Continue",
-    "noWalletConnect": "QR-code connection is not switched on. Use the Rabby or MetaMask browser extension, or open this page in your wallet app's built-in browser.",
+    "noWalletConnect": "WalletConnect is not configured on this site, so the QR-code connection is unavailable. Use the Rabby or MetaMask browser extension, or open this page in your wallet app's built-in browser.",
     "relayStalled": "The QR-code connection (WalletConnect) is not answering; some networks block it. Use the Rabby or MetaMask browser extension instead. Phone only? Open this page inside your wallet app's browser, or try the QR code again.",
+    "qr": {
+      "title": "Scan with your wallet app",
+      "starting": "Asking WalletConnect for a QR code…",
+      "steps": "Open your wallet app on your phone, choose WalletConnect or Scan, and point the camera at this code. Then approve the connection in the app.",
+      "link": "No camera? Copy the link and paste it into the wallet app instead:",
+      "close": "Close",
+      "retry": "Try again",
+      "reload": "Reload the page",
+      "detail": "Technical detail: {{message}}",
+      "failed": {
+        "start": "WalletConnect could not start in this browser. Reload the page and try again. If it keeps failing, use the Rabby or MetaMask browser extension.",
+        "declined": "The connection was declined in the wallet app. Try again and approve it there.",
+        "other": "The QR-code connection failed. Try again, or use the Rabby or MetaMask browser extension."
+      }
+    },
     "walletGroups": {
       "browser": "In this browser",
       "phone": "On your phone (QR code)"
