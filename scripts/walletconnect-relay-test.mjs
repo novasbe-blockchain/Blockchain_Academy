@@ -18,7 +18,8 @@ const fromConfig = () => {
 
 const args = process.argv.slice(2);
 const origin = args.find((arg) => arg.startsWith('--origin='))?.slice('--origin='.length);
-const projectId = args.find((arg) => !arg.startsWith('--')) ?? process.env.VITE_WALLETCONNECT_PROJECT_ID ?? fromConfig();
+// Same rule as config.ts: an empty variable does not count, the id in the config file is used.
+const projectId = args.find((arg) => !arg.startsWith('--')) || process.env.VITE_WALLETCONNECT_PROJECT_ID?.trim() || fromConfig();
 if (!projectId) {
   console.error('No WalletConnect project id (pass one as the first argument).');
   process.exit(2);

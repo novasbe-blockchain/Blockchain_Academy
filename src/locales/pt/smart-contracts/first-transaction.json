@@ -108,7 +108,7 @@
     "phoneBody": "Mostra um código QR (WalletConnect) para leres com uma app de carteira, como a Rabby para telemóvel. Algumas redes bloqueiam esta ligação: se o código não aparecer, usa a extensão de browser.",
     "phoneButton": "Mostrar código QR",
     "connected": "Ligada",
-    "manage": "Alterar",
+    "manage": "Desligar",
     "network": "Rede",
     "onSepolia": "{{name}} · chain ID {{id}}",
     "wrongNetwork": "A tua carteira está noutra rede (chain ID {{id}}).",
@@ -147,8 +147,23 @@
     "toFaucets": "Voltar às faucets",
     "ready": "Ligada e pronta.",
     "continue": "Continuar",
-    "noWalletConnect": "A ligação por código QR não está ativa. Usa a extensão de browser Rabby ou MetaMask, ou abre esta página no browser integrado da tua app de carteira.",
+    "noWalletConnect": "O WalletConnect não está configurado neste site, por isso a ligação por código QR não está disponível. Usa a extensão de browser Rabby ou MetaMask, ou abre esta página no browser integrado da tua app de carteira.",
     "relayStalled": "A ligação por código QR (WalletConnect) não está a responder; algumas redes bloqueiam-na. Usa antes a extensão de browser Rabby ou MetaMask. Só tens telemóvel? Abre esta página no browser integrado da tua app de carteira, ou tenta outra vez o código QR.",
+    "qr": {
+      "title": "Lê o código com a tua app de carteira",
+      "starting": "A pedir um código QR ao WalletConnect…",
+      "steps": "Abre a app de carteira no telemóvel, escolhe WalletConnect ou Ler código, e aponta a câmara para este código. Depois aprova a ligação na app.",
+      "link": "Sem câmara? Copia o link e cola-o na app de carteira:",
+      "close": "Fechar",
+      "retry": "Tentar outra vez",
+      "reload": "Recarregar a página",
+      "detail": "Detalhe técnico: {{message}}",
+      "failed": {
+        "start": "Não foi possível iniciar o WalletConnect neste browser. Recarrega a página e tenta outra vez. Se continuar a falhar, usa a extensão de browser Rabby ou MetaMask.",
+        "declined": "A ligação foi recusada na app de carteira. Tenta outra vez e aprova-a lá.",
+        "other": "A ligação por código QR falhou. Tenta outra vez, ou usa a extensão de browser Rabby ou MetaMask."
+      }
+    },
     "walletGroups": {
       "browser": "Neste browser",
       "phone": "No telemóvel (código QR)"
