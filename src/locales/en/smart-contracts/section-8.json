@@ -22,7 +22,7 @@
     "optional": "Optional"
   },
   "brief": {
-    "kicker": "Assignment 3 · individual · no code",
+    "kicker": "Assignment 2 · individual · no code",
     "heading": "One transaction, three steps",
     "subtitle": "Send one transaction to the Academy's smart contract: it stores the hash of your student number. That is the whole assignment, and the wizard on the next slide guides every click.",
     "resultLabel": "You end with: ",

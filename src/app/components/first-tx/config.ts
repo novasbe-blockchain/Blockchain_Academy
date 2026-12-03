@@ -26,6 +26,8 @@ export const CHAIN = {
   name: 'Sepolia',
   nativeCurrency: { name: 'Sepolia Ether', symbol: 'ETH', decimals: 18 },
   rpcUrls: ENV.VITE_SEPOLIA_RPC_URL ? [ENV.VITE_SEPOLIA_RPC_URL, ...PUBLIC_RPC_URLS] : PUBLIC_RPC_URLS,
+  /** The key-less endpoints only: what a wallet is given (and keeps) when it adds the network. */
+  publicRpcUrls: PUBLIC_RPC_URLS,
   explorerName: 'Etherscan',
   explorerUrl: 'https://sepolia.etherscan.io',
 } as const;

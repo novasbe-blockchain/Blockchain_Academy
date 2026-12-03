@@ -12,7 +12,7 @@ import { CHAIN, FAUCET_LINKS, RABBY_MOBILE_LINKS, WALLET_LINKS } from './config'
 import { AMBER, GREEN, INDIGO, NS, OutLink, PanelMessage, SKY, VIOLET, WALLET_ICONS, shorten, type WizardStatus } from './ui';
 
 /**
- * "Your First Transaction" — a real, wallet-connected wizard (Smart Contracts §8, Assignment 3 · Part B).
+ * "Your First Transaction" — a real, wallet-connected wizard (Smart Contracts §8, Assignment 2).
  *
  * This file is the lightweight SHELL: copy, step rail, wallet and faucet links.
  * Everything that needs wagmi / viem / RainbowKit lives in FirstTxWeb3.tsx, which is

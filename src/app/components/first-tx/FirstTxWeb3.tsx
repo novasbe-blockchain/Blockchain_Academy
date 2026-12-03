@@ -7,7 +7,7 @@
  * are shared with the read-only board through ./registry.
  */
 import '@rainbow-me/rainbowkit/styles.css';
-import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { createPortal } from 'react-dom';
 import { useTranslation } from 'react-i18next';
 import {
@@ -16,15 +16,15 @@ import {
 import { injectedWallet, rabbyWallet, walletConnectWallet, zerionWallet } from '@rainbow-me/rainbowkit/wallets';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import {
-  WagmiProvider, createConfig, fallback, http, useAccount, useBalance, useConnect, useConnectors, useReadContract,
-  useSwitchChain, useWaitForTransactionReceipt, useWriteContract, type Connector,
+  WagmiProvider, createConfig, fallback, http, useAccount, useAccountEffect, useBalance, useConnect, useConnectors,
+  useDisconnect, useReadContract, useWaitForTransactionReceipt, useWriteContract, type Connector,
 } from 'wagmi';
 import {
   BaseError, InsufficientFundsError, UserRejectedRequestError, formatEther, type Address, type Hex,
 } from 'viem';
 import {
   ArrowRight, BadgeCheck, Check, ChevronDown, ChevronRight, Copy, Droplets, Eye, Hash, Info, Loader2, Network, Plug,
-  QrCode, Send, Smartphone, TriangleAlert, Users, Wallet, type LucideIcon,
+  QrCode, Send, Smartphone, TriangleAlert, Unplug, Users, Wallet, type LucideIcon,
 } from 'lucide-react';
 import i18n from '../../../i18n/config';
 import {
@@ -32,6 +32,9 @@ import {
   WALLET_LINKS, explorerAddressUrl, explorerTxUrl,
 } from './config';
 import { abi, chain, toPayload } from './registry';
+import {
+  SwitchFailure, readChainId, readRelaySession, switchToChain, type RelaySession, type WalletProvider,
+} from './switchNetwork';
 import {
   AMBER, GREEN, INDIGO, NS, OutLink, PanelMessage, RED, SKY, VIOLET, WALLET_ICONS, shorten, type WizardStatus,
 } from './ui';
@@ -58,7 +61,7 @@ const groupName = (key: string) => i18n.t(`web3.walletGroups.${key}`, { ns: NS }
  *    app scans the WalletConnect QR code like any other wallet.
  * Without a WalletConnect project id only the first group can work, so only that is offered.
  */
-const connectors = connectorsForWallets(
+const walletPickerConnectors = connectorsForWallets(
   [
     { groupName: groupName('browser'), wallets: [rabbyWallet, injectedWallet] },
     ...(hasWalletConnect ? [{ groupName: groupName('phone'), wallets: [walletConnectWallet, zerionWallet] }] : []),
@@ -72,6 +75,24 @@ const connectors = connectorsForWallets(
     projectId: WALLETCONNECT_PROJECT_ID || 'not-configured',
   },
 );
+
+/**
+ * Connecting must not depend on the network. RainbowKit always asks to connect "on Sepolia",
+ * and wagmi's connectors then send the switch request as part of connecting and report ANY
+ * failure of it as "the user rejected the connection". With a wallet that cannot switch (Rabby's
+ * mobile app over WalletConnect) the first attempt failed although the wallet had approved it,
+ * and only a reload showed the wallet as connected, on the wrong network.
+ * So the network is left out of the connection here, and `useWalletNetwork` handles it
+ * afterwards, where a refusal can be explained instead of being mistaken for a "no".
+ */
+const connectors = walletPickerConnectors.map((create): typeof create => (config) => {
+  const connector = create(config);
+  const connect = connector.connect;
+  connector.connect = function connectOnAnyNetwork(parameters) {
+    return connect.call(this, { ...parameters, chainId: undefined });
+  } as typeof connect;
+  return connector;
+});
 
 const wagmiConfig = createConfig({
   chains: [chain],
@@ -225,6 +246,94 @@ function findOtherWallets(connectors: readonly Connector[], known: readonly (Con
   return connectors.filter(({ id }) => id === 'injected');
 }
 
+/** A phone or a tablet (an iPad calls itself a Mac, so its touch screen gives it away): no extensions there. */
+const ON_TOUCH_DEVICE = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent)
+  || (/Mac/i.test(navigator.platform) && navigator.maxTouchPoints > 1);
+
+// ─── The wallet's network: keeping track of it, and moving it to Sepolia ─────
+
+/** How long a WalletConnect wallet may leave a request unanswered while this page is on screen. */
+const RELAY_ANSWER_MS = 60_000;
+
+/**
+ * Watches the network of the connected wallet and switches it to Sepolia on request.
+ *
+ * wagmi follows the wallet's `chainChanged` event, but that event can be missed: the page sits
+ * in the background while the student is in the wallet app, and some wallets switch without
+ * announcing it. So the wallet is asked again whenever the page comes back into view, and its
+ * `chainChanged` is listened to here as well. Either way the answer goes into wagmi's state, and
+ * the "wrong network" row clears itself as soon as the wallet really is on Sepolia.
+ */
+function useWalletNetwork(connector: Connector | undefined, walletChainId: number | undefined) {
+  // Undefined until the wallet's provider is at hand; `relay` is set for a WalletConnect session only.
+  const [link, setLink] = useState<{ relay?: RelaySession }>();
+  const [busy, setBusy] = useState(false);
+  const [failure, setFailure] = useState<SwitchFailure>();
+  const known = useRef(walletChainId);
+  known.current = walletChainId;
+  // While wagmi restores a saved connection, `connector` is a stub without methods: wait for the real one.
+  const wallet = typeof connector?.getProvider === 'function' ? connector : undefined;
+
+  useEffect(() => {
+    setLink(undefined);
+    setFailure(undefined);
+    if (!wallet) return;
+    let live = true;
+    let provider: WalletProvider | undefined;
+    const report = (chainId: number | undefined) => {
+      if (live && chainId !== undefined && Number.isFinite(chainId) && chainId !== known.current) wallet.emitter.emit('change', { chainId });
+    };
+    const recheck = async () => {
+      if (!live || !provider || document.visibilityState === 'hidden') return;
+      setLink({ relay: readRelaySession(provider) });
+      report(await readChainId(provider));
+    };
+    const onChainChanged = (value: unknown) => {
+      report(Number(value));
+      if (live) setLink({ relay: readRelaySession(provider) });
+    };
+    wallet.getProvider().then((found) => {
+      if (!live || !found) return;
+      provider = found as WalletProvider;
+      provider.on?.('chainChanged', onChainChanged);
+      void recheck();
+    }).catch(() => { /* no provider: nothing to watch */ });
+    document.addEventListener('visibilitychange', recheck);
+    window.addEventListener('focus', recheck);
+    window.addEventListener('pageshow', recheck);
+    return () => {
+      live = false;
+      provider?.removeListener?.('chainChanged', onChainChanged);
+      document.removeEventListener('visibilitychange', recheck);
+      window.removeEventListener('focus', recheck);
+      window.removeEventListener('pageshow', recheck);
+    };
+  }, [wallet]);
+
+  // On Sepolia after all (switched in the wallet itself, or a late answer): nothing left to explain.
+  useEffect(() => {
+    if (walletChainId === chain.id) setFailure(undefined);
+  }, [walletChainId]);
+
+  const switchNetwork = useCallback(async () => {
+    if (!wallet) return;
+    setBusy(true);
+    setFailure(undefined);
+    try {
+      const provider = (await wallet.getProvider()) as WalletProvider;
+      await switchToChain(provider, wallet.type === 'walletConnect' ? RELAY_ANSWER_MS : 0);
+      // The wallet itself now reports Sepolia: tell wagmi, in case no `chainChanged` was sent.
+      wallet.emitter.emit('change', { chainId: chain.id });
+    } catch (err) {
+      setFailure(err instanceof SwitchFailure ? err : new SwitchFailure('refused', err));
+    } finally {
+      setBusy(false);
+    }
+  }, [wallet]);
+
+  return { link, relay: link?.relay, busy, failure, switchNetwork };
+}
+
 type Translate = (key: string, options?: Record<string, unknown>) => string;
 
 function describeError(err: unknown, t: Translate): string {
@@ -323,6 +432,51 @@ function CopyButton({ value }: { value: string }) {
   );
 }
 
+/** Why the wallet is not on Sepolia; each one has its own two sentences under `web3.switchHelp`. */
+type SwitchHelpReason = 'rabby' | 'relay' | 'wallet' | 'silent';
+
+/** What to type into a wallet's "add network" form, in the order wallets ask for it. */
+const NETWORK_DETAILS = [
+  { key: 'name', value: CHAIN.name },
+  { key: 'chainId', value: String(CHAIN.id) },
+  { key: 'rpc', value: CHAIN.publicRpcUrls[0] },
+  { key: 'symbol', value: CHAIN.nativeCurrency.symbol },
+  { key: 'explorer', value: CHAIN.explorerUrl },
+] as const;
+
+/**
+ * Shown when the wallet would not switch: what happened, what to do instead, and the network
+ * details to add Sepolia by hand. Over WalletConnect the wallet shares its networks when it
+ * connects, so a network added afterwards only counts after disconnecting and connecting again.
+ */
+function SwitchHelp({ reason, detail, onDisconnect }: { reason: SwitchHelpReason; detail?: string; onDisconnect?: () => void }) {
+  const { t } = useTranslation(NS);
+  return (
+    <div role="status" className="basis-full flex flex-col gap-2 p-2.5 rounded-xl border text-xs leading-snug text-foreground" style={{ borderColor: AMBER + '66', backgroundColor: AMBER + '12' }}>
+      <div className="flex items-start gap-2">
+        <TriangleAlert className="size-4 shrink-0 mt-0.5" style={{ color: AMBER }} />
+        <span className="min-w-0"><span className="font-bold">{t(`web3.switchHelp.${reason}.what`)}</span>{' '}{t(`web3.switchHelp.${reason}.next`)}</span>
+      </div>
+      {onDisconnect && (
+        <div><ActionButton onClick={onDisconnect} color={VIOLET} outline Icon={Unplug}>{t('web3.switchHelp.disconnect')}</ActionButton></div>
+      )}
+      <div className="rounded-lg border border-border bg-card px-2.5 py-2">
+        <div className="text-[10px] font-black uppercase tracking-widest text-muted-foreground">{t('web3.switchHelp.detailsHeading')}</div>
+        <dl className="mt-1 grid grid-cols-[auto_minmax(0,1fr)_auto] items-baseline gap-x-2.5 gap-y-1">
+          {NETWORK_DETAILS.map(({ key, value }) => (
+            <div key={key} className="contents">
+              <dt className="text-muted-foreground">{t(`web3.switchHelp.${key}`)}</dt>
+              <dd className="font-mono font-bold break-all select-all">{value}</dd>
+              <CopyButton value={value} />
+            </div>
+          ))}
+        </dl>
+      </div>
+      {detail && <span className="text-[10px] text-muted-foreground break-words">{t('web3.switchHelp.walletSaid', { message: detail })}</span>}
+    </div>
+  );
+}
+
 // ─── The three live panels ──────────────────────────────────────────────────
 
 interface PanelsProps {
@@ -336,7 +490,7 @@ function Panels({ step, goTo, onStatus }: PanelsProps) {
   const { openConnectModal, connectModalOpen } = useConnectModal();
   const relayStalled = useRelayStalled();
   const { openAccountModal } = useAccountModal();
-  const { address, isConnected, chainId: walletChainId } = useAccount();
+  const { address, isConnected, chainId: walletChainId, connector: activeConnector } = useAccount();
   const onChain = isConnected && walletChainId === chain.id;
 
   // The main way in: the wallet extension in this browser, asked directly (no relay, no QR code).
@@ -349,12 +503,35 @@ function Panels({ step, goTo, onStatus }: PanelsProps) {
   const connectWith = (connector: Connector) => {
     setMissing(undefined);
     setAsked(connector.uid);
-    // Asking for Sepolia here saves most students the "Switch" button in the row below.
-    connecting.connect({ connector, chainId: chain.id });
+    // No network is asked for here: the move to Sepolia follows right after (see `justConnected`).
+    connecting.connect({ connector });
   };
   const waitingFor = connecting.isPending ? asked : undefined;
 
-  const switcher = useSwitchChain();
+  const network = useWalletNetwork(isConnected ? activeConnector : undefined, walletChainId);
+  const { disconnect } = useDisconnect();
+  const relayed = !!network.relay;
+  // Known before any button is pressed: Rabby's mobile app shares no test network over WalletConnect.
+  const rabbyRelay = relayed && !network.relay?.hasChain && /rabby/i.test(network.relay?.walletName ?? '');
+  const problem = network.failure?.problem;
+  const switchHelp: SwitchHelpReason | undefined = onChain ? undefined
+    : rabbyRelay ? 'rabby'
+    : problem === 'silent' ? 'silent'
+    : problem === 'refused' ? (relayed ? 'relay' : 'wallet')
+    : undefined;
+
+  // Right after a fresh connection, ask for Sepolia without waiting for the button: it saves most
+  // students the "Switch" row. Not on a restored connection (no pop-up on page load), and not
+  // over WalletConnect when the wallet left Sepolia out: that request has to open the wallet
+  // app, which a phone browser only allows from a tap, so there the button does it.
+  const justConnected = useRef(false);
+  useAccountEffect({ onConnect: ({ isReconnected }) => { justConnected.current = !isReconnected; } });
+  const { link, switchNetwork } = network;
+  useEffect(() => {
+    if (!justConnected.current || !link) return;
+    justConnected.current = false;
+    if (!onChain && (!link.relay || link.relay.hasChain)) void switchNetwork();
+  }, [link, onChain, switchNetwork]);
   const balance = useBalance({ address, chainId: chain.id, query: { enabled: !!address, refetchInterval: 15_000 } });
   // Live reads straight from the contract. `count` keeps refreshing so the class total ticks up as classmates register.
   const count = useReadContract({ ...contract, functionName: 'count', query: { enabled: CONTRACT_READY, refetchInterval: 12_000 } });
@@ -472,6 +649,7 @@ function Panels({ step, goTo, onStatus }: PanelsProps) {
               {missing && (
                 <Notice Icon={Info} color={AMBER}>
                   {t('web3.notInstalled', { name: missing.name })}{' '}
+                  {ON_TOUCH_DEVICE && <>{t('web3.notInstalledTouch')}{' '}</>}
                   <OutLink href={missing.url} color={VIOLET}>{t('web3.install', { name: missing.name })}</OutLink>
                 </Notice>
               )}
@@ -509,11 +687,18 @@ function Panels({ step, goTo, onStatus }: PanelsProps) {
           ) : (
             <>
               <span>{t('web3.wrongNetwork', { id: walletChainId ?? '?' })}</span>
-              <ActionButton onClick={() => switcher.switchChain({ chainId: chain.id })} color={VIOLET} busy={switcher.isPending} Icon={Network}>
-                {switcher.isPending ? t('web3.switching') : t('web3.switch', { name: chain.name })}
+              <ActionButton onClick={() => void network.switchNetwork()} color={VIOLET} busy={network.busy} Icon={Network} outline={rabbyRelay}>
+                {network.busy ? t('web3.switching') : t('web3.switch', { name: chain.name })}
               </ActionButton>
-              <span className="basis-full text-xs text-muted-foreground">{t('web3.switchHint')}</span>
-              {switcher.error && <span className="basis-full text-xs" style={{ color: RED }}>{describeError(switcher.error, t as Translate)}</span>}
+              {!switchHelp && <span className="basis-full text-xs text-muted-foreground">{t('web3.switchHint')}</span>}
+              {problem === 'rejected' && <span className="basis-full text-xs" style={{ color: RED }}>{t('web3.errors.rejected')}</span>}
+              {switchHelp && (
+                <SwitchHelp
+                  reason={switchHelp}
+                  detail={problem === 'refused' ? network.failure?.message : undefined}
+                  onDisconnect={relayed ? () => disconnect() : undefined}
+                />
+              )}
             </>
           )}
         </Row>
