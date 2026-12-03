@@ -1,5 +1,5 @@
 {
-  "kicker": "Prática · Trabalho 3",
+  "kicker": "Prática · Trabalho 2",
   "badge": "Ao vivo numa testnet",
   "heading": "A tua primeira transação",
   "subtitle": "Liga uma carteira a sério e escreve uma linha num contrato partilhado por toda a turma. Rede de testes, zero dinheiro real.",
@@ -99,6 +99,7 @@
     "extension": "Extensão de browser",
     "detected": "Encontrada neste browser",
     "notInstalled": "A {{name}} não foi encontrada neste browser. Instala a extensão, recarrega esta página e depois liga.",
+    "notInstalledTouch": "O browser de um telemóvel ou tablet normalmente não tem extensões: usa «No telemóvel?» mais abaixo, ou abre esta página no browser integrado da tua app de carteira.",
     "install": "Obter {{name}}",
     "noExtension": "Ainda sem extensão?",
     "otherWallets": "Também neste browser:",
@@ -114,6 +115,32 @@
     "switch": "Mudar para {{name}}",
     "switching": "Confirma na carteira…",
     "switchHint": "Não aparece na lista da carteira? Este botão adiciona-a por ti.",
+    "switchHelp": {
+      "rabby": {
+        "what": "A app móvel da Rabby não partilha redes de teste por WalletConnect, por isso esta ligação não chega à Sepolia.",
+        "next": "Carregar outra vez em Mudar não altera isso. Desliga e usa uma destas opções: a extensão de browser Rabby ou MetaMask num portátil; outra app de carteira que já traga a Sepolia, como a MetaMask, pela mesma opção de código QR; ou esta página aberta no browser integrado da app Rabby, depois de lá adicionares a Sepolia (Custom Network e depois Add Custom Network) com os dados abaixo."
+      },
+      "relay": {
+        "what": "A tua carteira não mudou de rede: esta ligação WalletConnect foi aprovada sem a Sepolia.",
+        "next": "Adiciona a Sepolia na app da carteira com os dados abaixo (muitas carteiras mostram-na quando ativas as redes de teste). Depois desliga e volta a ligar, para a carteira partilhar a Sepolia com esta página."
+      },
+      "wallet": {
+        "what": "A tua carteira não mudou para a Sepolia nem a adicionou.",
+        "next": "Adiciona a rede à mão nas definições de rede da carteira com os dados abaixo e depois carrega outra vez em Mudar."
+      },
+      "silent": {
+        "what": "A tua carteira não respondeu.",
+        "next": "Abre a app da carteira e procura um pedido à espera, depois carrega outra vez em Mudar. Continua sem resposta? Adiciona a Sepolia à mão com os dados abaixo, depois desliga e volta a ligar."
+      },
+      "detailsHeading": "Dados da rede Sepolia",
+      "name": "Nome da rede",
+      "chainId": "Chain ID",
+      "rpc": "URL do RPC",
+      "symbol": "Símbolo da moeda",
+      "explorer": "Explorador de blocos",
+      "disconnect": "Desligar",
+      "walletSaid": "Resposta da carteira: {{message}}"
+    },
     "balance": "Saldo",
     "balanceValue": "{{amount}} ETH de teste",
     "noFunds": "Ainda sem ETH de teste. Sem ele não consegues pagar gas.",

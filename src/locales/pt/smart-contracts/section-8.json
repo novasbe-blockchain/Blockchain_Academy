@@ -22,7 +22,7 @@
     "optional": "Opcional"
   },
   "brief": {
-    "kicker": "Trabalho 3 · individual · sem código",
+    "kicker": "Trabalho 2 · individual · sem código",
     "heading": "Uma transação, três passos",
     "subtitle": "Envia uma transação para o smart contract da Academy: ela guarda o hash do teu número de estudante. O trabalho é só isto, e o assistente no slide seguinte guia-te em cada clique.",
     "resultLabel": "Ficas com: ",

@@ -1,5 +1,5 @@
 {
-  "kicker": "Hands-on · Assignment 3",
+  "kicker": "Hands-on · Assignment 2",
   "badge": "Live on a testnet",
   "heading": "Your first transaction",
   "subtitle": "Connect a real wallet and write one line into a contract the whole class shares. Test network, zero real money.",
@@ -99,6 +99,7 @@
     "extension": "Browser extension",
     "detected": "Found in this browser",
     "notInstalled": "{{name}} was not found in this browser. Install the extension, reload this page, then connect.",
+    "notInstalledTouch": "A phone or tablet browser usually has no extensions: use \"On your phone instead?\" below, or open this page inside your wallet app's own browser.",
     "install": "Get {{name}}",
     "noExtension": "No extension yet?",
     "otherWallets": "Also in this browser:",
@@ -114,6 +115,32 @@
     "switch": "Switch to {{name}}",
     "switching": "Confirm in your wallet…",
     "switchHint": "Not in your wallet's list? This button adds it for you.",
+    "switchHelp": {
+      "rabby": {
+        "what": "Rabby's mobile app does not share test networks over WalletConnect, so this connection cannot reach Sepolia.",
+        "next": "Pressing Switch again will not change that. Disconnect, then use one of these: the Rabby or MetaMask browser extension on a laptop; another wallet app that has Sepolia built in, such as MetaMask, through the same QR-code option; or this page opened inside the Rabby app's own browser, after adding Sepolia there (Custom Network, then Add Custom Network) with the details below."
+      },
+      "relay": {
+        "what": "Your wallet did not switch: this WalletConnect connection was approved without Sepolia.",
+        "next": "Add Sepolia in your wallet app with the details below (many wallets list it once you turn on test networks). Then disconnect and connect again, so the wallet shares Sepolia with this page."
+      },
+      "wallet": {
+        "what": "Your wallet did not switch to Sepolia and did not add it.",
+        "next": "Add the network by hand in your wallet's network settings with the details below, then press Switch again."
+      },
+      "silent": {
+        "what": "Your wallet did not answer.",
+        "next": "Open the wallet app and look for a waiting request, then press Switch again. Still nothing? Add Sepolia by hand with the details below, then disconnect and connect again."
+      },
+      "detailsHeading": "Sepolia network details",
+      "name": "Network name",
+      "chainId": "Chain ID",
+      "rpc": "RPC URL",
+      "symbol": "Currency symbol",
+      "explorer": "Block explorer",
+      "disconnect": "Disconnect",
+      "walletSaid": "The wallet's answer: {{message}}"
+    },
     "balance": "Balance",
     "balanceValue": "{{amount}} test ETH",
     "noFunds": "No test ETH yet. Without it you cannot pay gas.",
