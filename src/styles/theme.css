@@ -239,6 +239,19 @@ html, body, #root {
   --slide-h: calc(100dvh - var(--nav-h));
 }
 
+/*
+  The slide scroller must be the containing block for its absolutely positioned
+  descendants. Without this, an `absolute` element that has no positioned
+  ancestor (Tailwind's `sr-only` is the usual culprit) is laid out against the
+  viewport instead: no `overflow` on the scroller or the course shell clips it,
+  so its far-down position makes the whole document scrollable. Wheel chaining,
+  `scrollIntoView()` and keyboard focus then scroll the page itself and carry
+  the CourseNav header off-screen.
+*/
+#section-scroll {
+  position: relative;
+}
+
 .slide-flow > div {
   height: var(--slide-h);
   scroll-snap-align: start;
