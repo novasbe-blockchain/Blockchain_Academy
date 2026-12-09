@@ -69,6 +69,16 @@ npm run contract:deploy     # deploys, waits for the receipt, prints the contrac
 
 RPC: the script uses the public endpoints listed in `config.ts`. Set `SEPOLIA_RPC_URL` to use another one.
 
+## WalletConnect project id (the wizard's QR-code connection)
+
+"On your phone instead?" in step 3 pairs a phone wallet through WalletConnect, which needs a Reown project id. The id is a public identifier, not a secret.
+
+- **Default:** `DEFAULT_WALLETCONNECT_PROJECT_ID` in `src/app/components/first-tx/config.ts`. The deployed site needs nothing else.
+- **Another id:** build with `VITE_WALLETCONNECT_PROJECT_ID=<id> npm run build` (for the GitHub Pages deploy: an `env:` entry on the Build step of `.github/workflows/deploy.yml`). An empty value is ignored and the default is used.
+- **Allow-list:** the id's project at https://cloud.reown.com must list the site's domain (`blockchainacademy.online`), or the relay refuses the browser.
+- **Check it:** `npm run walletconnect:test -- --origin=https://blockchainacademy.online` asks the relay for a pairing link the way a browser on the site would.
+- **Without a usable id** (for example `VITE_WALLETCONNECT_PROJECT_ID=off`) the wizard says "WalletConnect is not configured" and only browser-extension wallets can connect.
+
 ## Files
 
 | File | Purpose |
