@@ -29,6 +29,7 @@
   },
   "questions": {
     "intermediary": {
+      "icon": "middleman",
       "title": "O intermediário",
       "example": "O Spotify fica com cerca de 30% de cada reprodução antes de o artista receber um cêntimo. A blockchain pode ligar duas partes diretamente, sem esse intermediário.",
       "question": "Existe um intermediário que cobra uma comissão ou controla o acesso e que gostaria de eliminar?"
