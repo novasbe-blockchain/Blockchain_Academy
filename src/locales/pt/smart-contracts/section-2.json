@@ -1,37 +1,37 @@
 {
   "groups": {
-    "g-s2-stack":    "🧱 A Stack Web3",
-    "g-s2-inside":   "🔍 Dentro de um Contrato",
-    "g-s2-engine":   "⚙️ O Motor",
+    "g-s2-stack": "🧱 A Stack Web3",
+    "g-s2-inside": "🔍 Dentro de um Contrato",
+    "g-s2-engine": "⚙️ O Motor",
     "g-s2-business": "💼 Impacto no Negócio",
     "g-s2-capabilities": "✨ Novas Capacidades",
-    "g-s2-oracles":  "🔮 Oracles",
-    "g-s2-wrap":     "✅ Fecho"
+    "g-s2-oracles": "🔮 Oracles",
+    "g-s2-wrap": "✅ Fecho"
   },
   "chapters": {
-    "s2-web3":         "O Panorama Web3",
-    "s2-dapp":         "dApp e Smart Contracts",
-    "s2-ex-stack":     "🧩 Exercício: Stack",
-    "s2-vs":           "Apps Web2 vs Web3",
-    "s2-components":   "Componentes Principais",
-    "s2-workflow":     "Fluxo de Trabalho",
-    "s2-run":          "▶ Ver a Execução",
-    "s2-solidity":     "Ler Solidity · opcional",
-    "s2-execution":    "Ambiente de Execução",
-    "s2-gas":          "Gas · resumo de 10 s",
-    "s2-standards":    "Tokens · resumo de 10 s",
-    "s2-reshape":      "Transformar o Negócio",
+    "s2-web3": "O Panorama Web3",
+    "s2-dapp": "dApp e Smart Contracts",
+    "s2-ex-stack": "🧩 Exercício: Stack",
+    "s2-vs": "Apps Web2 vs Web3",
+    "s2-components": "Componentes Principais",
+    "s2-workflow": "Fluxo de Trabalho",
+    "s2-run": "▶ Ver a Execução",
+    "s2-solidity": "Ler Solidity · opcional",
+    "s2-execution": "Ambiente de Execução",
+    "s2-gas": "Gas · resumo de 10 s",
+    "s2-standards": "Tokens · resumo de 10 s",
+    "s2-reshape": "Transformar o Negócio",
     "s2-capabilities": "As Cinco Capacidades",
-    "s2-liquidity":    "▶ Depositar e Render",
-    "s2-flash":        "▶ Flash Loans",
-    "s2-oracle-why":   "Porquê Oracles?",
-    "s2-oracle-what":  "O Que É um Oracle?",
-    "s2-oracle-how":   "Como Funcionam",
+    "s2-liquidity": "▶ Depositar e Render",
+    "s2-flash": "▶ Flash Loans",
+    "s2-oracle-why": "Porquê Oracles?",
+    "s2-oracle-what": "O Que É um Oracle?",
+    "s2-oracle-how": "Como Funcionam",
     "s2-oracle-risks": "O Problema do Oracle",
     "s2-oracle-paris": "Caso: Sensor de Paris",
-    "s2-oracle-attack":"▶ Caso: Preço Falso",
-    "s2-quiz":         "Questionário",
-    "s2-takeaways":    "Conclusões"
+    "s2-oracle-attack": "▶ Caso: Preço Falso",
+    "s2-quiz": "Questionário",
+    "s2-takeaways": "Conclusões"
   },
   "recapLabel": "Já abordado",
   "title": {
@@ -54,20 +54,65 @@
     "empty": "Vazio",
     "clickToUnplace": "Clica para retirar",
     "layers": {
-      "frontend":   { "label": "Camada Frontend",   "desc": "O que o utilizador vê e com que interage" },
-      "blockchain": { "label": "Camada Blockchain",  "desc": "Lógica on-chain, estado e consenso" },
-      "offchain":   { "label": "Camada Off-Chain",   "desc": "Dados externos, armazenamento e indexação" }
+      "frontend": {
+        "label": "Camada Frontend",
+        "desc": "O que o utilizador vê e com que interage"
+      },
+      "blockchain": {
+        "label": "Camada Blockchain",
+        "desc": "Lógica on-chain, estado e consenso"
+      },
+      "offchain": {
+        "label": "Camada Off-Chain",
+        "desc": "Dados externos, armazenamento e indexação"
+      }
     },
     "items": {
-      "metamask":  { "label": "MetaMask",          "gloss": "Guarda as tuas chaves e assina transações.", "info": "Uma carteira em extensão de browser que guarda as tuas chaves e assina transações pelo utilizador. Corre inteiramente no frontend e nunca custodia fundos num servidor." },
-      "react":     { "label": "React / Next.js",   "gloss": "A interface web que o utilizador vê e usa.", "info": "A framework de UI que renderiza a interface da dApp no browser. Não contém lógica on-chain — apenas chama os contratos através de uma carteira ou RPC." },
-      "infura":    { "label": "Infura RPC",        "gloss": "Um gateway alojado entre as apps e os nós da blockchain.", "info": "Um gateway RPC alojado que permite às apps ler o estado e difundir transações sem correr o seu próprio node. Expõe a blockchain através de um endpoint HTTPS normal." },
-      "solidity":  { "label": "Solidity Contract", "gloss": "O código-fonte do contrato: as regras da dApp.", "info": "O código-fonte do smart contract que define as regras e o estado on-chain da dApp. Depois de compilado e implementado, vive on-chain e corre em cada node." },
-      "evm":       { "label": "EVM",               "gloss": "Corre o código dos contratos de forma igual em cada nó.", "info": "A Ethereum Virtual Machine executa o bytecode do contrato de forma determinística. É o runtime integrado em cada node, por isso todos chegam ao mesmo resultado." },
-      "pos":       { "label": "PoS Validators",    "gloss": "Fazem stake para ordenar transações e confirmar blocos.", "info": "Os validators fazem stake de ETH para propor e atestar blocos sob Proof of Stake. São a camada de consenso on-chain que ordena e finaliza as transações." },
-      "ipfs":      { "label": "IPFS",              "gloss": "Armazenamento descentralizado de ficheiros grandes ou caros demais para guardar on-chain.", "info": "O IPFS (InterPlanetary File System) é uma rede peer-to-peer para guardar ficheiros como imagens e documentos. Guardá-los on-chain custaria uma fortuna, por isso o contrato guarda apenas a impressão digital do ficheiro (o seu hash) e o ficheiro em si vive no IPFS." },
-      "thegraph":  { "label": "The Graph",         "gloss": "Indexa os dados da blockchain para as apps os consultarem depressa.", "info": "O The Graph é um serviço de indexação. Uma blockchain é lenta de pesquisar, por isso o The Graph lê os eventos dos contratos à medida que acontecem e organiza-os numa API ao estilo de uma base de dados, que uma app consulta em milissegundos." },
-      "chainlink": { "label": "Chainlink Oracle",  "gloss": "Uma rede de oracles: traz dados do mundo real para on-chain.", "info": "A Chainlink é uma rede de oracles: computadores independentes que vão buscar dados do mundo real, como preços, e os escrevem on-chain. Um contrato não consegue ir buscar esses dados sozinho. Porquê, e o que pode correr mal, é o capítulo 🔮 Oracles mais à frente nesta secção." }
+      "metamask": {
+        "label": "MetaMask",
+        "gloss": "Guarda as tuas chaves e assina transações.",
+        "info": "Uma carteira em extensão de browser que guarda as tuas chaves e assina transações pelo utilizador. Corre inteiramente no frontend e nunca custodia fundos num servidor."
+      },
+      "react": {
+        "label": "React / Next.js",
+        "gloss": "A interface web que o utilizador vê e usa.",
+        "info": "A framework de UI que renderiza a interface da dApp no browser. Não contém lógica on-chain — apenas chama os contratos através de uma carteira ou RPC."
+      },
+      "infura": {
+        "label": "Infura RPC",
+        "gloss": "Um gateway alojado entre as apps e os nós da blockchain.",
+        "info": "Um gateway RPC alojado que permite às apps ler o estado e difundir transações sem correr o seu próprio node. Expõe a blockchain através de um endpoint HTTPS normal."
+      },
+      "solidity": {
+        "label": "Solidity Contract",
+        "gloss": "O código-fonte do contrato: as regras da dApp.",
+        "info": "O código-fonte do smart contract que define as regras e o estado on-chain da dApp. Depois de compilado e implementado, vive on-chain e corre em cada node."
+      },
+      "evm": {
+        "label": "EVM",
+        "gloss": "Corre o código dos contratos de forma igual em cada nó.",
+        "info": "A Ethereum Virtual Machine executa o bytecode do contrato de forma determinística. É o runtime integrado em cada node, por isso todos chegam ao mesmo resultado."
+      },
+      "pos": {
+        "label": "PoS Validators",
+        "gloss": "Fazem stake para ordenar transações e confirmar blocos.",
+        "info": "Os validators fazem stake de ETH para propor e atestar blocos sob Proof of Stake. São a camada de consenso on-chain que ordena e finaliza as transações."
+      },
+      "ipfs": {
+        "label": "IPFS",
+        "gloss": "Armazenamento descentralizado de ficheiros grandes ou caros demais para guardar on-chain.",
+        "info": "O IPFS (InterPlanetary File System) é uma rede peer-to-peer para guardar ficheiros como imagens e documentos. Guardá-los on-chain custaria uma fortuna, por isso o contrato guarda apenas a impressão digital do ficheiro (o seu hash) e o ficheiro em si vive no IPFS."
+      },
+      "thegraph": {
+        "label": "The Graph",
+        "gloss": "Indexa os dados da blockchain para as apps os consultarem depressa.",
+        "info": "O The Graph é um serviço de indexação. Uma blockchain é lenta de pesquisar, por isso o The Graph lê os eventos dos contratos à medida que acontecem e organiza-os numa API ao estilo de uma base de dados, que uma app consulta em milissegundos."
+      },
+      "chainlink": {
+        "label": "Chainlink Oracle",
+        "gloss": "Uma rede de oracles: traz dados do mundo real para on-chain.",
+        "info": "A Chainlink é uma rede de oracles: computadores independentes que vão buscar dados do mundo real, como preços, e os escrevem on-chain. Um contrato não consegue ir buscar esses dados sozinho. Porquê, e o que pode correr mal, é o capítulo 🔮 Oracles mais à frente nesta secção."
+      }
     }
   },
   "web3": {
@@ -101,11 +146,26 @@
     },
     "buildingBlocksLabel": "Os blocos de construção da Web3",
     "buildingBlocks": [
-      { "label": "dApps",           "desc": "Front-ends que interagem com smart contracts através de carteiras" },
-      { "label": "Smart Contracts", "desc": "Lógica de negócio implementada on-chain, executável de forma permanente" },
-      { "label": "Blockchain",      "desc": "Registo partilhado e VM — Ethereum, Solana, BNB Chain…" },
-      { "label": "Carteiras",       "desc": "Gestão de identidade + chave privada — o teu passaporte para a Web3" },
-      { "label": "Oracles",         "desc": "Pontes entre a lógica on-chain e os dados do mundo real" }
+      {
+        "label": "dApps",
+        "desc": "Front-ends que interagem com smart contracts através de carteiras"
+      },
+      {
+        "label": "Smart Contracts",
+        "desc": "Lógica de negócio implementada on-chain, executável de forma permanente"
+      },
+      {
+        "label": "Blockchain",
+        "desc": "Registo partilhado e VM — Ethereum, Solana, BNB Chain…"
+      },
+      {
+        "label": "Carteiras",
+        "desc": "Gestão de identidade + chave privada — o teu passaporte para a Web3"
+      },
+      {
+        "label": "Oracles",
+        "desc": "Pontes entre a lógica on-chain e os dados do mundo real"
+      }
     ]
   },
   "dapp": {
@@ -146,19 +206,19 @@
     "pickHint": "Clica numa parte para destacar as suas camadas",
     "stackLabel": "Stack completa da dApp",
     "layers": {
-      "user":        "Utilizador",
-      "wallet":      "Browser + carteira",
-      "frontend":    "Front-end (servidor web)",
-      "contracts":   "Smart contracts",
-      "evm":         "Ethereum Virtual Machine",
-      "chain":       "Blockchain Ethereum",
-      "offchain":    "Serviços off-chain",
+      "user": "Utilizador",
+      "wallet": "Browser + carteira",
+      "frontend": "Front-end (servidor web)",
+      "contracts": "Smart contracts",
+      "evm": "Ethereum Virtual Machine",
+      "chain": "Blockchain Ethereum",
+      "offchain": "Serviços off-chain",
       "offchainSub": "armazenamento · indexadores · oracles"
     },
     "badges": {
       "device": "o teu dispositivo",
       "server": "servidor de alguém",
-      "chain":  "descentralizado"
+      "chain": "descentralizado"
     },
     "insightLabel": "Insight chave:",
     "insightBody": " apenas a camada da blockchain é descentralizada. A maioria das dApps continua a depender de alojamento centralizado (Vercel, AWS) para o frontend — uma nuance muitas vezes ignorada."
@@ -171,12 +231,36 @@
     "colA": "App tradicional",
     "colB": "dApp",
     "rows": [
-      { "prop": "Infraestrutura", "a": "Servidores centralizados (AWS, GCP)", "b": "Nós distribuídos pelo mundo" },
-      { "prop": "Modelo de confiança", "a": "Confiar na empresa",              "b": "Confiar no protocolo e no código" },
-      { "prop": "Disponibilidade",  "a": "Baseada em SLA, pode cair",          "b": "O protocolo corre 24/7/365" },
-      { "prop": "Armazenamento de dados", "a": "Bases de dados privadas",      "b": "Estado on-chain + IPFS" },
-      { "prop": "Modelo de custo",   "a": "Subscrição / anúncios",             "b": "Gas por transação" },
-      { "prop": "Censura",           "a": "A plataforma pode banir utilizadores", "b": "Ninguém pode bloquear txs válidas" }
+      {
+        "prop": "Infraestrutura",
+        "a": "Servidores centralizados (AWS, GCP)",
+        "b": "Nós distribuídos pelo mundo"
+      },
+      {
+        "prop": "Modelo de confiança",
+        "a": "Confiar na empresa",
+        "b": "Confiar no protocolo e no código"
+      },
+      {
+        "prop": "Disponibilidade",
+        "a": "Baseada em SLA, pode cair",
+        "b": "O protocolo corre 24/7/365"
+      },
+      {
+        "prop": "Armazenamento de dados",
+        "a": "Bases de dados privadas",
+        "b": "Estado on-chain + IPFS"
+      },
+      {
+        "prop": "Modelo de custo",
+        "a": "Subscrição / anúncios",
+        "b": "Gas por transação"
+      },
+      {
+        "prop": "Censura",
+        "a": "A plataforma pode banir utilizadores",
+        "b": "Ninguém pode bloquear txs válidas"
+      }
     ],
     "takeawayLabel": "Conclusão: ",
     "takeaway": "uma dApp troca uma empresa em que tens de confiar por um protocolo que qualquer pessoa pode verificar — ao custo de pagar gas por cada ação."
@@ -206,11 +290,26 @@
     "heading": "Anatomia de um Smart Contract",
     "subtitle": "Todo o smart contract é feito de cinco blocos de construção — compreendê-los é compreender a linguagem da Web3.",
     "cards": [
-      { "title": "Código",                  "desc": "A lógica de negócio e as instruções condicionais. Escrito em Solidity (Ethereum), Rust (Solana) ou Vyper. Depois do deploy, o código é imutável." },
-      { "title": "Estado",                  "desc": "Dados armazenados que o contrato mantém e modifica ao longo do tempo. Exemplos: saldos de tokens, registos de propriedade, contagens de votos. Persistidos on-chain." },
-      { "title": "Funções",                 "desc": "Operações específicas chamáveis por entidades externas ou por outros contratos. Podem ser só de leitura (grátis) ou alterar o estado (custa gas)." },
-      { "title": "Eventos",                 "desc": "Registos que documentam atividades importantes do contrato. Emitidos quando ocorrem ações chave — armazenados de forma barata e legíveis por sistemas off-chain." },
-      { "title": "Plataforma Blockchain",   "desc": "O ambiente de execução. Ethereum, Polygon, Solana, BNB Chain… Cada uma tem compromissos diferentes de desempenho, custo e ferramentas." }
+      {
+        "title": "Código",
+        "desc": "A lógica de negócio e as instruções condicionais. Escrito em Solidity (Ethereum), Rust (Solana) ou Vyper. Depois do deploy, o código é imutável."
+      },
+      {
+        "title": "Estado",
+        "desc": "Dados armazenados que o contrato mantém e modifica ao longo do tempo. Exemplos: saldos de tokens, registos de propriedade, contagens de votos. Persistidos on-chain."
+      },
+      {
+        "title": "Funções",
+        "desc": "Operações específicas chamáveis por entidades externas ou por outros contratos. Podem ser só de leitura (grátis) ou alterar o estado (custa gas)."
+      },
+      {
+        "title": "Eventos",
+        "desc": "Registos que documentam atividades importantes do contrato. Emitidos quando ocorrem ações chave — armazenados de forma barata e legíveis por sistemas off-chain."
+      },
+      {
+        "title": "Plataforma Blockchain",
+        "desc": "O ambiente de execução. Ethereum, Polygon, Solana, BNB Chain… Cada uma tem compromissos diferentes de desempenho, custo e ferramentas."
+      }
     ],
     "pickHint": "Clica num bloco para o encontrar no código",
     "annotatedLabel": "Contrato anotado",
@@ -226,11 +325,31 @@
     "heading": "Como Funcionam os Smart Contracts",
     "subtitle": "Cada execução segue os mesmos cinco passos, do deploy à notificação.",
     "steps": [
-      { "label": "Deploy", "who": "Programador", "desc": "O código do contrato é compilado e carregado para a blockchain. Obtém um endereço permanente — imutável a partir deste ponto." },
-      { "label": "Acionar", "who": "Utilizador ou sistema", "desc": "Um utilizador ou sistema envia uma transação para o endereço do contrato, chamando uma função com os dados necessários." },
-      { "label": "Executar", "who": "Todos os nós", "desc": "A EVM (ou VM equivalente) corre o código do contrato em cada node da rede em simultâneo." },
-      { "label": "Atualizar", "who": "O registo partilhado", "desc": "As alterações de estado são registadas na blockchain — permanentes, transparentes e acordadas por consenso." },
-      { "label": "Emitir", "who": "Apps à escuta", "desc": "Os eventos são emitidos e registados on-chain, notificando os sistemas off-chain (front-ends, indexadores, oracles)." }
+      {
+        "label": "Deploy",
+        "who": "Programador",
+        "desc": "O código do contrato é compilado e carregado para a blockchain. Obtém um endereço permanente — imutável a partir deste ponto."
+      },
+      {
+        "label": "Acionar",
+        "who": "Utilizador ou sistema",
+        "desc": "Um utilizador ou sistema envia uma transação para o endereço do contrato, chamando uma função com os dados necessários."
+      },
+      {
+        "label": "Executar",
+        "who": "Todos os nós",
+        "desc": "A EVM (ou VM equivalente) corre o código do contrato em cada node da rede em simultâneo."
+      },
+      {
+        "label": "Atualizar",
+        "who": "O registo partilhado",
+        "desc": "As alterações de estado são registadas na blockchain — permanentes, transparentes e acordadas por consenso."
+      },
+      {
+        "label": "Emitir",
+        "who": "Apps à escuta",
+        "desc": "Os eventos são emitidos e registados on-chain, notificando os sistemas off-chain (front-ends, indexadores, oracles)."
+      }
     ],
     "bridge": "Cinco caixas são abstratas. A seguir, acompanha um negócio real, um pagamento em escrow, ao longo de todos os passos.",
     "bridgeCta": "Ver a execução ↓"
@@ -330,7 +449,14 @@
       "confirmDelivery() → Ana"
     ],
     "gasNote": "Quem envia a transação paga a execução.",
-    "hood": ["payable", "require()", "msg.sender", "revert", "emit", "event log"]
+    "hood": [
+      "payable",
+      "require()",
+      "msg.sender",
+      "revert",
+      "emit",
+      "event log"
+    ]
   },
   "solidity": {
     "pickHint": "Passa o rato ou clica numa letra para a encontrar no código",
@@ -338,14 +464,38 @@
     "heading": "Ler um Smart Contract",
     "subtitle": "Opcional. Não vais escrever Solidity neste curso; um contrato anotado mostra que é código legível, não uma caixa negra.",
     "annotations": [
-      { "title": "Declaração do Contrato",      "desc": "Como uma classe em POO. Todo o estado e funções vivem lá dentro. Depois do deploy, este código é imutável no seu endereço na blockchain." },
-      { "title": "Variáveis de Estado",         "desc": "Armazenadas permanentemente on-chain. public cria uma função getter automaticamente. Cada escrita custa gas — as leituras são grátis." },
-      { "title": "Mapping (Armazenamento Chave→Valor)", "desc": "mapping(address => uint256) é o equivalente on-chain de uma tabela de base de dados. Cada endereço Ethereum mapeia para um saldo de token. Não é iterável — tens de saber a chave." },
-      { "title": "Evento",                      "desc": "Registado na blockchain mas NÃO armazenado no estado. Barato de emitir (~375 gas). Os campos indexed permitem pesquisa off-chain eficiente. É assim que os exploradores de blocos mostram as transferências de tokens." },
-      { "title": "Constructor",                 "desc": "Corre exatamente uma vez no deploy. Define o nome, o símbolo e o fornecimento total do token. Depois disso, nunca mais corre — o estado fica bloqueado tal como implementado." },
-      { "title": "msg.sender",                  "desc": "O endereço que chamou esta função — no constructor, é o deployer. Todo o fornecimento inicial vai para ele. Uma variável de segurança crítica: valida sempre quem é o msg.sender." },
-      { "title": "Função",                      "desc": "external significa que só quem chama de fora pode invocar isto (não o próprio contrato). public permite chamadas externas e internas. Cada função que altera o estado custa gas." },
-      { "title": "require (Cláusula de Guarda)", "desc": "Se a condição for falsa, toda a transação reverte — sem alterações de estado, sem reembolso de gas pela execução já feita. Este é o passo Checks no Checks-Effects-Interactions." }
+      {
+        "title": "Declaração do Contrato",
+        "desc": "Como uma classe em POO. Todo o estado e funções vivem lá dentro. Depois do deploy, este código é imutável no seu endereço na blockchain."
+      },
+      {
+        "title": "Variáveis de Estado",
+        "desc": "Armazenadas permanentemente on-chain. public cria uma função getter automaticamente. Cada escrita custa gas — as leituras são grátis."
+      },
+      {
+        "title": "Mapping (Armazenamento Chave→Valor)",
+        "desc": "mapping(address => uint256) é o equivalente on-chain de uma tabela de base de dados. Cada endereço Ethereum mapeia para um saldo de token. Não é iterável — tens de saber a chave."
+      },
+      {
+        "title": "Evento",
+        "desc": "Registado na blockchain mas NÃO armazenado no estado. Barato de emitir (~375 gas). Os campos indexed permitem pesquisa off-chain eficiente. É assim que os exploradores de blocos mostram as transferências de tokens."
+      },
+      {
+        "title": "Constructor",
+        "desc": "Corre exatamente uma vez no deploy. Define o nome, o símbolo e o fornecimento total do token. Depois disso, nunca mais corre — o estado fica bloqueado tal como implementado."
+      },
+      {
+        "title": "msg.sender",
+        "desc": "O endereço que chamou esta função — no constructor, é o deployer. Todo o fornecimento inicial vai para ele. Uma variável de segurança crítica: valida sempre quem é o msg.sender."
+      },
+      {
+        "title": "Função",
+        "desc": "external significa que só quem chama de fora pode invocar isto (não o próprio contrato). public permite chamadas externas e internas. Cada função que altera o estado custa gas."
+      },
+      {
+        "title": "require (Cláusula de Guarda)",
+        "desc": "Se a condição for falsa, toda a transação reverte — sem alterações de estado, sem reembolso de gas pela execução já feita. Este é o passo Checks no Checks-Effects-Interactions."
+      }
     ]
   },
   "execution": {
@@ -411,8 +561,8 @@
     "heading": "Novas Capacidades",
     "subtitle": "Cinco coisas que os smart contracts tornam possíveis e que nenhuma tecnologia anterior conseguia.",
     "realExample": "Exemplo real",
-    "whyLabel": "Why build with them: ",
-    "whyBody": "no intermediary to pay or trust, global reach by default, public rules anyone can verify, and execution with no office hours.",
+    "whyLabel": "Porque construir com eles: ",
+    "whyBody": "sem intermediário a pagar ou em quem confiar, alcance global por defeito, regras públicas que qualquer pessoa pode verificar, e execução sem horário de expediente.",
     "items": [
       {
         "title": "Composability Sem Permissão",
@@ -657,8 +807,14 @@
     },
     "formulaExample": "ex.: 21.000 gas × 15 gwei = 0,000315 ETH",
     "levers": [
-      { "label": "Rede congestionada", "desc": "As taxas podem subir 10–100× numa corrida, por isso um negócio tem de orçamentar os picos." },
-      { "label": "Layer 2",            "desc": "Rollups como a Arbitrum ou a Base correm o mesmo contrato por uma fração da taxa." }
+      {
+        "label": "Rede congestionada",
+        "desc": "As taxas podem subir 10–100× numa corrida, por isso um negócio tem de orçamentar os picos."
+      },
+      {
+        "label": "Layer 2",
+        "desc": "Rollups como a Arbitrum ou a Base correm o mesmo contrato por uma fração da taxa."
+      }
     ],
     "ladderLabel": "Verificação rápida",
     "ladderPrompt": "Que operação custa mais? Toca no teu palpite.",
@@ -669,11 +825,26 @@
     "ladderExplain": "O deploy guarda cada byte de código em todos os nós para sempre, e escrever dados é a segunda coisa mais cara que um contrato faz. Ler é grátis.",
     "ladderNote": "As barras são ilustrativas, não estão à escala.",
     "ops": [
-      { "label": "Ler um valor público",                "gasLabel": "grátis" },
-      { "label": "Emitir um evento",                    "gasLabel": "desde 375 gas" },
-      { "label": "Enviar ETH (transferência simples)",  "gasLabel": "21.000 gas" },
-      { "label": "Escrever num novo slot de armazenamento", "gasLabel": "~22.100 gas" },
-      { "label": "Fazer deploy de um novo contrato",    "gasLabel": "500k+ gas" }
+      {
+        "label": "Ler um valor público",
+        "gasLabel": "grátis"
+      },
+      {
+        "label": "Emitir um evento",
+        "gasLabel": "desde 375 gas"
+      },
+      {
+        "label": "Enviar ETH (transferência simples)",
+        "gasLabel": "21.000 gas"
+      },
+      {
+        "label": "Escrever num novo slot de armazenamento",
+        "gasLabel": "~22.100 gas"
+      },
+      {
+        "label": "Fazer deploy de um novo contrato",
+        "gasLabel": "500k+ gas"
+      }
     ]
   },
   "oracle": {
@@ -985,18 +1156,46 @@
       "sc": "Smart contract",
       "buyer": "Compradora",
       "seller": "Vendedor",
-      "middlemen": ["Banco", "Corretor", "Agente de escrow", "Notário"],
+      "middlemen": [
+        "Banco",
+        "Corretor",
+        "Agente de escrow",
+        "Notário"
+      ],
       "contract": "Contrato de escrow",
-      "statsTrad": ["4 intermediários", "Uma comissão em cada passo", "Liquida em dias"],
-      "statsSc": ["1 contrato público", "Uma taxa de rede", "Liquida em minutos"],
+      "statsTrad": [
+        "4 intermediários",
+        "Uma comissão em cada passo",
+        "Liquida em dias"
+      ],
+      "statsSc": [
+        "1 contrato público",
+        "Uma taxa de rede",
+        "Liquida em minutos"
+      ],
       "note": "Ilustrativo"
     },
     "cards": [
-      { "title": "Desintermediação",          "desc": "Execução peer-to-peer. Sem necessidade de bancos, corretores ou serviços de escrow para que o acordo se concretize." },
-      { "title": "Automação de Processos",    "desc": "Regras autónomas \"se X, então Y\" executam no momento em que as condições se cumprem — sem passo de aprovação manual." },
-      { "title": "Sem Confiança e Transparente", "desc": "A confiança passa das pessoas para o código + consenso. Todas as ações são verificáveis, auditáveis e globais. Once deployed, no party can change the rules, including the issuer." },
-      { "title": "Redução de Custos",         "desc": "Elimina intermediários, papelada manual e supervisão jurídica contínua. Reduz custos de escrow, reconciliação e conformidade." },
-      { "title": "Novas Cadeias de Valor",    "desc": "Tornam-se possíveis modelos de negócio, produtos e ecossistemas inteiramente novos — DAOs, ativos tokenizados, pagamentos M2M." }
+      {
+        "title": "Desintermediação",
+        "desc": "Execução peer-to-peer. Sem necessidade de bancos, corretores ou serviços de escrow para que o acordo se concretize."
+      },
+      {
+        "title": "Automação de Processos",
+        "desc": "Regras autónomas \"se X, então Y\" executam no momento em que as condições se cumprem — sem passo de aprovação manual."
+      },
+      {
+        "title": "Sem Confiança e Transparente",
+        "desc": "A confiança passa das pessoas para o código + consenso. Todas as ações são verificáveis, auditáveis e globais. Once deployed, no party can change the rules, including the issuer."
+      },
+      {
+        "title": "Redução de Custos",
+        "desc": "Elimina intermediários, papelada manual e supervisão jurídica contínua. Reduz custos de escrow, reconciliação e conformidade."
+      },
+      {
+        "title": "Novas Cadeias de Valor",
+        "desc": "Tornam-se possíveis modelos de negócio, produtos e ecossistemas inteiramente novos — DAOs, ativos tokenizados, pagamentos M2M."
+      }
     ],
     "patternLabel": "O padrão:",
     "patternBody": " os negócios tradicionais centralizam a confiança num intermediário. Os negócios nativos de smart contracts distribuem essa confiança em código + consenso e depois constroem novas primitivas económicas por cima — composability, atomicidade e alcance global. Build one when many parties must share one record without a referee; otherwise a database is cheaper. A próxima secção explora onde isto funciona na prática."
@@ -1055,25 +1254,25 @@
   },
   "keyPoints": {
     "s2-web3": "Web3 moves trust from the company running the service to the rules running the network — that is the product change.",
-    "s2-dapp": "The blockchain is one layer of a dApp; the website, data feeds and storage are ordinary servers that someone controls.",
+    "s2-dapp": "A blockchain é uma camada de uma dApp; o site, os feeds de dados e o armazenamento são servidores comuns que alguém controla.",
     "s2-ex-stack": "Only the contract is decentralised by default — every other box in the stack is a vendor you still depend on.",
     "s2-vs": "Web2 apps can change the rules on you overnight; Web3 apps make the rules public and hard to change — for better and worse.",
     "s2-components": "State, functions, conditions, events, addresses — five words that let you follow any contract summary in a meeting.",
     "s2-workflow": "Once deployed, nobody triggers the contract — a transaction does, and the result is final on every node at once.",
-    "s2-run": "A contract does nothing until someone calls it; then it checks, updates and announces, the same way for everyone.",
+    "s2-run": "Um contrato não faz nada até alguém o chamar; depois verifica, atualiza e anuncia, da mesma forma para toda a gente.",
     "s2-solidity": "You will never write this — but knowing a contract is readable code, not a black box, changes how you question a vendor.",
     "s2-execution": "Thousands of machines compute the same result, so the result is trustworthy — and slow, expensive and public.",
     "s2-capabilities": "The new capability is not automation — it is automation that no single party, including the operator, can override.",
-    "s2-liquidity": "A lending pool turns idle crypto into yield: borrowers pay the interest, and code, not a bank, sits in the middle.",
-    "s2-flash": "A flash loan is safe for the lender for one reason: the transaction repays it in full, or it never happened.",
-    "s2-gas": "Every step costs real money, so good design keeps heavy data off-chain and puts only the proof on-chain.",
-    "s2-standards": "Standards are why one wallet works with thousands of tokens.",
-    "s2-oracle-why": "A smart contract is blind by design: it sees only what is already on its own chain.",
-    "s2-oracle-what": "An oracle does not make a contract smarter; it puts outside facts on-chain where the contract can read them.",
-    "s2-oracle-how": "Many reporters and a median replace \"trust this one company\" with \"trust that most of them are honest\".",
-    "s2-oracle-risks": "The chain executes faithfully on whatever the oracle says: wrong data in, wrong payout out.",
-    "s2-oracle-paris": "Before trusting an automated payout, ask which exact source decides, and who can touch it.",
-    "s2-oracle-attack": "A smart contract is only as safe as the oracle feeding it.",
+    "s2-liquidity": "Uma pool de empréstimos transforma cripto parada em rendimento: quem pede emprestado paga os juros, e é o código, não um banco, que está no meio.",
+    "s2-flash": "Um flash loan é seguro para quem empresta por uma razão: a transação devolve-o na totalidade, ou nunca aconteceu.",
+    "s2-gas": "Cada passo custa dinheiro real, por isso um bom desenho mantém os dados pesados off-chain e põe apenas a prova on-chain.",
+    "s2-standards": "Os standards são a razão por que uma só carteira funciona com milhares de tokens.",
+    "s2-oracle-why": "Um smart contract é cego por desenho: só vê o que já está na sua própria chain.",
+    "s2-oracle-what": "Um oracle não torna um contrato mais inteligente; põe factos externos on-chain onde o contrato os pode ler.",
+    "s2-oracle-how": "Muitos informadores e uma mediana substituem \"confia nesta empresa\" por \"confia que a maioria deles é honesta\".",
+    "s2-oracle-risks": "A chain executa fielmente o que o oracle disser: dados errados à entrada, pagamento errado à saída.",
+    "s2-oracle-paris": "Antes de confiar num pagamento automático, pergunta que fonte exata decide, e quem lhe consegue tocar.",
+    "s2-oracle-attack": "Um smart contract é apenas tão seguro quanto o oracle que o alimenta.",
     "s2-reshape": "Smart-contract businesses earn from protocols and tokens, not from being the trusted middleman — the revenue model moves."
   }
 }

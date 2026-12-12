@@ -791,15 +791,15 @@
     }
   },
   "keyPoints": {
-    "s6-why": "Shipping a contract is a short, repeatable routine: standard, template, tool, testnet.",
-    "s6-erc": "A standard is a promise about your contract's buttons, so tools built by strangers work with it.",
-    "s6-eip": "A standard is not decreed. Anyone can propose it, editors check its form, and open review makes it Final.",
-    "s6-template": "The safest line of code is the one you did not have to write.",
-    "s6-where": "A testnet is a dress rehearsal: same tools, same steps, nothing at stake.",
-    "s6-deploy": "Do these four steps once on a testnet and you know the routine: mainnet is the same, with real money.",
-    "s6-hosting": "The host serves the site, an RPC provider reads the chain, the wallet writes to it. The contract itself is already hosted, by the network.",
-    "s6-events": "A transaction writes on-chain and costs gas. The contract then emits an event, and everything off-chain reacts to it.",
-    "s6-deeper": "The contract is the smallest part of the product. Everything around it is ordinary software."
+    "s6-why": "Pôr um contrato no ar é uma rotina curta e repetível: standard, template, ferramenta, testnet.",
+    "s6-erc": "Um standard é uma promessa sobre os botões do teu contrato, para que ferramentas feitas por estranhos funcionem com ele.",
+    "s6-eip": "Um standard não é decretado. Qualquer pessoa o pode propor, os editores verificam a sua forma, e a revisão aberta torna-o Final.",
+    "s6-template": "A linha de código mais segura é a que não tiveste de escrever.",
+    "s6-where": "Uma testnet é um ensaio geral: as mesmas ferramentas, os mesmos passos, nada em jogo.",
+    "s6-deploy": "Faz estes quatro passos uma vez numa testnet e ficas a saber a rotina: a mainnet é igual, com dinheiro real.",
+    "s6-hosting": "O alojamento serve o site, um fornecedor de RPC lê a chain, a carteira escreve nela. O próprio contrato já está alojado, pela rede.",
+    "s6-events": "Uma transação escreve on-chain e custa gas. O contrato emite depois um evento, e tudo o que está off-chain reage a ele.",
+    "s6-deeper": "O contrato é a parte mais pequena do produto. Tudo à sua volta é software comum."
   },
   "takeaways": {
     "title": "Secção 06 — Conclusões",
