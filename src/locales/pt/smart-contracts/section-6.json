@@ -2,7 +2,7 @@
   "chapters": {
     "s6-why": "Porquê: desenho → live",
     "s6-erc": "🧩 Standards ERC",
-    "s6-eip": "🧩 EIP → Standard",
+    "s6-eip": "🧩 EIP → Padrão",
     "s6-template": "Template Validado",
     "s6-ai": "🧩 Desenvolver com IA",
     "s6-where": "🧩 Ferramenta & Rede",
@@ -35,7 +35,7 @@
     },
     "steps": [
       {
-        "label": "Standard",
+        "label": "Padrão",
         "desc": "Constrói segundo um formato que o ecossistema já suporta: um ERC."
       },
       {
@@ -47,14 +47,14 @@
         "desc": "Escolhe onde o escreves e em que chain ele vai viver."
       },
       {
-        "label": "Deploy",
+        "label": "Implementar",
         "desc": "Põe-no tu mesmo numa testnet e envia-lhe uma transação."
       }
     ],
     "deployChips": [
       "carteira",
       "testnet",
-      "deploy",
+      "implementar",
       "1 transação"
     ],
     "bridge": "A seguir, na Secção 8: um trabalho prático em que envias uma transação real para um contrato numa testnet. Estes slides são o mapa.",
@@ -130,7 +130,7 @@
     "flows": [
       "pull request",
       "revisão",
-      "last call"
+      "última chamada"
     ],
     "hint": "Clica num estado, ou usa o botão para avançar",
     "stageOf": "Estado {{n}} de {{total}}",
@@ -224,7 +224,7 @@
     "kicker": "Passo 2 · Template",
     "heading": "Não escrevas de raiz: adapta um template validado",
     "subtitle": "A OpenZeppelin publica implementações open-source e auditadas dos standards. Herdas uma e acrescentas apenas o que é teu.",
-    "fileName": "MyToken.sol",
+    "fileName": "MeuToken.sol",
     "parts": [
       {
         "label": "Importar",
@@ -292,8 +292,8 @@
     "real": {
       "label": "Contratos reais · verificados no Etherscan",
       "badge": "Mainnet",
-      "code": "Code",
-      "readProxy": "Read as Proxy",
+      "code": "Código",
+      "readProxy": "Ler como Proxy",
       "contracts": {
         "usdc": {
           "note": "Stablecoin da Circle. Este endereço é um proxy: não tem lógica e reencaminha cada chamada para um contrato de implementação. Code abre a implementação, Read as Proxy o endereço principal. O emissor pode atualizar, pausar e congelar."
@@ -458,7 +458,7 @@
         "bridge": "até uma rede de testes cobra gas. O ETH de teste paga-o exatamente como o ETH real, mas é gratuito e não tem valor real."
       },
       {
-        "label": "Deploy",
+        "label": "Implementar",
         "title": "Faz deploy do contrato",
         "actions": [
           "Abre o Remix, cola o contrato e carrega em Compile.",
@@ -791,15 +791,15 @@
     }
   },
   "keyPoints": {
-    "s6-why": "Shipping a contract is a short, repeatable routine: standard, template, tool, testnet.",
-    "s6-erc": "A standard is a promise about your contract's buttons, so tools built by strangers work with it.",
-    "s6-eip": "A standard is not decreed. Anyone can propose it, editors check its form, and open review makes it Final.",
-    "s6-template": "The safest line of code is the one you did not have to write.",
-    "s6-where": "A testnet is a dress rehearsal: same tools, same steps, nothing at stake.",
-    "s6-deploy": "Do these four steps once on a testnet and you know the routine: mainnet is the same, with real money.",
-    "s6-hosting": "The host serves the site, an RPC provider reads the chain, the wallet writes to it. The contract itself is already hosted, by the network.",
-    "s6-events": "A transaction writes on-chain and costs gas. The contract then emits an event, and everything off-chain reacts to it.",
-    "s6-deeper": "The contract is the smallest part of the product. Everything around it is ordinary software."
+    "s6-why": "Publicar um contrato é uma rotina curta e repetível: padrão, template, ferramenta, testnet.",
+    "s6-erc": "Um padrão é uma promessa sobre os botões do teu contrato, para que ferramentas construídas por estranhos funcionem com ele sem configuração.",
+    "s6-eip": "Um padrão não é decretado. Qualquer um pode propor um, os editores verificam a forma, e a revisão aberta constrói o consenso.",
+    "s6-template": "A linha de código mais segura é a que não tiveste de escrever.",
+    "s6-where": "Uma testnet é um ensaio geral: mesmas ferramentas, mesmos passos, nada em jogo.",
+    "s6-deploy": "Faz estes quatro passos uma vez numa testnet e conheces a rotina: a mainnet é a mesma, com ETH real.",
+    "s6-hosting": "O host serve o site, um provedor RPC lê a chain, a carteira escreve nela. O contrato não sabe que há um site.",
+    "s6-events": "Uma transação escreve on-chain e custa gas. O contrato depois emite um evento, e tudo o resto — indexação, UI, alertas — acontece off-chain.",
+    "s6-deeper": "O contrato é a menor parte do produto. Tudo à volta é software normal: JavaScript, APIs, bases de dados."
   },
   "takeaways": {
     "title": "Secção 06 — Conclusões",

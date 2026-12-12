@@ -1,65 +1,65 @@
 {
   "groups": {
-    "g-s7-problem": "The Problem",
-    "g-s7-idea": "The Idea",
-    "g-s7-business": "In Business",
+    "g-s7-problem": "O Problema",
+    "g-s7-idea": "A Ideia",
+    "g-s7-business": "Nos Negócios",
     "g-s7-scope": "Alcance e Limites",
-    "g-s7-law": "Privacy & the Law",
-    "g-s7-wrap": "Wrap Up"
+    "g-s7-law": "Privacidade & a Lei",
+    "g-s7-wrap": "Fechar"
   },
   "chapters": {
-    "s7-public": "Public ≠ Private",
+    "s7-public": "Público ≠ Privado",
     "s7-zk": "ZK: A Ideia",
     "s7-waldo": "ZK: Onde Está o Wally?",
     "s7-envelopes": "ZK: 100 Envelopes",
-    "s7-kyc": "KYC Without Identity",
-    "s7-live": "ZK in Production",
+    "s7-kyc": "KYC Sem Identidade",
+    "s7-live": "ZK em Produção",
     "s7-jobs": "Dois Trabalhos do ZK",
     "s7-limits": "O Que o ZK Não Faz",
-    "s7-approaches": "Four Ways to Privacy",
+    "s7-approaches": "Quatro Vias para a Privacidade",
     "s7-tornado": "Tornado Cash",
-    "s7-disclosure": "Selective Disclosure",
+    "s7-disclosure": "Divulgação Seletiva",
     "s7-quiz": "Quiz",
-    "s7-takeaways": "Takeaways"
+    "s7-takeaways": "Pontos-Chave"
   },
   "title": {
     "sectionNumber": "SECÇÃO 07",
-    "title": "Zero-Knowledge & Privacy",
-    "subtitle": "Prove what matters, reveal nothing else — what ZK and privacy unlock for business"
+    "title": "Zero-Knowledge e Privacidade",
+    "subtitle": "Prova o que importa, não reveles mais nada — o que ZK e privacidade desbloqueiam para os negócios"
   },
   "ui": {
-    "hood": "under the hood →",
-    "recap": "Already covered",
-    "keyPoint": "Key point",
+    "hood": "sob o capô →",
+    "recap": "Já coberto",
+    "keyPoint": "Ponto-chave",
     "deeper": "Para aprofundar"
   },
   "privacy": {
     "business": [
-      "Payroll on-chain = every salary public",
-      "Suppliers can read your volumes and margins",
-      "Competitors watch your treasury move in real time"
+      "Payroll on-chain = cada salário público",
+      "Os fornecedores podem ver os teus volumes e margens",
+      "Os concorrentes veem o teu tesouro mover-se em tempo real"
     ],
-    "businessLabel": "Why a business cares",
-    "traceCaption": "Anyone can follow the same trail, backwards and forwards, forever.",
+    "businessLabel": "Porque importa a um negócio",
+    "traceCaption": "Qualquer um pode seguir o mesmo trilho, para trás e para a frente, para sempre.",
     "trace": [
       {
         "who": "Exchange",
-        "note": "knows your name (KYC)"
+        "note": "conhece o teu nome (KYC)"
       },
       {
-        "who": "Your wallet",
-        "note": "0xA1b2… — now linked to you"
+        "who": "A tua carteira",
+        "note": "0xA1b2… — agora ligada a ti"
       },
       {
-        "who": "Landlord",
-        "note": "rent, every month"
+        "who": "Senhorio",
+        "note": "renda, todos os meses"
       },
       {
-        "who": "Charity",
-        "note": "a donation you'd rather keep quiet"
+        "who": "Caridade",
+        "note": "uma doação que preferes manter em privado"
       }
     ],
-    "traceLabel": "How one link exposes everything",
+    "traceLabel": "Como uma ligação expõe tudo",
     "heading": "Uma chain pública não é privada",
     "subtitle": "Cada endereço, saldo e transferência é visível para qualquer pessoa, para sempre. Pseudónimo não é anónimo: uma única ligação ao teu nome expõe todo o teu histórico. Fora da chain, um salário ou um extrato bancário é privado por defeito; querer o mesmo on-chain é normal, não é suspeito.",
     "normalLabel": "Uma transação pública normal",
@@ -76,44 +76,44 @@
     "trickD": ", ou ",
     "trickStrong4": "quanto",
     "trickE": ".",
-    "trickCaption": "That trick has a name: zero-knowledge proofs. Next slide.",
-    "trickLabel": "The way out"
+    "trickCaption": "Esse truque tem um nome: provas de conhecimento zero. Próximo diapositivo.",
+    "trickLabel": "A saída"
   },
   "zkp": {
     "more": [
       {
         "icon": "🔑",
-        "text": "Log in by proving you know the password — without typing it anywhere."
+        "text": "Entra provando que conheces a palavra-passe — sem a escrever em lado nenhum."
       },
       {
         "icon": "🏠",
-        "text": "Prove your salary clears a mortgage threshold — without handing over the payslip."
+        "text": "Prova que o teu salário ultrapassa o limiar de uma hipoteca — sem entregar o recibo de vencimento."
       },
       {
         "icon": "🧑",
-        "text": "Prove you are one unique human — without saying which human."
+        "text": "Prova que és um humano único — sem dizer qual humano."
       }
     ],
-    "moreLabel": "Same trick, other doors",
+    "moreLabel": "Mesmo truque, outras portas",
     "demo": {
-      "badge": "Try it",
-      "youLabel": "You, at the door",
-      "pick": "Pick how you prove you're over 18:",
-      "passportBtn": "🛂 Show my passport",
-      "proofBtn": "🔐 Show a ZK proof",
-      "bouncerLabel": "What the bouncer now knows",
-      "idle": "Choose an option on the left…",
-      "verdict": "Over 18 ✓",
+      "badge": "Experimenta",
+      "youLabel": "Tu, à porta",
+      "pick": "Escolhe como proves que tens mais de 18:",
+      "passportBtn": "🛂 Mostrar o meu passaporte",
+      "proofBtn": "🔐 Mostrar uma prova ZK",
+      "bouncerLabel": "O que o porteiro agora sabe",
+      "idle": "Escolhe uma opção à esquerda…",
+      "verdict": "Com mais de 18 ✓",
       "leaked": [
-        "Full name",
-        "Home address",
-        "Nationality",
-        "Exact birth date",
-        "Photo"
+        "Nome completo",
+        "Morada",
+        "Nacionalidade",
+        "Data de nascimento exata",
+        "Fotografia"
       ],
-      "hidden": "— stays with you",
-      "leakedCountPassport": "1 fact proven · 5 facts leaked",
-      "leakedCountProof": "1 fact proven · 0 facts leaked"
+      "hidden": "— fica contigo",
+      "leakedCountPassport": "1 facto provado · 5 factos revelados",
+      "leakedCountProof": "1 facto provado · 0 factos revelados"
     },
     "heading": "Zero-Knowledge Proofs — a ideia única",
     "subtitle": "Esquece a matemática. Uma frase e um exemplo do dia a dia bastam para a perceberes.",
@@ -230,12 +230,12 @@
     "classicBody": "\"a gruta mágica\": a Alice sai pelo lado que o verificador gritar. Quem faz bluff acerta metade das vezes, por isso 20 saídas certas seguidas seriam um acaso de um num milhão."
   },
   "zkIdentity": {
-    "heading": "KYC without handing over your identity",
-    "subtitle": "Step by step. Any ZK-capable platform can run this pattern.",
+    "heading": "KYC sem entregar a tua identidade",
+    "subtitle": "Passo a passo. Qualquer plataforma com capacidade ZK pode executar este padrão.",
     "actors": [
-      "Bank",
-      "Your wallet",
-      "The app"
+      "Banco",
+      "A tua carteira",
+      "A app"
     ],
     "steps": [
       {
@@ -251,71 +251,71 @@
         "desc": "O smart contract da app verifica a prova e deixa-te entrar. O teu nome e a tua data de nascimento nunca saem da tua carteira — nem o operador da app os consegue ler."
       }
     ],
-    "businessLabel": "Why a business cares",
+    "businessLabel": "Porque importa a um negócio",
     "business": [
-      "No database of passports to leak — far less GDPR exposure",
-      "Onboarding in seconds, reusable across every service that trusts the issuer",
-      "Regulators still get what they need: proof the check was done, on demand"
+      "Sem base de dados de passaportes a vazar — muito menos exposição ao GDPR",
+      "Integração em segundos, reutilizável em cada serviço que confie no emitente",
+      "Os reguladores ainda obtêm o que precisam: prova de que a verificação foi feita, a pedido"
     ],
     "footA": "Mesmo padrão: ",
     "footStrong": "votação privada · prova de solvência · registos médicos · triagem de sanções",
     "footB": " — em qualquer caso onde a pergunta é \"isto é verdade?\" sem \"quem és tu?\"."
   },
   "zkApps": {
-    "heading": "ZK in production today",
-    "subtitle": "Six live products. Each one proves a business fact without opening the books.",
-    "propsLabel": "Three properties",
+    "heading": "ZK em produção hoje",
+    "subtitle": "Seis produtos em funcionamento. Cada um prova um facto de negócio sem abrir os livros.",
+    "propsLabel": "Três propriedades",
     "props": [
       {
-        "t": "True claims always pass",
-        "d": "If you really are over 18, the proof always works."
+        "t": "Afirmações verdadeiras passam sempre",
+        "d": "Se realmente tens mais de 18, a prova funciona sempre."
       },
       {
-        "t": "False claims always fail",
-        "d": "No clever trick lets a 16-year-old forge the proof."
+        "t": "Afirmações falsas falham sempre",
+        "d": "Nenhum truque esperto permite a um jovem de 16 forjar a prova."
       },
       {
-        "t": "Nothing else leaks",
-        "d": "The checker learns the yes/no — and nothing more."
+        "t": "Nada mais é revelado",
+        "d": "O verificador aprende o sim/não — e nada mais."
       }
     ],
-    "doesLabel": "Lets you",
+    "doesLabel": "Permite-te",
     "items": [
       {
-        "name": "Private payments",
-        "who": "Zcash shielded transactions",
-        "does": "Send money where sender, receiver and amount stay hidden, yet the network still proves the payment is valid.",
-        "since": "Payments · live since 2016"
+        "name": "Pagamentos privados",
+        "who": "Transações protegidas Zcash",
+        "does": "Enviar dinheiro onde remetente, destinatário e montante ficam ocultos, mas a rede ainda prova que a transação é válida.",
+        "since": "Pagamentos · em funcionamento desde 2016"
       },
       {
-        "name": "Proof of reserves",
-        "who": "Binance · OKX (zk-based PoR)",
-        "does": "Let an exchange prove it holds every customer's deposit — without publishing any customer's balance.",
-        "since": "Finance · since 2023"
+        "name": "Prova de reservas",
+        "who": "Binance · OKX (PoR baseado em zk)",
+        "does": "Permite a uma exchange provar que detém o depósito de cada cliente — sem publicar os saldos dos clientes.",
+        "since": "Finanças · desde 2023"
       },
       {
-        "name": "Proof of personhood",
+        "name": "Prova de personalidade",
         "who": "World ID (Worldcoin)",
-        "does": "Prove to an app that you are a unique human — without revealing which human.",
-        "since": "Identity · live since 2023"
+        "does": "Prova a uma app que és um humano único — sem revelar qual humano.",
+        "since": "Identidade · em funcionamento desde 2023"
       },
       {
-        "name": "Compliance proofs",
+        "name": "Provas de conformidade",
         "who": "Privacy Pools (Ethereum mainnet)",
-        "does": "Prove your funds do not come from a flagged source — without revealing your transaction history.",
-        "since": "Compliance · live Mar 2025"
+        "does": "Prova que os teus fundos não provêm de uma fonte sinalizada — sem revelar o teu histórico de transações.",
+        "since": "Conformidade · em funcionamento Mar 2025"
       },
       {
-        "name": "Private voting",
+        "name": "Votação privada",
         "who": "MACI (Ethereum Foundation PSE) · Vocdoni",
-        "does": "Vote in an election anyone can audit, where nobody — not even the organiser — can see your ballot.",
-        "since": "Governance · in use since 2021"
+        "does": "Votar numa eleição que qualquer um pode auditar, onde ninguém — nem sequer o organizador — pode ver o teu voto.",
+        "since": "Governação · em uso desde 2021"
       },
       {
-        "name": "zkTLS / web proofs",
+        "name": "zkTLS / provas web",
         "who": "Reclaim Protocol · Opacity · TLSNotary",
-        "does": "Prove a fact from any website you log into (bank balance above X, your driver rating) without sharing your password or a screenshot.",
-        "since": "Web data · 2023+"
+        "does": "Prova um facto de qualquer website em que inicies sessão (saldo bancário acima de X, a tua classificação de condutor) sem revelar mais nada.",
+        "since": "Dados web · 2023+"
       }
     ]
   },
@@ -468,37 +468,37 @@
     ]
   },
   "privacyRegulation": {
-    "cypherpunk": "The Cypherpunks (Course 01) said privacy is a precondition for freedom; regulators say untraceable money is a precondition for crime. Both are partly right, which is why selective disclosure (next slide) matters.",
-    "recapFreedom": "Course 01 · Prologue — the Cypherpunks: privacy as a precondition for freedom",
-    "cypherpunkLabel": "Back to Course 01",
-    "truthB": "The same tools protected ordinary people from surveillance — and sanctioning code punished users who had done nothing wrong.",
-    "truthA": "Privacy tools really did shield a state-sponsored hacking group's loot. Regulators had a genuine problem.",
-    "truthsLabel": "Two things are true at once",
+    "cypherpunk": "Os Cypherpunks (Curso 01) disseram que a privacidade é uma condição prévia para a liberdade; os reguladores dizem que é inrastreável até ser explorada. Esta tensão não está resolvida.",
+    "recapFreedom": "Curso 01 · Prólogo — os Cypherpunks: privacidade como condição prévia para a liberdade",
+    "cypherpunkLabel": "De volta ao Curso 01",
+    "truthB": "As mesmas ferramentas protegeram pessoas comuns da vigilância — e sancionar o código puniu tanto os inocentes como os culpados.",
+    "truthA": "As ferramentas de privacidade realmente protegeram o butim de um grupo de hackers patrocinados pelo Estado. Os reguladores tinham um motivo legítimo.",
+    "truthsLabel": "Duas coisas são verdade ao mesmo tempo",
     "story": [
       {
         "yr": "2019",
-        "t": "Tornado Cash launches",
-        "d": "A non-custodial mixer on Ethereum: deposit, wait, withdraw to a fresh address. Nobody operates it — the code simply runs."
+        "t": "Lançamento do Tornado Cash",
+        "d": "Um mixer não-custodial no Ethereum: deposita, espera, levanta para um endereço novo. Ninguém opera; o código corre autonomamente."
       },
       {
-        "yr": "Aug 2022",
-        "t": "OFAC sanctions the code",
-        "d": "The US Treasury sanctioned the smart-contract addresses themselves — a first. Its reason: ~$7B laundered, including $455M by North Korea's Lazarus Group. Ordinary users were swept in too."
+        "yr": "Ago 2022",
+        "t": "OFAC sanciona o código",
+        "d": "O Tesouro dos EUA sancionou os próprios endereços de smart contract — uma primeira vez. Razão: o Lazarus Group da Coreia do Norte usou-o para branquear mais de $455M."
       },
       {
         "yr": "2024",
-        "t": "Developers on trial",
-        "d": "Alexey Pertsev convicted in the Netherlands (64 months, under appeal); Roman Storm awaiting trial in the US. Writing privacy software itself became the legal question."
+        "t": "Programadores a julgamento",
+        "d": "Alexey Pertsev condenado nos Países Baixos (64 meses, em recurso); Roman Storm aguarda julgamento nos EUA."
       },
       {
         "yr": "Nov 2024 → Mar 2025",
-        "t": "Courts push back",
-        "d": "A US appeals court ruled immutable smart contracts are not \"property\" that can be sanctioned. OFAC delisted Tornado Cash on 21 March 2025."
+        "t": "Tribunais contradizem",
+        "d": "Um tribunal de recurso dos EUA decidiu que contratos imutáveis não são 'propriedade' que pode ser sancionada pela OFAC; os contratos foram parcialmente retirados da lista."
       },
       {
-        "yr": "Aug 2025 →",
-        "t": "Still unsettled",
-        "d": "Storm convicted on one count (unlicensed money transmission); the jury hung on laundering and sanctions charges. Samourai Wallet's founders received 4–5 years (Nov 2025)."
+        "yr": "Ago 2025 →",
+        "t": "Ainda por definir",
+        "d": "Storm condenado numa acusação (transmissão de dinheiro sem licença); o júri ficou dividido sobre branqueamento. Regras sobre ferramentas de privacidade permanecem incertas."
       }
     ],
     "heading": "A privacidade é a área mais contestada em cripto",
@@ -613,16 +613,16 @@
     ]
   },
   "keyPoints": {
-    "s7-public": "A public ledger is a permanent record; privacy has to be added on purpose.",
-    "s7-zk": "Prove it is true without showing why.",
+    "s7-public": "Um livro-razão público é um registo permanente; a privacidade tem de ser adicionada propositadamente.",
+    "s7-zk": "Prova que é verdade sem mostrar porquê.",
     "s7-waldo": "Uma prova pode convencer-te de que um segredo é conhecido sem mostrar o próprio segredo.",
     "s7-envelopes": "Verificações ao acaso que quem prova não consegue prever transformam o \"confia em mim\" em quase certeza, sem abrir tudo.",
-    "s7-kyc": "Verify the claim, not the person: the issuer vouches once and the customer reveals only what each service needs.",
-    "s7-live": "ZK is a product, not a paper: payments, solvency, identity and compliance proofs are live today.",
-    "s7-jobs": "ZK can hide the data or skip the re-checking. A ZK rollup does the second: it is cheap, not private.",
-    "s7-limits": "A proof settles one statement. What stays hidden, and whether the inputs are honest, is still a design choice.",
-    "s7-approaches": "Mixers hide everything or nothing; ZK reveals exactly what a counterparty needs.",
-    "s7-tornado": "Untraceable money shields dissidents and launderers alike; selective disclosure is the way out.",
-    "s7-disclosure": "Keep the data confidential and still prove you follow the rules."
+    "s7-kyc": "Verifica a afirmação, não a pessoa: o emitente garante uma vez e o cliente revela apenas o que é necessário.",
+    "s7-live": "ZK é um produto, não um papel: pagamentos, solvência, identidade e provas de conformidade estão em produção.",
+    "s7-jobs": "ZK pode ocultar os dados ou saltar a re-verificação. Um rollup ZK faz o segundo: é barato, não privado.",
+    "s7-limits": "Uma prova resolve uma afirmação. O que fica oculto, e se os inputs são honestos, ainda é da tua responsabilidade.",
+    "s7-approaches": "Mixers escondem tudo ou nada; ZK revela exatamente o que uma contraparte precisa.",
+    "s7-tornado": "Dinheiro não-rastreável protege dissidentes e branqueadores de igual modo; a divulgação seletiva é o caminho a seguir.",
+    "s7-disclosure": "Mantém os dados confidenciais e ainda prova que cumpres as regras."
   }
 }
