@@ -10,9 +10,9 @@
     "g-s4-wrap": "✅ Resumo"
   },
   "chapters": {
-    "s4-usecases": "Casos de Uso Reais",
     "s4-closed": "Sistemas Fechados",
     "s4-interop": "Porque Têm de Falar",
+    "s4-usecases": "Casos de Uso Reais",
     "s4-ways": "As Três Formas",
     "s4-chooser": "Qual Ligação?",
     "s4-layer0": "🧩 Layer 0: Conceito",
@@ -28,42 +28,10 @@
     "s4-quiz": "Quiz",
     "s4-takeaways": "Conclusões"
   },
-  "usecases": {
-    "heading": "Onde isto aparece na vida real",
-    "subtitle": "Seis situações do quotidiano, e como o valor circula hoje.",
-    "howLabel": "Como circula",
-    "items": [
-      {
-        "title": "Mover para uma via mais barata",
-        "scenario": "Tens ETH no Ethereum, mas uma troca custa $20 em taxas. Moves para Arbitrum ou Base, onde a mesma troca custa cêntimos.",
-        "how": "Bridge canónica de rollup (Secção 02)"
-      },
-      {
-        "title": "Usar Bitcoin em DeFi",
-        "scenario": "Queres ganhar yield em BTC dentro de uma app de empréstimos do Ethereum. Um custodiante guarda o BTC e o Ethereum recebe um token representativo.",
-        "how": "Token envolvido · risco de custodiante"
-      },
-      {
-        "title": "Uma stablecoin, várias chains",
-        "scenario": "O USDC existe nativamente em mais de uma dúzia de chains; o CCTP da Circle queima-o numa chain e emite-o noutra — sem custodiante.",
-        "how": "Emissão multi-chain nativa"
-      },
-      {
-        "title": "Itens de jogo que viajam",
-        "scenario": "Um jogo corre na sua própria chain por velocidade (Ronin, Immutable), mas os jogadores querem vender itens no Ethereum.",
-        "how": "Bridge · NFT envolvido"
-      },
-      {
-        "title": "Dados privados, liquidação pública",
-        "scenario": "Um consórcio mantém dados de fornecedores numa rede privada Fabric mas quer liquidação final ou prova de conformidade numa chain pública.",
-        "how": "Ancoragem · camada de mensagens"
-      },
-      {
-        "title": "Rotas de pagamento transfronteiriço",
-        "scenario": "Um pagamento começa como stablecoin numa chain e tem de chegar como token em moeda local noutra.",
-        "how": "Roteamento de mensagem + valor (Axelar, IBC)"
-      }
-    ]
+  "title": {
+    "sectionNumber": "SECÇÃO 04",
+    "title": "Interoperabilidade",
+    "subtitle": "Bridges cross-chain, Cosmos IBC, Layer 0 e XRP"
   },
   "ui": {
     "hood": "sob o capô →",
@@ -71,11 +39,6 @@
     "keyPoint": "Ponto-chave",
     "trustLabel": "Em quem confias",
     "riskLabel": "Onde pode falhar"
-  },
-  "title": {
-    "sectionNumber": "SECÇÃO 04",
-    "title": "Interoperabilidade",
-    "subtitle": "Bridges cross-chain, Cosmos IBC, Layer 0 e XRP"
   },
   "layer0Anim": {
     "headline": "Uma transação a viajar L2 → L1 → L0 → L1 → L2",
@@ -135,6 +98,11 @@
     }
   },
   "interop": {
+    "heading": "Porque é que as blockchains precisam de falar entre si?",
+    "subtitle": "Os sistemas fechados são seguros, mas as pessoas, o dinheiro e as aplicações não ficam numa só chain — por isso as chains precisam de uma forma de se ligar.",
+    "recap": "Bitcoin (Secção 01) · Ethereum (Secção 02) · Hyperledger Fabric (Secção 03) — cada uma é a sua própria ilha",
+    "analogyLabel": "Analogia",
+    "analogy": "Imagina o Gmail sem conseguir enviar uma mensagem para o Hotmail. As primeiras redes de email funcionavam mesmo assim: cada serviço era fechado, até todos adotarem uma norma comum (SMTP). As blockchains estão, na sua maioria, ainda na fase \"sem norma comum\".",
     "svg": {
       "noLink": "sem ligação nativa",
       "caption": "Cada ilha valida apenas o seu próprio registo. Uma moeda não consegue \"nadar\" até à outra margem."
@@ -148,11 +116,6 @@
       "marketB": "Arbitrum",
       "sameToken": "o mesmo token, dois preços"
     },
-    "analogy": "Imagina o Gmail sem conseguir enviar uma mensagem para o Hotmail. As primeiras redes de email funcionavam mesmo assim: cada serviço era fechado, até todos adotarem uma norma comum (SMTP). As blockchains estão, na sua maioria, ainda na fase \"sem norma comum\".",
-    "analogyLabel": "Analogia",
-    "recap": "Bitcoin (Secção 01) · Ethereum (Secção 02) · Hyperledger Fabric (Secção 03) — cada um é uma ilha. As empresas precisam que o valor flua entre elas.",
-    "heading": "Porque é que as blockchains precisam de falar entre si?",
-    "subtitle": "Os sistemas fechados são seguros, mas as pessoas, o dinheiro e as aplicações não ficam numa só chain — por isso as chains precisam de uma forma de se ligar.",
     "islands": {
       "title": "Três problemas que daí resultam",
       "intro": "Surgem assim que valor ou utilizadores querem mover-se entre chains fechadas.",
@@ -191,6 +154,43 @@
         }
       ]
     }
+  },
+  "usecases": {
+    "heading": "Onde isto aparece na vida real",
+    "subtitle": "Seis situações do quotidiano, e como o valor circula hoje.",
+    "howLabel": "Como circula",
+    "items": [
+      {
+        "title": "Mover para uma via mais barata",
+        "scenario": "Tens ETH no Ethereum, mas uma troca custa $20 em taxas. Moves para Arbitrum ou Base, onde a mesma troca custa cêntimos.",
+        "how": "Bridge canónica de rollup (Secção 02)"
+      },
+      {
+        "title": "Usar Bitcoin em DeFi",
+        "scenario": "Queres ganhar yield em BTC dentro de uma app de empréstimos do Ethereum. Um custodiante guarda o BTC e o Ethereum recebe um token representativo.",
+        "how": "Token envolvido · risco de custodiante"
+      },
+      {
+        "title": "Uma stablecoin, várias chains",
+        "scenario": "O USDC existe nativamente em mais de uma dúzia de chains; o CCTP da Circle queima-o numa chain e emite-o noutra — sem custodiante.",
+        "how": "Emissão multi-chain nativa"
+      },
+      {
+        "title": "Itens de jogo que viajam",
+        "scenario": "Um jogo corre na sua própria chain por velocidade (Ronin, Immutable), mas os jogadores querem vender itens no Ethereum.",
+        "how": "Bridge · NFT envolvido"
+      },
+      {
+        "title": "Dados privados, liquidação pública",
+        "scenario": "Um consórcio mantém dados de fornecedores numa rede privada Fabric mas quer liquidação final ou prova de conformidade numa chain pública.",
+        "how": "Ancoragem · camada de mensagens"
+      },
+      {
+        "title": "Rotas de pagamento transfronteiriço",
+        "scenario": "Um pagamento começa como stablecoin numa chain e tem de chegar como token em moeda local noutra.",
+        "how": "Roteamento de mensagem + valor (Axelar, IBC)"
+      }
+    ]
   },
   "interopCompare": {
     "heading": "Três formas de ligar chains",
@@ -986,16 +986,16 @@
         "bridge": {
           "verdict": "ok",
           "text": "Ancora o estado da chain privada, ou liquida tokens, através de uma bridge que o consórcio controla.",
-          "risk": "O operador da bridge é um ponto único de falha, e o regulador vai perguntar quem guarda as chaves."
+          "risk": "O operador da bridge é um ponto único de falha, e o regulador vai perguntar quem detém as chaves. Governar essa bridge torna-se o verdadeiro projeto."
         },
         "ibc": {
           "verdict": "poor",
-          "text": "Uma chain de consórcio Fabric ou Besu não suporta IBC. Terias de o reconstruir numa chain compatível.",
+          "text": "Uma chain de consórcio Fabric ou Besu não fala IBC. Terias primeiro de a reconstruir sobre uma stack compatível com IBC — uma migração, não uma integração.",
           "risk": "Uma grande reconstrução para um padrão que a chain pública que pretendes pode também não suportar."
         },
         "l0": {
           "verdict": "best",
-          "text": "Corre a chain do consórcio como L1 com permissão dentro de um Layer 0 (um L1 Avalanche ou um parachain Polkadot).",
+          "text": "Corre a chain do consórcio como uma L1 permissionada dentro de uma Layer 0 (uma L1 Avalanche ou uma parachain). Manténs os teus próprios validadores e regras, mas as mensagens para a rede pública são nativas — o modelo que a JP Morgan pilotou na Avalanche.",
           "risk": "Estás vinculado às regras, token e segurança de validadores do Layer 0 — e chegar a chains fora do clube requer ainda uma bridge."
         }
       }

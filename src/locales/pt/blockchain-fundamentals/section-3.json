@@ -33,6 +33,11 @@
     "s3-recap": "Muro de Conhecimento",
     "s3-assignment": "Trabalho"
   },
+  "title": {
+    "sectionNumber": "SECÇÃO 03",
+    "title": "O que se Segue para a Blockchain?",
+    "subtitle": "Aplicações, ecossistema, evolução da web, e o futuro da tecnologia descentralizada"
+  },
   "peek": {
     "label": "Sessão seguinte →"
   },
@@ -43,11 +48,6 @@
     "label": "Sob o capô →",
     "target": "Plataformas §2",
     "title": "A versão aprofundada está em Plataformas de Blockchain, Secção 2"
-  },
-  "title": {
-    "sectionNumber": "SECÇÃO 03",
-    "title": "O que se Segue para a Blockchain?",
-    "subtitle": "Aplicações, ecossistema, evolução da web, e o futuro da tecnologia descentralizada"
   },
   "ethereum": {
     "recapBadge": "Revisão · Secção 2",
@@ -197,7 +197,7 @@
     "trigger": {
       "example": "Pagamento mensal de salários",
       "title": "Não consegue iniciar-se a si próprio",
-      "body": "Um contrato não tem relógio. 'Pagar no dia 1' ainda precisa de alguém que envie uma transação nesse dia. Um keeper ou serviço de automação pode fazê-lo — mas aí estás a confiar nesse serviço.",
+      "body": "Um contrato não tem relógio. 'Pagar no dia 1' continua a precisar de alguém que envie uma transação no dia 1: uma pessoa, ou um bot pago para o fazer.",
       "catch": "Alguém tem sempre de puxar o gatilho.",
       "svg": {
         "alt": "A transação de uma carteira chega ao contrato; o contrato não tem temporizador próprio",
@@ -258,7 +258,7 @@
       }
     ],
     "analogy": {
-      "title": "A mesma matemática do abastecimento de um carro",
+      "title": "A mesma matemática que atestar um carro",
       "carTitle": "Viagem de carro",
       "carUnits": "40 L",
       "carPrice": "€1,70 / L",
@@ -458,7 +458,7 @@
     },
     "demo": {
       "badge": "Interativo",
-      "hint": "Introduz uma moeda e observa a regra a executar sozinha.",
+      "hint": "Insere uma moeda e vê a regra correr sozinha.",
       "machineTitle": "SNACK-O-MATIC",
       "priceLabel": "Preço",
       "balanceLabel": "A máquina tem",

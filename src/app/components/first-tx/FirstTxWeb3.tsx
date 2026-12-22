@@ -7,29 +7,28 @@
  * are shared with the read-only board through ./registry.
  */
 import '@rainbow-me/rainbowkit/styles.css';
-import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { createContext, memo, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { createPortal } from 'react-dom';
 import { useTranslation } from 'react-i18next';
-import {
-  RainbowKitProvider, connectorsForWallets, darkTheme, lightTheme, useAccountModal, useConnectModal,
-} from '@rainbow-me/rainbowkit';
+import { RainbowKitProvider, connectorsForWallets, darkTheme, lightTheme, useConnectModal } from '@rainbow-me/rainbowkit';
 import { injectedWallet, rabbyWallet, walletConnectWallet, zerionWallet } from '@rainbow-me/rainbowkit/wallets';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
+import { Cuer } from 'cuer';
 import {
-  WagmiProvider, createConfig, fallback, http, useAccount, useAccountEffect, useBalance, useConnect, useConnectors,
-  useDisconnect, useReadContract, useWaitForTransactionReceipt, useWriteContract, type Connector,
+  WagmiProvider, createConfig, fallback, http, useAccount, useAccountEffect, useBalance, useConfig, useConnect,
+  useConnectors, useReadContract, useWaitForTransactionReceipt, useWriteContract, type Connector,
 } from 'wagmi';
 import {
   BaseError, InsufficientFundsError, UserRejectedRequestError, formatEther, type Address, type Hex,
 } from 'viem';
 import {
   ArrowRight, BadgeCheck, Check, ChevronDown, ChevronRight, Copy, Droplets, Eye, Hash, Info, Loader2, Network, Plug,
-  QrCode, Send, Smartphone, TriangleAlert, Unplug, Users, Wallet, type LucideIcon,
+  QrCode, RefreshCw, Send, Smartphone, TriangleAlert, Unplug, Users, Wallet, X, type LucideIcon,
 } from 'lucide-react';
 import i18n from '../../../i18n/config';
 import {
   APP_METADATA, CHAIN, CONTRACT_ADDRESS, CONTRACT_READY, HASH_IDENTIFIER, MAX_ID_LENGTH, WALLETCONNECT_PROJECT_ID,
-  WALLET_LINKS, explorerAddressUrl, explorerTxUrl,
+  WALLETCONNECT_READY, WALLET_LINKS, explorerAddressUrl, explorerTxUrl,
 } from './config';
 import { abi, chain, toPayload } from './registry';
 import {
@@ -38,43 +37,76 @@ import {
 import {
   AMBER, GREEN, INDIGO, NS, OutLink, PanelMessage, RED, SKY, VIOLET, WALLET_ICONS, shorten, type WizardStatus,
 } from './ui';
+import { useQrConnection, type QrConnection } from './useQrConnection';
+import { disconnectAll, hasProviderFlag, readInjectedProvider, reconnectPatiently } from './walletGuards';
 
 // ─── One wagmi setup for the whole page (module scope: created once) ────────
 
-const hasWalletConnect = WALLETCONNECT_PROJECT_ID.length > 0;
+if (!WALLETCONNECT_READY) {
+  console.warn('[first-transaction] WalletConnect is not configured: the QR-code connection is off. Set a Reown project id in src/app/components/first-tx/config.ts, or build with VITE_WALLETCONNECT_PROJECT_ID=<id>.');
+}
 
 // Group titles are read once, in the language the page had when this file loaded.
 const groupName = (key: string) => i18n.t(`web3.walletGroups.${key}`, { ns: NS });
 
+/** A phone or a tablet (an iPad calls itself a Mac, so its touch screen gives it away): no extensions there. */
+const ON_TOUCH_DEVICE = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent)
+  || (/Mac/i.test(navigator.platform) && navigator.maxTouchPoints > 1);
+
 /**
  * The main way in is a browser-extension wallet, and the connect step has its own buttons for
  * that (see `findBrowserWallet`): they talk to the extension directly, with no relay and no
- * QR code. The list below feeds RainbowKit's wallet picker, which is now the SECONDARY path,
- * opened from "On your phone instead?". Two groups:
+ * QR code. The SECONDARY path, "On your phone instead?", is a WalletConnect QR code: on a laptop
+ * the wizard draws it itself (see ./useQrConnection); on a phone or tablet RainbowKit's wallet
+ * picker is opened, because there a code on the same screen is no use and the picker can hand
+ * the pairing link to a wallet app. Two groups:
  *  - a wallet that lives in this browser (an extension on a laptop, or the wallet app's own
  *    browser on a phone). MetaMask, Zerion and any other installed extension announce
  *    themselves (EIP-6963) and are listed automatically, so only Rabby is named here.
- *  - a wallet on a phone, paired through the WalletConnect relay by scanning a QR code.
- *    Both entries share ONE relay client: RainbowKit reuses the WalletConnect connector for
- *    every wallet created with the same settings. MetaMask's own entry is left out on
- *    purpose, because it brings a second SDK with a second relay connection; the MetaMask
- *    app scans the WalletConnect QR code like any other wallet.
+ *  - a wallet on a phone, paired through the WalletConnect relay. MetaMask's own entry is left
+ *    out on purpose, because it brings a second SDK with a second relay connection; the
+ *    MetaMask app scans the WalletConnect QR code like any other wallet.
  * Without a WalletConnect project id only the first group can work, so only that is offered.
+ *
+ * Each group is set up on its own. The browser group has to look at `window.ethereum`, which a
+ * broken extension can make throw; if it does, that group is dropped and WalletConnect (which
+ * looks at nothing in the browser) still works, as do the wallets that announce themselves.
  */
-const walletPickerConnectors = connectorsForWallets(
-  [
-    { groupName: groupName('browser'), wallets: [rabbyWallet, injectedWallet] },
-    ...(hasWalletConnect ? [{ groupName: groupName('phone'), wallets: [walletConnectWallet, zerionWallet] }] : []),
-  ],
-  {
-    appName: APP_METADATA.name,
-    appDescription: APP_METADATA.description,
-    // A local dev server gives its own address, so the wallet's domain check does not flag a mismatch.
-    appUrl: import.meta.env.DEV ? window.location.origin : APP_METADATA.url,
-    appIcon: APP_METADATA.icon,
-    projectId: WALLETCONNECT_PROJECT_ID || 'not-configured',
-  },
+const walletGroup = (name: string, wallets: Parameters<typeof connectorsForWallets>[0][number]['wallets']) => {
+  try {
+    return connectorsForWallets([{ groupName: name, wallets }], {
+      appName: APP_METADATA.name,
+      appDescription: APP_METADATA.description,
+      // A local dev server gives its own address, so the wallet's domain check does not flag a mismatch.
+      appUrl: import.meta.env.DEV ? window.location.origin : APP_METADATA.url,
+      appIcon: APP_METADATA.icon,
+      projectId: WALLETCONNECT_READY ? WALLETCONNECT_PROJECT_ID : 'not-configured',
+    });
+  } catch (error) {
+    console.warn(`[first-transaction] wallet group "${name}" could not be set up`, error);
+    return [];
+  }
+};
+
+const walletPickerConnectors = [
+  ...walletGroup(groupName('browser'), [rabbyWallet, injectedWallet]),
+  ...(WALLETCONNECT_READY ? [...walletGroup(groupName('phone'), [walletConnectWallet]), ...walletGroup(groupName('phone'), [zerionWallet])] : []),
+];
+
+/**
+ * RainbowKit registers WalletConnect twice: the connector that produces the pairing link (drawn
+ * as a QR code), and a second one that opens WalletConnect's own window, which only the phone
+ * picker uses. Each is a separate WalletConnect client with its own relay connection.
+ */
+const opensOwnWindow = (connector: object) => (
+  (connector as { rkDetails?: { isWalletConnectModalConnector?: boolean } }).rkDetails?.isWalletConnectModalConnector === true
 );
+
+/** The WalletConnect connector whose pairing link the wizard draws as a QR code. */
+const isQrConnector = (connector: Connector) => connector.type === 'walletConnect' && connector.id === 'walletConnect' && !opensOwnWindow(connector);
+
+/** On a laptop the second client is never used, so it is never started: one client, one relay connection. */
+const neverUsed = (connector: object) => !ON_TOUCH_DEVICE && opensOwnWindow(connector);
 
 /**
  * Connecting must not depend on the network. RainbowKit always asks to connect "on Sepolia",
@@ -91,6 +123,8 @@ const connectors = walletPickerConnectors.map((create): typeof create => (config
   connector.connect = function connectOnAnyNetwork(parameters) {
     return connect.call(this, { ...parameters, chainId: undefined });
   } as typeof connect;
+  // wagmi calls `setup` on every connector as soon as it exists, which starts its client.
+  if (neverUsed(connector)) connector.setup = async () => {};
   return connector;
 });
 
@@ -221,8 +255,12 @@ type BrowserWallet = (typeof WALLET_LINKS)[number];
 /** True for a connector that a wallet announced itself (EIP-6963), as opposed to one RainbowKit set up. */
 const isAnnounced = (connector: Connector) => connector.type === 'injected' && !('rkDetails' in connector);
 
-/** The plain `window.ethereum` of a browser whose wallet does not announce itself. */
-const legacyProvider = () => (window as { ethereum?: Partial<Record<BrowserWallet['flag'], boolean>> }).ethereum;
+/**
+ * The plain `window.ethereum` of a browser whose wallet does not announce itself. Only ever read,
+ * and read through ./walletGuards: with two extensions fighting over it, it may be a getter that
+ * throws, and that must not reach the page.
+ */
+const legacyProvider = readInjectedProvider;
 
 /**
  * The connector for one browser-extension wallet, or undefined when it is not in this browser.
@@ -235,7 +273,8 @@ function findBrowserWallet(connectors: readonly Connector[], wallet: BrowserWall
   if (announced.length > 0) return announced.find(({ id }) => id === wallet.rdns || id.startsWith(`${wallet.rdns}.`));
   const ethereum = legacyProvider();
   // Rabby may set MetaMask's marker as well, so Rabby's own marker decides.
-  const present = wallet.flag === 'isRabby' ? ethereum?.isRabby : ethereum?.isMetaMask && !ethereum.isRabby;
+  const isRabby = hasProviderFlag(ethereum, 'isRabby');
+  const present = wallet.flag === 'isRabby' ? isRabby : hasProviderFlag(ethereum, 'isMetaMask') && !isRabby;
   return present ? connectors.find(({ id }) => id === 'injected') : undefined;
 }
 
@@ -245,10 +284,6 @@ function findOtherWallets(connectors: readonly Connector[], known: readonly (Con
   if (announced.length > 0 || known.some(Boolean) || !legacyProvider()) return announced;
   return connectors.filter(({ id }) => id === 'injected');
 }
-
-/** A phone or a tablet (an iPad calls itself a Mac, so its touch screen gives it away): no extensions there. */
-const ON_TOUCH_DEVICE = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent)
-  || (/Mac/i.test(navigator.platform) && navigator.maxTouchPoints > 1);
 
 // ─── The wallet's network: keeping track of it, and moving it to Sepolia ─────
 
@@ -432,6 +467,89 @@ function CopyButton({ value }: { value: string }) {
   );
 }
 
+/**
+ * The WalletConnect QR code in the wizard's own window (laptop path, see ./useQrConnection).
+ * It opens the moment the button is pressed and always says where things stand: starting, the
+ * code, the relay not answering (`stalled`), or the failure. Drawn above the whole page, so a
+ * slide that is zoomed to fit a short screen cannot clip it.
+ */
+function QrWindow({ qr, stalled }: { qr: QrConnection; stalled: boolean }) {
+  const { t } = useTranslation(NS);
+  const { open, phase, hide, retry } = qr;
+  const closeButton = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    if (open) closeButton.current?.focus();
+  }, [open]);
+  if (!open) return null;
+
+  const failure = phase.name === 'failed' ? phase : undefined;
+  return createPortal(
+    <div
+      className="fixed inset-0 flex items-center justify-center p-4 bg-black/50"
+      style={{ zIndex: ABOVE_WALLET_PICKER - 1 }}
+      onClick={hide}
+      // Keys pressed in the window stay in it: the arrow keys would otherwise turn the slide behind.
+      onKeyDown={(event) => { event.stopPropagation(); if (event.key === 'Escape') hide(); }}
+    >
+      <div
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="first-tx-qr-title"
+        data-qr-phase={phase.name}
+        className="w-full max-w-sm max-h-full overflow-y-auto rounded-2xl border border-border bg-card p-4 shadow-xl flex flex-col gap-3 text-foreground"
+        onClick={(event) => event.stopPropagation()}
+      >
+        <div className="flex items-center gap-2">
+          <QrCode className="size-5 shrink-0" style={{ color: VIOLET }} />
+          <h3 id="first-tx-qr-title" className="min-w-0 flex-1 font-black text-base leading-tight">{t('web3.qr.title')}</h3>
+          <button ref={closeButton} type="button" onClick={hide} aria-label={t('web3.qr.close')} title={t('web3.qr.close')} className="size-8 shrink-0 rounded-full flex items-center justify-center text-muted-foreground hover:text-foreground hover:bg-muted transition-colors cursor-pointer">
+            <X className="size-4" />
+          </button>
+        </div>
+
+        {phase.name === 'code' && (
+          <>
+            {/* Always black on white, in dark mode too: that is what phone cameras read best. */}
+            <div className="self-center rounded-xl bg-white p-3 text-black" data-qr-code>
+              <Cuer value={phase.uri} size={248} color="#000000" />
+            </div>
+            <p className="text-xs text-muted-foreground leading-snug">{t('web3.qr.steps')}</p>
+            <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs text-muted-foreground leading-snug">
+              <span>{t('web3.qr.link')}</span>
+              <CopyButton value={phase.uri} />
+            </div>
+          </>
+        )}
+
+        {(phase.name === 'starting' || phase.name === 'idle') && !stalled && (
+          <div role="status" className="flex flex-col items-center gap-2.5 py-8 text-center">
+            <Loader2 className="size-7 animate-spin" style={{ color: VIOLET }} />
+            <p className="text-sm text-muted-foreground leading-snug">{t('web3.qr.starting')}</p>
+          </div>
+        )}
+
+        {failure && (
+          <div role="alert" className="flex flex-col gap-1.5">
+            <Notice Icon={TriangleAlert} color={RED}>{t(`web3.qr.failed.${failure.why}`)}</Notice>
+            {failure.detail && <span className="text-[10px] text-muted-foreground break-words">{t('web3.qr.detail', { message: failure.detail })}</span>}
+          </div>
+        )}
+        {stalled && !failure && <div role="alert"><Notice Icon={TriangleAlert} color={AMBER}>{t('web3.relayStalled')}</Notice></div>}
+
+        {(failure || stalled) && (
+          <div className="flex flex-wrap items-center gap-2">
+            {failure?.why === 'start'
+              ? <ActionButton onClick={() => window.location.reload()} color={VIOLET} Icon={RefreshCw}>{t('web3.qr.reload')}</ActionButton>
+              : <ActionButton onClick={retry} color={VIOLET} Icon={RefreshCw}>{t('web3.qr.retry')}</ActionButton>}
+            <ActionButton onClick={hide} color={VIOLET} outline>{t('web3.qr.close')}</ActionButton>
+          </div>
+        )}
+      </div>
+    </div>,
+    document.body,
+  );
+}
+
 /** Why the wallet is not on Sepolia; each one has its own two sentences under `web3.switchHelp`. */
 type SwitchHelpReason = 'rabby' | 'relay' | 'wallet' | 'silent';
 
@@ -487,9 +605,9 @@ interface PanelsProps {
 
 function Panels({ step, goTo, onStatus }: PanelsProps) {
   const { t } = useTranslation(NS);
+  const config = useConfig();
   const { openConnectModal, connectModalOpen } = useConnectModal();
   const relayStalled = useRelayStalled();
-  const { openAccountModal } = useAccountModal();
   const { address, isConnected, chainId: walletChainId, connector: activeConnector } = useAccount();
   const onChain = isConnected && walletChainId === chain.id;
 
@@ -508,8 +626,14 @@ function Panels({ step, goTo, onStatus }: PanelsProps) {
   };
   const waitingFor = connecting.isPending ? asked : undefined;
 
+  // The secondary way in, a phone wallet over WalletConnect. On a laptop the wizard shows the QR
+  // code itself; on a phone or tablet RainbowKit's picker opens, which can hand the link to an app.
+  const qr = useQrConnection(useMemo(() => connectors.find(isQrConnector), [connectors]));
+  const showQr = () => (ON_TOUCH_DEVICE && openConnectModal ? openConnectModal() : qr.show());
+
   const network = useWalletNetwork(isConnected ? activeConnector : undefined, walletChainId);
-  const { disconnect } = useDisconnect();
+  // Lets go of every connected wallet at once (two extensions can both be connected), see ./walletGuards.
+  const disconnect = useCallback(() => { void disconnectAll(config); }, [config]);
   const relayed = !!network.relay;
   // Known before any button is pressed: Rabby's mobile app shares no test network over WalletConnect.
   const rabbyRelay = relayed && !network.relay?.hasChain && /rabby/i.test(network.relay?.walletName ?? '');
@@ -610,7 +734,8 @@ function Panels({ step, goTo, onStatus }: PanelsProps) {
           <Row Icon={Wallet} color={VIOLET} label={t('web3.wallet')} done>
             <span className="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-full text-white" style={{ backgroundColor: GREEN }}>{t('web3.connected')}</span>
             <span className="font-mono font-bold break-all">{shorten(address, 10, 8)}</span>
-            <button type="button" onClick={() => openAccountModal?.()} className="text-xs font-bold underline underline-offset-2 text-muted-foreground hover:text-foreground cursor-pointer">{t('web3.manage')}</button>
+            {/* Disconnects directly. RainbowKit's account window is not used: it refuses to open while the wallet is on another network. */}
+            <button type="button" onClick={disconnect} className="text-xs font-bold underline underline-offset-2 text-muted-foreground hover:text-foreground cursor-pointer">{t('web3.manage')}</button>
           </Row>
         ) : (
           <>
@@ -665,16 +790,21 @@ function Panels({ step, goTo, onStatus }: PanelsProps) {
             </div>
 
             {/* Secondary, folded away: a phone wallet through the WalletConnect QR code */}
-            <details className="group rounded-xl border border-border bg-card/60 text-xs">
+            <details open={!WALLETCONNECT_READY || undefined} className="group rounded-xl border border-border bg-card/60 text-xs">
               <summary className="flex items-center gap-2 px-3 py-2 cursor-pointer list-none [&::-webkit-details-marker]:hidden font-bold text-muted-foreground hover:text-foreground transition-colors">
                 <Smartphone className="size-4 shrink-0" />
                 <span className="min-w-0 flex-1">{t('web3.phoneSummary')}</span>
                 <ChevronDown className="size-4 shrink-0 transition-transform group-open:rotate-180" />
               </summary>
               <div className="px-3 pb-3 flex flex-col items-start gap-2 text-muted-foreground leading-snug">
-                <p>{hasWalletConnect ? t('web3.phoneBody') : t('web3.noWalletConnect')}</p>
-                {hasWalletConnect && (
-                  <ActionButton onClick={() => openConnectModal?.()} color={VIOLET} outline Icon={QrCode} disabled={!openConnectModal}>{t('web3.phoneButton')}</ActionButton>
+                {WALLETCONNECT_READY ? (
+                  <>
+                    <p>{t('web3.phoneBody')}</p>
+                    <ActionButton onClick={showQr} color={VIOLET} outline Icon={QrCode}>{t('web3.phoneButton')}</ActionButton>
+                  </>
+                ) : (
+                  // No project id in this build: say so, rather than offer a button that cannot work.
+                  <div role="alert"><Notice Icon={TriangleAlert} color={AMBER}>{t('web3.noWalletConnect')}</Notice></div>
                 )}
               </div>
             </details>
@@ -696,7 +826,7 @@ function Panels({ step, goTo, onStatus }: PanelsProps) {
                 <SwitchHelp
                   reason={switchHelp}
                   detail={problem === 'refused' ? network.failure?.message : undefined}
-                  onDisconnect={relayed ? () => disconnect() : undefined}
+                  onDisconnect={relayed ? disconnect : undefined}
                 />
               )}
             </>
@@ -725,6 +855,8 @@ function Panels({ step, goTo, onStatus }: PanelsProps) {
           )}
           {relayStalled && <Notice Icon={TriangleAlert} color={AMBER}>{t('web3.relayStalled')}</Notice>}
         </div>
+
+        <QrWindow qr={qr} stalled={relayStalled} />
 
         {/* The wallet picker covers the page, so while it is open the same notice also floats above it. */}
         {relayStalled && connectModalOpen && createPortal(
@@ -895,7 +1027,13 @@ function Panels({ step, goTo, onStatus }: PanelsProps) {
 
 // ─── Entry point: providers + panels ────────────────────────────────────────
 
-export default function FirstTxWeb3({ lang, ...panels }: PanelsProps & { lang: string }) {
+type Web3Props = PanelsProps & { lang: string };
+
+/** Carries the wizard's props past the providers, so that a new step does not re-render them. */
+const Web3PropsContext = createContext<Web3Props | undefined>(undefined);
+
+function ThemedPanels() {
+  const { lang, ...panels } = useContext(Web3PropsContext) as Web3Props;
   const dark = useDarkClass();
   const theme = useMemo(() => {
     const options = { accentColor: INDIGO, accentColorForeground: '#ffffff', borderRadius: 'medium' } as const;
@@ -903,12 +1041,38 @@ export default function FirstTxWeb3({ lang, ...panels }: PanelsProps & { lang: s
   }, [dark]);
 
   return (
-    <WagmiProvider config={wagmiConfig}>
+    <RainbowKitProvider theme={theme} locale={lang === 'pt' ? 'pt-BR' : 'en-US'} initialChain={chain} modalSize="compact">
+      <Panels {...panels} />
+    </RainbowKitProvider>
+  );
+}
+
+/**
+ * Rendered ONCE (no props, memoised). That matters: in a browser app wagmi's provider starts
+ * its "restore the saved connection" pass on every render of itself, and the wizard above
+ * re-renders on each step and each time the class count ticks up, so every one of those used to
+ * ask all the wallets again in the middle of whatever the student was doing.
+ * Here wagmi's own pass is switched off and `reconnectPatiently` runs once instead, with a time
+ * limit per wallet, so that an extension which never answers cannot freeze the page.
+ */
+const Web3Root = memo(function Web3Root() {
+  useEffect(() => {
+    void reconnectPatiently(wagmiConfig, neverUsed);
+  }, []);
+
+  return (
+    <WagmiProvider config={wagmiConfig} reconnectOnMount={false}>
       <QueryClientProvider client={queryClient}>
-        <RainbowKitProvider theme={theme} locale={lang === 'pt' ? 'pt-BR' : 'en-US'} initialChain={chain} modalSize="compact">
-          <Panels {...panels} />
-        </RainbowKitProvider>
+        <ThemedPanels />
       </QueryClientProvider>
     </WagmiProvider>
+  );
+});
+
+export default function FirstTxWeb3(props: Web3Props) {
+  return (
+    <Web3PropsContext.Provider value={props}>
+      <Web3Root />
+    </Web3PropsContext.Provider>
   );
 }

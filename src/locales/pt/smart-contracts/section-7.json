@@ -34,13 +34,9 @@
     "deeper": "Para aprofundar"
   },
   "privacy": {
-    "business": [
-      "Payroll on-chain = cada salário público",
-      "Os fornecedores podem ver os teus volumes e margens",
-      "Os concorrentes veem o teu tesouro mover-se em tempo real"
-    ],
-    "businessLabel": "Porque importa a um negócio",
-    "traceCaption": "Qualquer um pode seguir o mesmo trilho, para trás e para a frente, para sempre.",
+    "heading": "Uma chain pública não é privada",
+    "subtitle": "Cada endereço, saldo e transferência é visível para qualquer pessoa, para sempre. Pseudónimo não é anónimo: uma única ligação ao teu nome expõe todo o teu histórico. Fora da chain, um salário ou um extrato bancário é privado por defeito; querer o mesmo on-chain é normal, não é suspeito.",
+    "traceLabel": "Como uma ligação expõe tudo",
     "trace": [
       {
         "who": "Exchange",
@@ -59,9 +55,13 @@
         "note": "uma doação que preferes manter em privado"
       }
     ],
-    "traceLabel": "Como uma ligação expõe tudo",
-    "heading": "Uma chain pública não é privada",
-    "subtitle": "Cada endereço, saldo e transferência é visível para qualquer pessoa, para sempre. Pseudónimo não é anónimo: uma única ligação ao teu nome expõe todo o teu histórico. Fora da chain, um salário ou um extrato bancário é privado por defeito; querer o mesmo on-chain é normal, não é suspeito.",
+    "traceCaption": "Qualquer um pode seguir o mesmo trilho, para trás e para a frente, para sempre.",
+    "businessLabel": "Porque importa a um negócio",
+    "business": [
+      "Payroll on-chain = cada salário público",
+      "Os fornecedores podem ver os teus volumes e margens",
+      "Os concorrentes veem o teu tesouro mover-se em tempo real"
+    ],
     "normalLabel": "Uma transação pública normal",
     "normalCaption": "Qualquer pessoa pode ler quem pagou a quem, quanto, e rastreá-la para trás para sempre.",
     "shieldedLabel": "Uma transação shielded",
@@ -80,21 +80,24 @@
     "trickLabel": "A saída"
   },
   "zkp": {
-    "more": [
-      {
-        "icon": "🔑",
-        "text": "Entra provando que conheces a palavra-passe — sem a escrever em lado nenhum."
-      },
-      {
-        "icon": "🏠",
-        "text": "Prova que o teu salário ultrapassa o limiar de uma hipoteca — sem entregar o recibo de vencimento."
-      },
-      {
-        "icon": "🧑",
-        "text": "Prova que és um humano único — sem dizer qual humano."
-      }
-    ],
-    "moreLabel": "Mesmo truque, outras portas",
+    "heading": "Zero-Knowledge Proofs — a ideia única",
+    "subtitle": "Esquece a matemática. Uma frase e um exemplo do dia a dia bastam para a perceberes.",
+    "oneLinerA": "Provar que uma afirmação é verdadeira — ",
+    "oneLinerB": "sem revelar nada do que a torna verdadeira.",
+    "exampleTitle": "Exemplo — provar que tens mais de 18 anos",
+    "exampleSubtitle": "Mesmo objetivo, duas formas. Repara no que o segurança fica a saber.",
+    "withoutLabel": "Sem ZK — mostrar o passaporte",
+    "withoutBodyA": "O segurança fica agora a saber o teu ",
+    "withoutBodyStrong": "nome, endereço, nacionalidade e data de nascimento exata",
+    "withoutBodyB": ".",
+    "withoutCaption": "Provaste um facto e revelaste cinco.",
+    "withLabel": "Com ZK — mostrar uma prova",
+    "withBodyA": "\"Nasci antes de ",
+    "withBodyStrong": "hoje − 18 anos",
+    "withBodyB": ".\" O segurança verifica ✓.",
+    "withCaptionA": "Verificado — e ficou a saber ",
+    "withCaptionItalic": "mais nada sobre ti",
+    "withCaptionB": ".",
     "demo": {
       "badge": "Experimenta",
       "youLabel": "Tu, à porta",
@@ -115,24 +118,21 @@
       "leakedCountPassport": "1 facto provado · 5 factos revelados",
       "leakedCountProof": "1 facto provado · 0 factos revelados"
     },
-    "heading": "Zero-Knowledge Proofs — a ideia única",
-    "subtitle": "Esquece a matemática. Uma frase e um exemplo do dia a dia bastam para a perceberes.",
-    "oneLinerA": "Provar que uma afirmação é verdadeira — ",
-    "oneLinerB": "sem revelar nada do que a torna verdadeira.",
-    "exampleTitle": "Exemplo — provar que tens mais de 18 anos",
-    "exampleSubtitle": "Mesmo objetivo, duas formas. Repara no que o segurança fica a saber.",
-    "withoutLabel": "Sem ZK — mostrar o passaporte",
-    "withoutBodyA": "O segurança fica agora a saber o teu ",
-    "withoutBodyStrong": "nome, endereço, nacionalidade e data de nascimento exata",
-    "withoutBodyB": ".",
-    "withoutCaption": "Provaste um facto e revelaste cinco.",
-    "withLabel": "Com ZK — mostrar uma prova",
-    "withBodyA": "\"Nasci antes de ",
-    "withBodyStrong": "hoje − 18 anos",
-    "withBodyB": ".\" O segurança verifica ✓.",
-    "withCaptionA": "Verificado — e ficou a saber ",
-    "withCaptionItalic": "mais nada sobre ti",
-    "withCaptionB": "."
+    "moreLabel": "Mesmo truque, outras portas",
+    "more": [
+      {
+        "icon": "🔑",
+        "text": "Entra provando que conheces a palavra-passe — sem a escrever em lado nenhum."
+      },
+      {
+        "icon": "🏠",
+        "text": "Prova que o teu salário ultrapassa o limiar de uma hipoteca — sem entregar o recibo de vencimento."
+      },
+      {
+        "icon": "🧑",
+        "text": "Prova que és um humano único — sem dizer qual humano."
+      }
+    ]
   },
   "zkpCave": {
     "heading": "Onde está o Wally? — a mesma ideia, passo a passo",
@@ -468,12 +468,8 @@
     ]
   },
   "privacyRegulation": {
-    "cypherpunk": "Os Cypherpunks (Curso 01) disseram que a privacidade é uma condição prévia para a liberdade; os reguladores dizem que é inrastreável até ser explorada. Esta tensão não está resolvida.",
-    "recapFreedom": "Curso 01 · Prólogo — os Cypherpunks: privacidade como condição prévia para a liberdade",
-    "cypherpunkLabel": "De volta ao Curso 01",
-    "truthB": "As mesmas ferramentas protegeram pessoas comuns da vigilância — e sancionar o código puniu tanto os inocentes como os culpados.",
-    "truthA": "As ferramentas de privacidade realmente protegeram o butim de um grupo de hackers patrocinados pelo Estado. Os reguladores tinham um motivo legítimo.",
-    "truthsLabel": "Duas coisas são verdade ao mesmo tempo",
+    "heading": "A privacidade é a área mais contestada em cripto",
+    "subtitle": "O código de privacidade não-custodial está a ser testado em tribunal neste momento. Constrói tendo esta realidade em mente.",
     "story": [
       {
         "yr": "2019",
@@ -501,8 +497,12 @@
         "d": "Storm condenado numa acusação (transmissão de dinheiro sem licença); o júri ficou dividido sobre branqueamento. Regras sobre ferramentas de privacidade permanecem incertas."
       }
     ],
-    "heading": "A privacidade é a área mais contestada em cripto",
-    "subtitle": "O código de privacidade não-custodial está a ser testado em tribunal neste momento. Constrói tendo esta realidade em mente.",
+    "truthsLabel": "Duas coisas são verdade ao mesmo tempo",
+    "truthA": "As ferramentas de privacidade realmente protegeram o butim de um grupo de hackers patrocinados pelo Estado. Os reguladores tinham um motivo legítimo.",
+    "truthB": "As mesmas ferramentas protegeram pessoas comuns da vigilância — e sancionar o código puniu tanto os inocentes como os culpados.",
+    "cypherpunkLabel": "De volta ao Curso 01",
+    "cypherpunk": "Os Cypherpunks (Curso 01) disseram que a privacidade é uma condição prévia para a liberdade; os reguladores dizem que é inrastreável até ser explorada. Esta tensão não está resolvida.",
+    "recapFreedom": "Curso 01 · Prólogo — os Cypherpunks: privacidade como condição prévia para a liberdade",
     "guidanceLabel": "Orientação de design — ",
     "guidanceA": "onde a regulação importa, prefere ",
     "guidanceStrong1": "divulgação seletiva",

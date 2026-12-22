@@ -10,6 +10,11 @@
   },
   "chapters": {
     "s3-why": "Porquê Permissionada?",
+    "s3-tradeoffs": "Pública vs Com Permissão",
+    "s3-usecases": "Casos de Uso Empresariais",
+    "s3-usecase-supply": "Cadeia de Fornecimento",
+    "s3-usecase-finance": "Financiamento Comercial",
+    "s3-usecase-public": "Registos Públicos",
     "s3-overview": "Visão Geral do Fabric",
     "s3-network": "Quem Opera o Quê",
     "s3-channels": "Canais",
@@ -22,12 +27,7 @@
     "s3-vocab": "Glossário: identidade",
     "s3-vocab-2": "Glossário: consenso",
     "s3-quiz": "Quiz",
-    "s3-takeaways": "Conclusões",
-    "s3-tradeoffs": "Pública vs Com Permissão",
-    "s3-usecases": "Casos de Uso Empresariais",
-    "s3-usecase-supply": "Cadeia de Fornecimento",
-    "s3-usecase-finance": "Financiamento Comercial",
-    "s3-usecase-public": "Registos Públicos"
+    "s3-takeaways": "Conclusões"
   },
   "title": {
     "sectionNumber": "SECÇÃO 03",
@@ -86,6 +86,168 @@
       "Raft / BFT ordering"
     ],
     "keyPoint": "Quando os participantes já se conhecem, podes trocar abertura por throughput e privacidade."
+  },
+  "tradeoffs": {
+    "heading": "Com permissão vs pública — o que um negócio ganha e cede",
+    "subtitle": "Uma plataforma com permissão é uma troca, não uma melhoria. Cada ponto nomeia uma rede que a prova.",
+    "gainTitle": "Ganhas",
+    "gains": [
+      {
+        "emoji": "🔒",
+        "label": "Privacidade por design",
+        "desc": "Canais e dados privados mantêm preços, volumes e contratos entre as partes interessadas.",
+        "example": "Os transportadores do Walmart Canada veem apenas as suas próprias faturas."
+      },
+      {
+        "emoji": "⚡",
+        "label": "Throughput empresarial",
+        "desc": "Sem mining e com validadores conhecidos — milhares de transações por segundo, finais em segundos.",
+        "example": "O DL Freight liquida centenas de milhares de faturas de frete por ano."
+      },
+      {
+        "emoji": "📋",
+        "label": "Conformidade e responsabilidade",
+        "desc": "Cada participante é uma entidade legal com certificado. GDPR, KYC e regras de auditoria tornam-se verificáveis.",
+        "example": "O EBSI da UE emite diplomas transfronteiriços sob as regras eIDAS."
+      },
+      {
+        "emoji": "💶",
+        "label": "Sem token, custo previsível",
+        "desc": "Sem taxas de gas e sem exposição a cripto. O consórcio gere e paga pelos nós como qualquer infraestrutura partilhada.",
+        "example": "As redes Fabric correm em infraestrutura cloud normal."
+      }
+    ],
+    "loseTitle": "Cedes",
+    "losses": [
+      {
+        "emoji": "🚪",
+        "label": "Acesso aberto",
+        "desc": "Ninguém entra sem convite. Cada novo parceiro implica integração, acordos legais e tempo.",
+        "example": "O TradeLens nunca convenceu transportadores rivais a aderir."
+      },
+      {
+        "emoji": "🛡️",
+        "label": "Resistência à censura",
+        "desc": "O consórcio pode remover membros, reverter entradas ou mudar regras. Bom para conformidade, mau para neutralidade.",
+        "example": "Inadequado para dinheiro neutro ou ativos que têm de sobreviver ao consórcio."
+      },
+      {
+        "emoji": "🌐",
+        "label": "Efeitos de rede",
+        "desc": "Sem base de utilizadores, liquidez ou ecossistema de developers partilhados. Cada rede começa do zero.",
+        "example": "O we.trade tinha tecnologia funcional e nunca atingiu massa crítica."
+      },
+      {
+        "emoji": "🤝",
+        "label": "Ausência de confiança",
+        "desc": "A confiança passa da matemática para a governação: depende do acordo do consórcio e de quem o gere.",
+        "example": "Daí o ordenamento BFT quando os operadores são concorrentes."
+      }
+    ],
+    "exampleLabel": "ex.",
+    "hood": [
+      "MSP / X.509",
+      "channels",
+      "Raft vs BFT",
+      "sem gas"
+    ],
+    "keyPoint": "Participantes conhecidos, dados regulados e partilha seletiva apontam para com permissão; participação aberta aponta para sem permissão."
+  },
+  "usecases": {
+    "heading": "Onde as chains com permissão se justificam",
+    "subtitle": "Três famílias de casos de uso empresariais, com as redes reais, incluindo as que fecharam.",
+    "familyLabel": "Família de casos {{n}} de {{total}}",
+    "painLabel": "Problema hoje",
+    "changeLabel": "O que um livro-razão partilhado muda",
+    "examplesLabel": "Redes reais",
+    "consortiumLabel": "Quem está à mesa",
+    "cases": [
+      {
+        "emoji": "🚚",
+        "title": "Cadeia de fornecimento e proveniência",
+        "lead": "Muitas empresas manuseiam os mesmos bens, e cada uma mantém os seus próprios registos.",
+        "pain": "Cada parceiro mantém os seus próprios registos. Uma recolha significa ligar para sete sistemas; uma fatura contestada pode demorar semanas.",
+        "change": "Uma linha do tempo que cada parceiro escreve e pode provar — com visibilidade seletiva para que os preços permaneçam privados.",
+        "examples": [
+          {
+            "name": "IBM Food Trust",
+            "status": "ativo",
+            "note": "Walmart, Carrefour, Nestlé — rastreio de manga passou de 7 dias para 2,2 segundos"
+          },
+          {
+            "name": "Walmart Canada DL Freight",
+            "status": "ativo",
+            "note": "Faturas de frete no Fabric — disputas caíram de ~70% das faturas para menos de 2%"
+          },
+          {
+            "name": "Maersk TradeLens",
+            "status": "encerrado 2022",
+            "note": "Transportadores rivais não quiseram alimentar dados a uma rede com a marca Maersk"
+          }
+        ],
+        "consortium": "Retalhista ou transportador como convocador · fornecedores · transportadoras · inspetores",
+        "keyPoint": "Uma linha do tempo partilhada funciona quando um convocador traz os seus próprios parceiros; uma rede com a marca de um concorrente não funciona."
+      },
+      {
+        "emoji": "🏦",
+        "title": "Financiamento comercial e interbancário",
+        "lead": "Muitos bancos verificam o mesmo negócio, cada um a partir da sua própria cópia dos documentos.",
+        "pain": "Cartas de crédito e faturas ainda viajam como documentos. Cada banco re-verifica o mesmo negócio independentemente.",
+        "change": "Cada banco vê o mesmo estado do negócio, e as condições de pagamento executam como chaincode quando as condições são cumpridas.",
+        "examples": [
+          {
+            "name": "we.trade",
+            "status": "encerrado 2022",
+            "note": "12 bancos europeus + IBM no Fabric — a tecnologia funcionou; os bancos pararam o financiamento"
+          },
+          {
+            "name": "Contour · Marco Polo",
+            "status": "encerrado 2023",
+            "note": "Rivais baseados em Corda — o mesmo problema de efeitos de rede"
+          },
+          {
+            "name": "JPMorgan Kinexys (ex-Onyx)",
+            "status": "ativo",
+            "note": "Ethereum com permissão — funciona porque um banco é dono e os seus próprios clientes usam"
+          }
+        ],
+        "consortium": "Bancos · compradores e vendedores corporativos · seguradoras · logística",
+        "keyPoint": "No financiamento comercial a tecnologia funcionou; os consórcios fecharam quando os bancos pararam o financiamento."
+      },
+      {
+        "emoji": "🏛️",
+        "title": "Saúde, identidade e registos públicos",
+        "lead": "Muitas instituições re-verificam os mesmos factos porque ninguém confia na base de dados de outra.",
+        "pain": "As instituições re-verificam os mesmos factos — um diploma, uma receita, uma licença — porque ninguém confia nos dados de outro.",
+        "change": "Um registo verificável, emitido uma vez e verificável em qualquer lugar, com o regulador no canal.",
+        "examples": [
+          {
+            "name": "EBSI da UE",
+            "status": "ativo",
+            "note": "27 estados-membros — diplomas e credenciais verificáveis (Hyperledger Besu; Fabric também suportado)"
+          },
+          {
+            "name": "Change Healthcare",
+            "status": "lançado 2018",
+            "note": "Rede de sinistros dos EUA no Fabric — estado do sinistro partilhado entre pagadores e prestadores"
+          },
+          {
+            "name": "MediLedger",
+            "status": "ativo",
+            "note": "Serialização de medicamentos nos EUA (DSCSA) numa rede com permissão gerida pela indústria farmacêutica"
+          }
+        ],
+        "consortium": "Regulador ou entidade pública como convocador · instituições · prestadores de serviços",
+        "keyPoint": "Os registos públicos cabem num livro-razão com permissão porque um regulador ou entidade pública pode convocart todos."
+      }
+    ],
+    "hood": [
+      "channels",
+      "chaincode",
+      "endorsement policy",
+      "private data collections"
+    ],
+    "keyPoint": "Uma rede com permissão vive ou morre pelo seu convocador e financiamento; a tecnologia raramente foi o problema."
   },
   "overview": {
     "title": "Hyperledger Fabric",
@@ -224,34 +386,6 @@
   "txflow": {
     "heading": "Fluxo de Transações no Fabric",
     "subtitle": "Cinco fases da proposta à confirmação — modelo executar-ordenar-validar.",
-    "steps": [
-      {
-        "label": "Propor",
-        "desc": "O cliente envia uma proposta de transação aos peers de endorsement designados."
-      },
-      {
-        "label": "Endossar",
-        "desc": "Os peers simulam a execução do chaincode e devolvem um endorsement assinado. Ainda não há escrita no ledger."
-      },
-      {
-        "label": "Ordenar",
-        "desc": "O cliente submete a transação endossada ao Orderer. O Orderer agrupa transações num bloco."
-      },
-      {
-        "label": "Validar e Confirmar",
-        "desc": "Todos os peers validam as assinaturas de endorsement e confirmam o bloco na sua cópia do ledger."
-      },
-      {
-        "label": "Notificar",
-        "desc": "São emitidos eventos para o cliente a confirmar que a transação foi confirmada."
-      }
-    ],
-    "eovTitle": "Executar-Ordenar-Validar",
-    "eovBodyA": "O Fabric corre o chaincode ",
-    "eovBefore": "antes",
-    "eovBodyB": " de ordenar. Isto significa que múltiplas transações podem ser simuladas em paralelo por peers diferentes em simultâneo — desbloqueando débito elevado.",
-    "orderingTitle": "Escolha de ordenamento: ",
-    "orderingBody": "Raft (o padrão) quando os operadores do orderer confiam uns nos outros; SmartBFT (Fabric v3) quando são concorrentes.",
     "stages": [
       {
         "label": "Proposta",
@@ -296,7 +430,7 @@
     "next": "Próximo passo →",
     "restart": "↺ Reiniciar",
     "policyTitle": "Política de endosso = a regra de negócio",
-    "policyBody": "O consórcio decide quem tem de assinar cada tipo de transação — ex. uma entrega precisa do Produtor + Distribuidor.",
+    "policyBody": "O consórcio decide quem tem de assinar cada tipo de transação — p. ex. uma entrega precisa de Produtor E Distribuidor. A plataforma aplica essa regra a cada transação, automaticamente.",
     "hood": [
       "endorsement policy",
       "read/write set",
@@ -304,6 +438,12 @@
       "world state",
       "MVCC check"
     ],
+    "eovTitle": "Executar-Ordenar-Validar",
+    "eovBodyA": "O Fabric corre o chaincode ",
+    "eovBefore": "antes",
+    "eovBodyB": " de ordenar. Isto significa que múltiplas transações podem ser simuladas em paralelo por peers diferentes em simultâneo — desbloqueando débito elevado.",
+    "orderingTitle": "Escolha de ordenamento: ",
+    "orderingBody": "Raft (por omissão) quando os operadores do orderer confiam uns nos outros; SmartBFT (Fabric v3) quando são concorrentes ou é preciso tolerar um orderer defeituoso, à custa de mais orderers e menor velocidade.",
     "keyPoint": "Nada chega ao livro-razão até que as organizações indicadas na política tenham contra-assinado — a contabilidade entra depois."
   },
   "exerciseSupply": {
@@ -790,167 +930,5 @@
       "Raft quando os operadores de orderer confiam uns nos outros, BFT quando são concorrentes; o consenso segue a confiança.",
       "As redes falham por economia e governação, não por tecnologia; um convocador credível e financiamento são essenciais."
     ]
-  },
-  "tradeoffs": {
-    "heading": "Com permissão vs pública — o que um negócio ganha e cede",
-    "subtitle": "Uma plataforma com permissão é uma troca, não uma melhoria. Cada ponto nomeia uma rede que a prova.",
-    "gainTitle": "Ganhas",
-    "gains": [
-      {
-        "emoji": "🔒",
-        "label": "Privacidade por design",
-        "desc": "Canais e dados privados mantêm preços, volumes e contratos entre as partes interessadas.",
-        "example": "Os transportadores do Walmart Canada veem apenas as suas próprias faturas."
-      },
-      {
-        "emoji": "⚡",
-        "label": "Throughput empresarial",
-        "desc": "Sem mining e com validadores conhecidos — milhares de transações por segundo, finais em segundos.",
-        "example": "O DL Freight liquida centenas de milhares de faturas de frete por ano."
-      },
-      {
-        "emoji": "📋",
-        "label": "Conformidade e responsabilidade",
-        "desc": "Cada participante é uma entidade legal com certificado. GDPR, KYC e regras de auditoria tornam-se verificáveis.",
-        "example": "O EBSI da UE emite diplomas transfronteiriços sob as regras eIDAS."
-      },
-      {
-        "emoji": "💶",
-        "label": "Sem token, custo previsível",
-        "desc": "Sem taxas de gas e sem exposição a cripto. O consórcio gere e paga pelos nós como qualquer infraestrutura partilhada.",
-        "example": "As redes Fabric correm em infraestrutura cloud normal."
-      }
-    ],
-    "loseTitle": "Cedes",
-    "losses": [
-      {
-        "emoji": "🚪",
-        "label": "Acesso aberto",
-        "desc": "Ninguém entra sem convite. Cada novo parceiro implica integração, acordos legais e tempo.",
-        "example": "O TradeLens nunca convenceu transportadores rivais a aderir."
-      },
-      {
-        "emoji": "🛡️",
-        "label": "Resistência à censura",
-        "desc": "O consórcio pode remover membros, reverter entradas ou mudar regras. Bom para conformidade, mau para neutralidade.",
-        "example": "Inadequado para dinheiro neutro ou ativos que têm de sobreviver ao consórcio."
-      },
-      {
-        "emoji": "🌐",
-        "label": "Efeitos de rede",
-        "desc": "Sem base de utilizadores, liquidez ou ecossistema de developers partilhados. Cada rede começa do zero.",
-        "example": "O we.trade tinha tecnologia funcional e nunca atingiu massa crítica."
-      },
-      {
-        "emoji": "🤝",
-        "label": "Ausência de confiança",
-        "desc": "A confiança passa da matemática para a governação: depende do acordo do consórcio e de quem o gere.",
-        "example": "Daí o ordenamento BFT quando os operadores são concorrentes."
-      }
-    ],
-    "exampleLabel": "ex.",
-    "hood": [
-      "MSP / X.509",
-      "channels",
-      "Raft vs BFT",
-      "no gas"
-    ],
-    "keyPoint": "Participantes conhecidos, dados regulados e partilha seletiva apontam para com permissão; participação aberta aponta para sem permissão."
-  },
-  "usecases": {
-    "heading": "Onde as chains com permissão se justificam",
-    "subtitle": "Três famílias de casos de uso empresariais, com as redes reais, incluindo as que fecharam.",
-    "familyLabel": "Família de casos {{n}} de {{total}}",
-    "painLabel": "Problema hoje",
-    "changeLabel": "O que um livro-razão partilhado muda",
-    "examplesLabel": "Redes reais",
-    "consortiumLabel": "Quem está à mesa",
-    "cases": [
-      {
-        "emoji": "🚚",
-        "title": "Cadeia de fornecimento e proveniência",
-        "lead": "Muitas empresas manuseiam os mesmos bens, e cada uma mantém os seus próprios registos.",
-        "pain": "Cada parceiro mantém os seus próprios registos. Uma recolha significa ligar para sete sistemas; uma fatura contestada pode demorar semanas.",
-        "change": "Uma linha do tempo que cada parceiro escreve e pode provar — com visibilidade seletiva para que os preços permaneçam privados.",
-        "examples": [
-          {
-            "name": "IBM Food Trust",
-            "status": "ativo",
-            "note": "Walmart, Carrefour, Nestlé — rastreio de manga passou de 7 dias para 2,2 segundos"
-          },
-          {
-            "name": "Walmart Canada DL Freight",
-            "status": "ativo",
-            "note": "Faturas de frete no Fabric — disputas caíram de ~70% das faturas para menos de 2%"
-          },
-          {
-            "name": "Maersk TradeLens",
-            "status": "encerrado 2022",
-            "note": "Transportadores rivais não quiseram alimentar dados a uma rede com a marca Maersk"
-          }
-        ],
-        "consortium": "Retalhista ou transportador como convocador · fornecedores · transportadoras · inspetores",
-        "keyPoint": "Uma linha do tempo partilhada funciona quando um convocador traz os seus próprios parceiros; uma rede com a marca de um concorrente não funciona."
-      },
-      {
-        "emoji": "🏦",
-        "title": "Financiamento comercial e interbancário",
-        "lead": "Muitos bancos verificam o mesmo negócio, cada um a partir da sua própria cópia dos documentos.",
-        "pain": "Cartas de crédito e faturas ainda viajam como documentos. Cada banco re-verifica o mesmo negócio independentemente.",
-        "change": "Cada banco vê o mesmo estado do negócio, e as condições de pagamento executam como chaincode quando as condições são cumpridas.",
-        "examples": [
-          {
-            "name": "we.trade",
-            "status": "encerrado 2022",
-            "note": "12 bancos europeus + IBM no Fabric — a tecnologia funcionou; os bancos pararam o financiamento"
-          },
-          {
-            "name": "Contour · Marco Polo",
-            "status": "encerrado 2023",
-            "note": "Rivais baseados em Corda — o mesmo problema de efeitos de rede"
-          },
-          {
-            "name": "JPMorgan Kinexys (ex-Onyx)",
-            "status": "ativo",
-            "note": "Ethereum com permissão — funciona porque um banco é dono e os seus próprios clientes usam"
-          }
-        ],
-        "consortium": "Bancos · compradores e vendedores corporativos · seguradoras · logística",
-        "keyPoint": "No financiamento comercial a tecnologia funcionou; os consórcios fecharam quando os bancos pararam o financiamento."
-      },
-      {
-        "emoji": "🏛️",
-        "title": "Saúde, identidade e registos públicos",
-        "lead": "Muitas instituições re-verificam os mesmos factos porque ninguém confia na base de dados de outra.",
-        "pain": "As instituições re-verificam os mesmos factos — um diploma, uma receita, uma licença — porque ninguém confia nos dados de outro.",
-        "change": "Um registo verificável, emitido uma vez e verificável em qualquer lugar, com o regulador no canal.",
-        "examples": [
-          {
-            "name": "EBSI da UE",
-            "status": "ativo",
-            "note": "27 estados-membros — diplomas e credenciais verificáveis (Hyperledger Besu; Fabric também suportado)"
-          },
-          {
-            "name": "Change Healthcare",
-            "status": "lançado 2018",
-            "note": "Rede de sinistros dos EUA no Fabric — estado do sinistro partilhado entre pagadores e prestadores"
-          },
-          {
-            "name": "MediLedger",
-            "status": "ativo",
-            "note": "Serialização de medicamentos nos EUA (DSCSA) numa rede com permissão gerida pela indústria farmacêutica"
-          }
-        ],
-        "consortium": "Regulador ou entidade pública como convocador · instituições · prestadores de serviços",
-        "keyPoint": "Os registos públicos cabem num livro-razão com permissão porque um regulador ou entidade pública pode convocart todos."
-      }
-    ],
-    "hood": [
-      "channels",
-      "chaincode",
-      "endorsement policy",
-      "private data collections"
-    ],
-    "keyPoint": "Uma rede com permissão vive ou morre pelo seu convocador e financiamento; a tecnologia raramente foi o problema."
   }
 }

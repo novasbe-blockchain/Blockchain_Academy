@@ -81,7 +81,7 @@
   "decisionChart": {
     "heading": "A Árvore de Decisão",
     "subtitle": "Percorre as perguntas. Cada ramo elimina uma categoria — só um caminho chega a um smart contract.",
-    "imgAlt": "Árvore de decisão começando em 'Precisas de uma base de dados partilhada?'. NÃO → Base de Dados Tradicional. SIM…",
+    "imgAlt": "Árvore de decisão que começa em «Precisas de uma base de dados partilhada?». NÃO → Base de Dados Tradicional. SIM → «Várias partes precisam de acesso de escrita?» NÃO → Base de Dados Tradicional. SIM → «As partes confiam totalmente umas nas outras?» SIM → Base de Dados Tradicional com Controlo de Acessos. NÃO → «Existe um terceiro de confiança aceite por todos?» SIM → Base de Dados Gerida por Terceiros. NÃO → «Precisas de lógica de negócio complexa?» NÃO → Blockchain Simples (tipo Bitcoin). SIM → Plataforma de Smart Contracts.",
     "howToRead": "Como interpretar",
     "steps": [
       {

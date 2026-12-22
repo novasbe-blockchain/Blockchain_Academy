@@ -144,9 +144,9 @@
     "restart": "Tentar de novo",
     "continueHint": "Desce para continuar a secção."
   },
-  "underTheHood": "under the hood →",
-  "keyPoint": "Key point",
-  "optionalAdvanced": "Optional · Developer-oriented",
+  "underTheHood": "por dentro →",
+  "keyPoint": "Ponto-chave",
+  "optionalAdvanced": "Opcional · Orientado a programadores",
   "pageLabel": {
     "optionalReading": "Leitura Opcional",
     "forReference": "Para Consulta"

@@ -492,6 +492,10 @@
         "label": "Visa",
         "hint": "Único processador no meio"
       },
+      "dns": {
+        "label": "DNS",
+        "hint": "Servidores raiz hierárquicos"
+      },
       "email": {
         "label": "Email (SMTP)",
         "hint": "Muitos fornecedores independentes"
@@ -499,10 +503,6 @@
       "mastodon": {
         "label": "Mastodon",
         "hint": "Instâncias federadas"
-      },
-      "dns": {
-        "label": "DNS",
-        "hint": "Servidores raiz hierárquicos"
       },
       "bitcoin": {
         "label": "Bitcoin",
@@ -525,10 +525,6 @@
       "decentralized": {
         "label": "Descentralizado",
         "desc": "Vários hubs partilham a autoridade. Cada um manda no seu aglomerado."
-      },
-      "distributed": {
-        "label": "Distribuído",
-        "desc": "Cada par é igual. Sem autoridade central nenhuma."
       }
     }
   },

@@ -261,7 +261,7 @@
   },
   "evm": {
     "heading": "A Ethereum Virtual Machine",
-    "subtitle": "Um runtime determinístico, em sandbox, replicado em cada node da Ethereum",
+    "subtitle": "Um runtime determinístico, em sandbox, replicado em cada nó da Ethereum",
     "jvmLabel": "Antes da EVM, havia…",
     "jvmP1A": "Lembras-te da ",
     "jvmP1Strong": "Java Virtual Machine",
@@ -269,7 +269,7 @@
     "jvmP1Em": "escreve uma vez, corre em qualquer lado",
     "jvmP1C": " — compilas o teu ficheiro ",
     "jvmP1D": " para bytecode, e qualquer dispositivo com uma JVM corre-o de forma idêntica. Windows, Mac, Linux, multibancos, set-top boxes — mesmo bytecode, mesmo resultado.",
-    "jvmP2Strong": "A EVM é exatamente a mesma ideia — só que cada node do mundo é a JVM, e o programa é o teu smart contract.",
+    "jvmP2Strong": "A EVM é exatamente a mesma ideia — só que cada nó do mundo é a JVM, e o programa é o teu smart contract.",
     "jvmP2A": " Compilas Solidity para bytecode da EVM, a rede corre-o de forma idêntica em dezenas de milhares de máquinas, e todas concordam no resultado. A JVM resolveu a portabilidade; a EVM acrescenta ",
     "jvmP2Em": "consenso sem necessidade de confiança",
     "jvmP2B": " por cima.",
@@ -281,7 +281,7 @@
       },
       {
         "label": "Determinística",
-        "detail": "Mesma entrada → mesma saída em todo o lado, em cada node, sempre"
+        "detail": "Mesma entrada → mesma saída em todo o lado, em cada nó, sempre"
       },
       {
         "label": "Turing-completa",
@@ -688,9 +688,9 @@
       "step2": "O que acontece",
       "amountLabel": "Montante",
       "amountMeaning": {
-        "1": "Nenhum",
-        "32": "Nenhum",
-        "1000": "Nenhum"
+        "1": "Um pequeno aforrador — abaixo do mínimo de 32 ETH para operar um validador.",
+        "32": "Exatamente o depósito de segurança de um validador.",
+        "1000": "Uma tesouraria ou fundo — o equivalente a 31 validadores."
       },
       "pathLabel": "Via",
       "paths": {
@@ -707,7 +707,7 @@
       "can": {
         "soloNo": "✗ Não — o staking individual precisa de 32 ETH por validador; {{amount}} ETH está abaixo do mínimo.",
         "soloOne": "✓ Sim — exatamente um validador.",
-        "soloMany": "✓ Sim — suficiente para {{validators}} validadores.",
+        "soloMany": "✓ Sim — suficiente para {{validators}} validadores (ou um validador grande desde a atualização Pectra de 2025).",
         "liquid": "✓ Sim — qualquer montante. A pool gere os validadores; o teu token continua a acumular na carteira.",
         "etf": "✓ Sim — qualquer montante. O fundo faz staking do ETH e guarda as chaves, não tu."
       },

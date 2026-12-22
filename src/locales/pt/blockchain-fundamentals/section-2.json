@@ -31,7 +31,6 @@
     "s2-immutability": "🧩 Imutabilidade",
     "s2-mining": "Mineração",
     "s2-mining-demo": "🧩 Encontra um Nonce",
-    "s2-programmability": "Programabilidade",
     "s2-limits": "O que Não Consegue Fazer",
     "s2-ethereum-bridge": "…por isso uma Nova Cadeia Foi Criada",
     "s2-realworld-cases": "Onde Realmente Fez Diferença",
@@ -88,14 +87,6 @@
     "twoProblems": "Dois problemas que ninguém tinha resolvido",
     "teaserDoubleSpend": "Gasto duplo — como evitar que uma moeda digital seja gasta duas vezes, sem um árbitro central?",
     "teaserByzantine": "Generais Bizantinos — como é que estranhos concordam com a verdade quando alguns deles estão a mentir?",
-    "doubleSpendName": "Gasto duplo",
-    "doubleSpendQ": "Como impedir alguém de gastar o mesmo dólar digital duas vezes — quando os ficheiros digitais são infinitamente copiáveis?",
-    "doubleSpendNoteStrong": "Ainda hoje isto exige um árbitro.",
-    "doubleSpendNote": "A Visa, a PayPal e o teu banco existem porque alguém tem de levar a conta. Tira o árbitro — e o dinheiro digital parte-se de imediato.",
-    "byzantineName": "Generais Bizantinos",
-    "byzantineQ": "Como é que estranhos chegam a acordo sobre a verdade quando alguns deles podem estar a mentir — e não há autoridade central para verificar quem?",
-    "byzantineNoteStrong": "Os sistemas modernos ainda têm dificuldade com isto.",
-    "byzantineNote": "O encaminhamento BGP pode ser sequestrado (o apagão do YouTube de 2008), as votações online são notoriamente difíceis de proteger, as bases de dados distribuídas precisam de líderes cuidadosamente escolhidos.",
     "claimedA": "O Satoshi afirmou ter resolvido",
     "claimedBoth": "ambos",
     "claimedTail": "ao mesmo tempo.",
@@ -133,10 +124,7 @@
     "scarceTitle": "💎 Escasso por design",
     "scarceDesc": "Limite rígido de 21 milhões de moedas para sempre. Imposto por código, não pela promessa de ninguém.",
     "censorshipTitle": "⚡ Resistente à censura",
-    "censorshipDesc": "Nenhuma entidade pode congelar, reverter ou bloquear uma transação Bitcoin válida. A matemática não quer saber quem és.",
-    "twoSpecificStrong": "O artigo afirmou resolver dois problemas específicos",
-    "twoSpecificBody": "que ninguém tinha resolvido: o gasto duplo e o problema dos generais bizantinos.",
-    "twoSpecificEm": "Os próximos dois slides percorrem ambos — com a história de quem mais tentou."
+    "censorshipDesc": "Nenhuma entidade pode congelar, reverter ou bloquear uma transação Bitcoin válida. A matemática não quer saber quem és."
   },
   "byzantine": {
     "kicker": "Problema #1 que o artigo afirmou resolver",
@@ -176,7 +164,7 @@
     "catchBody": "O acordo só é possível se menos de um terço dos generais forem traidores — um limite matemático rígido que faz com que qualquer solução seja frágil a grande escala.",
     "solvingKicker": "Problema #1 — três décadas de soluções parciais",
     "solvingHeading": "A Solução — de 1982 ao Bitcoin",
-    "solvingLead": "Os investigadores continuaram a fazer os generais concordar — mas cada solução precisava de um convite: conheces os participantes, defines-os à priori, tens um administrador de confiança. O Bitcoin não tinha nenhum desses luxos. Precisava de funcionar entre estranhos anónimos, na internet aberta.",
+    "solvingLead": "Os investigadores continuaram a fazer os generais chegar a acordo — mas cada solução exigia uma lista de convidados de participantes conhecidos e pré-aprovados. O Bitcoin eliminou a lista de convidados.",
     "answerTitle": "A resposta do Bitcoin (Nov 2008)",
     "answerLead": "Não tentes",
     "answerEm": "identificar",
@@ -317,8 +305,7 @@
     "keyPoints": [
       "Todas as tentativas anteriores centralizaram-se (DigiCash, e-gold) ou ficaram no papel (b-money, Bit Gold)",
       "O modelo UTXO do Bitcoin: gastar um output destrói-o — a mesma moeda não pode ser referenciada duas vezes",
-      "Sem operador central para apreender, processar ou desligar — a validação é feita por cada nó independentemente",
-      "Após algumas confirmações, reverter uma transação custaria mais do que o valor da transação"
+      "Sem operador central para apreender, processar ou desligar — a validação é feita por cada nó independentemente"
     ]
   },
   "utxoHow": {
@@ -334,7 +321,7 @@
     "selected": "selected",
     "input": "Input (consumido)",
     "outputs": "Outputs (criados)",
-    "toBob": "to Bob",
+    "toBob": "para o Bob",
     "change": "troco para a Alice",
     "gone": "0.5 já não existe",
     "newLabel": "new",
@@ -400,7 +387,6 @@
   "nodes": {
     "title": "Distribuição e Papéis dos Nós",
     "description": "Nem todos os computadores da rede fazem o mesmo trabalho. Quatro tipos de nó, do mais pesado ao mais leve — o que cada um faz, o que armazena e quanto verifica por si próprio.",
-    "featureLabel": "Tipo de Nó",
     "option1Label": "Papel",
     "option2Label": "Necessidades de Armazenamento",
     "option3Label": "Método de Validação",
@@ -431,59 +417,6 @@
       }
     ]
   },
-  "cloudRisk": {
-    "heading": "Distribuição e Papéis dos Nós",
-    "leadA": "A blockchain é descentralizada por design — mas quem realmente",
-    "leadEm": "corre",
-    "leadB": "os nós importa tanto quanto as regras do protocolo.",
-    "riskHeader": "O risco oculto de centralização",
-    "cloudTitle": "Concentração no Alojamento Cloud",
-    "cloudBody": "Embora qualquer um possa correr um nó, na prática uma grande parte dos nós são máquinas virtuais alugadas a um punhado de fornecedores cloud — não servidores pessoais em casa.",
-    "cloudCaption": "Quota estimada de nós Ethereum por fornecedor cloud (dados de 2023–2024).",
-    "whatWrongTitle": "⚠️ O que pode correr mal?",
-    "incidentTitle": "🔴 Incidente real — 7 de dezembro de 2021",
-    "incidentBodyA": "A AWS us-east-1 sofreu uma grande quebra. Em poucas horas,",
-    "incidentBodyStrong1": "os validadores Solana ficaram offline",
-    "incidentBodyMid": ", fornecedores RPC da Ethereum como a",
-    "incidentBodyStrong2": "Infura e a Alchemy ficaram inacessíveis",
-    "incidentBodyTail": ", e os front-ends do Uniswap, OpenSea e dezenas de apps DeFi deixaram de carregar — apesar de os protocolos subjacentes estarem perfeitamente bem. Os utilizadores não conseguiam interagir com apps \"descentralizadas\" porque a camada de acesso estava centralizada numa única região AWS.",
-    "risks": [
-      {
-        "leadA": "Um fornecedor cloud pode ",
-        "strong": "suspender contas",
-        "tail": ", removendo nós e endpoints RPC de um dia para o outro sem recurso"
-      },
-      {
-        "leadA": "Sanções dos EUA poderiam forçar legalmente a AWS, Azure ou GCP a ",
-        "strong": "bloquear protocolos inteiros",
-        "tail": " ou regiões geográficas"
-      },
-      {
-        "leadA": "O protocolo blockchain mantém-se descentralizado — mas a ",
-        "strong": "camada de infraestrutura em que a maioria dos utilizadores confia",
-        "tail": " não está"
-      }
-    ],
-    "responseHeader": "Como o ecossistema responde",
-    "responses": [
-      {
-        "title": "Iniciativas de Nó Caseiro",
-        "desc": "Projetos como a campanha \"Run the Majority Client\" da Ethereum e guias de nós em Raspberry Pi empurram ativamente os utilizadores para auto-alojarem nós em casa."
-      },
-      {
-        "title": "Diversidade Geográfica",
-        "desc": "A diversidade de nós entre países reduz o risco de uma única jurisdição conseguir desligar a rede. Há nós em mais de 80 países a correr Bitcoin hoje."
-      },
-      {
-        "title": "RPC Descentralizado",
-        "desc": "Projetos como Pocket Network e Ankr distribuem o acesso RPC por muitos operadores independentes em vez de dependerem de um único fornecedor como a Infura."
-      },
-      {
-        "title": "Diversidade de Clientes",
-        "desc": "Correr múltiplas implementações de software independentes (Geth, Nethermind, Besu para a Ethereum) evita que um único bug derrube toda a rede."
-      }
-    ]
-  },
   "keys": {
     "title": "Chaves e Seed Phrase",
     "description": "Possuir bitcoin não significa segurar uma moeda — significa segurar a chave criptográfica que controla um endereço na rede. Três coisas importam.",
@@ -495,16 +428,10 @@
     "seedDef": "12 ou 24 palavras inglesas comuns que codificam a semente das tuas chaves privadas. Backup amigável — escreve em papel, guarda offline. Regenera toda a carteira em qualquer dispositivo.",
     "calloutTitle": "Perde a seed, perde as moedas",
     "calloutBody": "Não há reset de password, não há apoio ao cliente, não há recuperação. A seed phrase É a carteira. Trata-a como a única chave de um cofre — porque é isso que ela é.",
-    "keyPoints": [
-      "A tua carteira não 'guarda' bitcoin — guarda as chaves que controlam endereços na blockchain",
-      "Cada camada deriva da acima por uma função de sentido único: seed → privada → pública → endereço",
-      "Conhecer a chave pública não te diz nada sobre a chave privada — é isso que faz o sistema funcionar",
-      "A seed phrase é o ponto único de falha numa carteira self-custodied — faz backup, não a digitalizes"
-    ],
     "privateTag": "Secreto — nunca partilhar",
     "publicTag": "Partilhado — qualquer um pode ver",
     "addressTag": "Identificador curto — receber aqui",
-    "addressTerm": "🏷️ Address",
+    "addressTerm": "🏷️ Endereço",
     "addressDef": "Uma impressão digital curta (hash) da chave pública, codificada para humanos — começa com '1', '3' ou 'bc1'.",
     "arrowOneWay": "matemática unidirecional",
     "arrowHash": "hash",
@@ -514,13 +441,13 @@
     "walletNoteBody": "A tua carteira não 'tem' bitcoin — tem as chaves privadas que controlam endereços na blockchain. As moedas vivem no registo; a carteira é apenas a prova de propriedade.",
     "curveLabel": "Porque é unidirecional — a imagem",
     "curveAlt": "Curva elítica y² = x³ + 7 com os pontos P e Q e a sua soma P + Q",
-    "curveCaption": "Uma chave privada é apenas um número; a chave pública é um ponto que se alcança saltando sobre a curva esse número de vezes. Saltar para a frente é rápido; descobrir o número de saltos a partir do ponto final é praticamente impossível.",
+    "curveCaption": "Uma chave privada é apenas um número; a chave pública é um ponto que alcanças saltando por esta curva esse número de vezes — fácil para a frente, praticamente impossível de reverter.",
     "seedTitle": "Seed Phrase e Auto-Custódia",
     "seedDescription": "Ninguém memoriza uma chave privada de 64 caracteres. A seed phrase é a versão legível por humanos — 12 ou 24 palavras que, juntas, derivam matematicamente as tuas chaves.",
     "seedExampleNote": "Frase de exemplo apenas (um vetor de teste de biblioteca publicada) — nunca uses uma frase que já viste online.",
     "chainSeed": "seed",
     "chainPrivate": "chave privada",
-    "chainPublic": "public key",
+    "chainPublic": "chave pública",
     "chainAddress": "address",
     "seedKeyPoints": [
       "As 12 ou 24 palavras vêm de uma lista fixa de 2.048 — não passam de uma representação de um número binário grande.",
@@ -544,9 +471,7 @@
     "quantumBody": "Os computadores quânticos atuais não conseguem quebrar a criptografia do Bitcoin. Se avançarem o suficiente, o Bitcoin pode atualizar-se para algoritmos resistentes à computação quântica — a investigação já está em curso.",
     "keyPoints": [
       "Atacar o Bitcoin custa mais do que cooperar com ele",
-      "A rede nunca foi hackeada com sucesso em mais de 15 anos",
-      "6 confirmações (~60 min) é considerado praticamente irreversível",
-      "A segurança aumenta à medida que a taxa de hash e o número de nós crescem"
+      "A rede nunca foi hackeada com sucesso em mais de 15 anos"
     ]
   },
   "mining": {
@@ -594,8 +519,6 @@
     ]
   },
   "programmability": {
-    "heading": "O Bitcoin Não Foi Feito para Ser Programável",
-    "lead": "Por design, o Bitcoin prioriza segurança e simplicidade em vez de flexibilidade — mas isso deixou uma lacuna que outros tentaram preencher.",
     "premiseKicker": "A premissa",
     "premiseTitle": "Bitcoin Script — Simples por Design",
     "premiseBodyA": "O Bitcoin",
@@ -678,26 +601,13 @@
     "title": "O que o Bitcoin Não Consegue Fazer",
     "description": "O Bitcoin é deliberadamente limitado. As escolhas que o tornam seguro e escasso também excluem muitas coisas. Saber o que não consegue fazer é mais honesto do que fingir que faz tudo.",
     "otherLimitsKicker": "Para além da programabilidade",
-    "noProgTitle": "Sem programabilidade real",
-    "noProgBodyA": "A linguagem de scripting do Bitcoin é intencionalmente simples. Podes enviar moedas, bloqueá-las, multi-assinar — mas não podes construir apps, DAOs, mercados de NFTs, ou qualquer coisa com estado.",
-    "noProgBodyStrong": "Esse é o trabalho da Ethereum.",
     "throughputTitle": "Throughput baixo",
     "throughputBodyA": "~7 transações por segundo na camada base. A Visa faz ~24 000. O Bitcoin foi feito para liquidação, não para pontos de venda de retalho.",
     "throughputBodyStrong": "A Lightning Network adiciona uma camada por cima para pagamentos pequenos e rápidos.",
     "finalityTitle": "Finalidade lenta",
     "finalityBody": "~10 minutos por bloco, ~60 minutos para uma transação ser considerada irreversível. Bom para mover riqueza, doloroso para comprar café.",
     "energyTitle": "Consome muita energia",
-    "energyBody": "O Proof of Work usa eletricidade real por design — é isso que torna os ataques caros. Se o tradeoff vale a pena é genuinamente debatido.",
-    "calloutTitle": "Então porque continua a ser o exemplo canónico?",
-    "calloutBodyA": "Porque as coisas que o Bitcoin",
-    "calloutBodyEm": "faz",
-    "calloutBodyTail": "fazer, fá-las a uma qualidade que mais nada igualou ainda: mais de 15 anos de operação ininterrupta, um limite de oferta imutável, resistência total à censura, e um orçamento de segurança pago em eletricidade em vez de confiança.",
-    "keyPoints": [
-      "O Bitcoin é deliberadamente uma ferramenta de propósito único: ser dinheiro digital, escasso e difícil de parar",
-      "Queres dinheiro programável ou aplicações ricas? Esse é o próximo curso — Smart Contracts na Ethereum e cadeias semelhantes",
-      "Queres pagamentos mais rápidos e baratos? Redes Layer-2 como a Lightning ficam por cima da camada de liquidação do Bitcoin",
-      "Queres comparar o Bitcoin a outras plataformas? O Curso 3 — Plataformas Blockchain — faz isso de frente"
-    ]
+    "energyBody": "O Proof of Work usa eletricidade real por design — é isso que torna os ataques caros. Se o tradeoff vale a pena é genuinamente debatido."
   },
   "realWorld": {
     "kicker": "💡 Bitcoin no mundo real",
@@ -839,11 +749,11 @@
       },
       "pizza": {
         "emoji": "🍕",
-        "year": "May 2010",
+        "year": "Maio 2010",
         "title": "A pizza dos 10.000 BTC",
-        "body": "A 18 de maio de 2010, Laszlo Hanyecz publicou no fórum do Bitcoin: \"Pago 10.000 bitcoins por um par de pizzas.\" A 22 de maio, o negócio foi feito. Esta é amplamente considerada a primeira compra comercial com Bitcoin.",
-        "caveat": "A preços posteriores, essas moedas chegaram a valer centenas de milhões de dólares. Isso não é uma tragédia — é prova de que o Bitcoin funcionou como dinheiro desde o início.",
-        "stat": "10,000 BTC",
+        "body": "A 18 de maio de 2010, Laszlo Hanyecz publicou no fórum do Bitcoin: \"Pago 10 000 bitcoins por umas pizzas.\" Quatro dias depois, outro utilizador aceitou a oferta e mandou entregar duas pizzas grandes da Papa John's. As moedas valiam cerca de 41 $ na altura. Foi a primeira compra documentada de bens reais com Bitcoin.",
+        "caveat": "A preços posteriores, essas moedas já valeram centenas de milhões de dólares. A lição não é o arrependimento — é que um ativo escasso vale aquilo que as pessoas estiverem dispostas a pagar e, em 2010, isso eram duas pizzas. Sem alguém disposto a gastá-lo, o Bitcoin nunca se teria tornado dinheiro de todo.",
+        "stat": "10 000 BTC",
         "statCaption": "= duas pizzas grandes ≈ $41 a 22 de maio de 2010",
         "facts": [
           {
@@ -889,8 +799,8 @@
         "year": "2013 → 2025",
         "title": "O disco rígido do aterro",
         "body": "Em 2013, James Howells de Newport, País de Gales, deitou fora acidentalmente um disco rígido com as chaves privadas de 8.000 BTC. O aterro municipal recusou todas as tentativas de recuperação. Em 2025, um tribunal britânico rejeitou definitivamente o pedido.",
-        "caveat": "As moedas ainda existem na cadeia. Ninguém as pode alguma vez gastar. Perde a seed, perde os fundos — para sempre.",
-        "stat": "~8,000 BTC",
+        "caveat": "As moedas ainda existem na blockchain. Ninguém poderá alguma vez gastá-las. Perde a seed, perdes as moedas — exatamente o que o slide Chaves & Seed Phrase avisou. Não há nenhum link de \"esqueci-me da palavra-passe\" num sistema sem ninguém no comando.",
+        "stat": "~8 000 BTC",
         "statCaption": "ainda visível na cadeia — e permanentemente impossível de gastar",
         "facts": [
           {

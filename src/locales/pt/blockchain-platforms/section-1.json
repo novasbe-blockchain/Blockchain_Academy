@@ -77,7 +77,7 @@
   "txLifecycle": {
     "badge": "Revisão",
     "heading": "Fluxo de transação numa blockchain — de ponta a ponta",
-    "intro": "Viste cada fase separadamente em Fundamentos; aqui está a jornada completa de uma vez.",
+    "intro": "Conheceste cada etapa em separado em Fundamentos; aqui está a jornada completa de uma só vez. A Ethereum segue o mesmo fluxo com validadores em vez de mineiros.",
     "replay": "↻ Repetir",
     "starting": "A iniciar…",
     "stageCaption": "{{n}}. {{title}} — {{what}}",
@@ -137,13 +137,60 @@
     },
     "hood": [
       "txid = double-SHA256",
-      "ECDSA / Schnorr signature",
-      "sat/vByte fee rate",
-      "Merkle root",
-      "longest chain",
-      "Casper finality"
+      "assinatura ECDSA / Schnorr",
+      "taxa sat/vByte",
+      "raiz de Merkle",
+      "chain mais longa",
+      "finalidade Casper"
     ],
     "keyPoint": "Todo o pagamento numa blockchain faz a mesma jornada; as plataformas diferem em quem propõe blocos e como é alcançada a finalidade."
+  },
+  "handoff": {
+    "badge": "↩ Revisão · Fundamentos de Blockchain",
+    "heading": "Mecânica coberta em Fundamentos §2 — hoje, Bitcoin como plataforma",
+    "lead": "Sabes como o Bitcoin funciona. Hoje fazemos uma pergunta diferente: o que as suas escolhas de design significam para um caso de uso empresarial?",
+    "coveredLabel": "Já coberto em Fundamentos",
+    "covered": [
+      "Hashing, blocos e chain",
+      "Carteiras, chaves e seed",
+      "Mining e Prova de Trabalho",
+      "UTXOs e como um gasto funciona",
+      "Fornecimento e halving",
+      "Modelo de segurança"
+    ],
+    "lensLabel": "A lente de hoje",
+    "lens": [
+      {
+        "emoji": "🏗️",
+        "title": "Arquitetura",
+        "desc": "Quatro camadas — e o que cada uma dá a um negócio: alcance, auditabilidade, finalidade.",
+        "question": "Qual das quatro camadas toca realmente o teu negócio?",
+        "where": "→ Arquitetura · Fluxo Tx"
+      },
+      {
+        "emoji": "⚖️",
+        "title": "O Trilema",
+        "desc": "Nenhuma plataforma tem tudo. O Bitcoin escolheu segurança e descentralização — e deixou velocidade de fora.",
+        "question": "Qual canto do triângulo o teu caso de uso pode perder?",
+        "where": "→ Trilema · Melhores e Piores Usos"
+      },
+      {
+        "emoji": "💼",
+        "title": "A camada de aplicação",
+        "desc": "O que se constrói numa chain que não consegue correr programas: canais de pagamento, inscrições, sidechains.",
+        "question": "Onde vive uma aplicação quando a chain base se mantém mínima?",
+        "where": "→ Apps · Lightning"
+      }
+    ],
+    "questionLabel": "A pergunta que vamos responder",
+    "hood": [
+      "SHA-256",
+      "UTXO",
+      "nonce",
+      "difficulty",
+      "chain mais longa"
+    ],
+    "keyPoint": "Mesmo Bitcoin, pergunta diferente: não como funciona, mas para que serve e onde não serve."
   },
   "architecture": {
     "heading": "Arquitetura da Bitcoin",
@@ -239,8 +286,8 @@
         "nonce",
         "target",
         "SHA-256d",
-        "2,016-block retarget",
-        "51% attack"
+        "reajuste a cada 2016 blocos",
+        "ataque de 51%"
       ]
     },
     "appVisual": {
@@ -271,6 +318,12 @@
     "tradedOff": "↓ sacrificada",
     "hoverHint": "Passa o rato sobre uma plataforma para comparar ↓",
     "pickPrefix": "✓ ",
+    "hood": [
+      "Consenso de Nakamoto",
+      "tamanho do bloco",
+      "número de validadores",
+      "Layer 2"
+    ],
     "vertices": {
       "security": {
         "name": "Segurança",
@@ -332,12 +385,6 @@
         "detail": "Os elevados requisitos de hardware concentram o conjunto de validadores. A rede já sofreu várias interrupções."
       }
     },
-    "hood": [
-      "Nakamoto consensus",
-      "block size",
-      "validator count",
-      "Layer 2"
-    ],
     "keyPoint": "O Bitcoin escolheu segurança e descentralização e pagou com velocidade: bom para liquidação, inadequado para pagamentos de alto volume."
   },
   "apps": {
@@ -414,7 +461,7 @@
     ],
     "notFitLabel": "Não encaixa em:",
     "notFitBody": " smart contracts, DeFi ou NFTs (usa Ethereum ou outra chain programável), alto volume de transações (usa Lightning ou outra chain), redes empresariais privadas (usa Hyperledger ou Corda).",
-    "keyPoint": "O Bitcoin vence onde a neutralidade e a escassez importam mais do que as funcionalidades: reservas, pagamentos transfronteiriços entre estranhos, liquidação resistente à censura."
+    "keyPoint": "A Bitcoin vence onde a neutralidade e a escassez importam mais do que as funcionalidades: reservas, liquidação, valor resistente à censura."
   },
   "quizTrilemma": {
     "question": "Uma app de pagamentos precisa de 5.000 transações por segundo e nunca pode ir abaixo. Que canto do Trilema o Bitcoin sacrifica que a torna inadequada?",
@@ -424,7 +471,7 @@
       "Descentralização — o Bitcoin é controlado por uns poucos pools de mining, por isso a app deveria usar algo mais descentralizado.",
       "Nenhum — o ajuste de dificuldade acelera os blocos quando a procura sobe, por isso 5.000 tx/s é possível."
     ],
-    "explanation": "O Bitcoin escolheu segurança e descentralização e pagou com throughput: aproximadamente 7 tx/s na camada base. Para 5.000 tx/s, precisas do Lightning ou de outra chain."
+    "explanation": "A Bitcoin escolheu segurança e descentralização e pagou com débito: cerca de 7 transações por segundo na camada de base e blocos de 10 minutos. Isso é uma escolha de desenho, não um bug. Uma app de alto volume ou agrupa os pagamentos off-chain na Lightning e liquida na Bitcoin, ou escolhe uma plataforma que fez um compromisso diferente — rollups da Ethereum, ou uma chain permissionada quando os participantes são conhecidos. O ajuste de dificuldade apenas mantém os blocos perto dos 10 minutos; nunca os torna mais rápidos."
   },
   "quizFit": {
     "question": "Qual destes casos é o Bitcoin realmente a ferramenta certa?",
@@ -434,7 +481,7 @@
       "Uma economia de jogo com milhares de micro-transações por minuto.",
       "Faturas privadas entre quatro parceiros B2B que já se conhecem."
     ],
-    "explanation": "O Bitcoin vence onde a neutralidade e a escassez importam mais: um fornecimento fixo, sem porteiro capaz de confiscar ou inflacionar."
+    "explanation": "A Bitcoin vence onde a neutralidade e a escassez importam mais do que as funcionalidades: uma oferta fixa, sem emissor, e um orçamento de segurança que torna incomportável reescrever o histórico — exatamente o que uma reserva de longo prazo precisa. Os pontos de fidelização têm um único emissor de confiança que tem de poder mudar as regras — uma base de dados. Uma economia de jogo precisa de transações rápidas, baratas e programáveis — uma plataforma de smart contracts. As faturas B2B privadas precisam de confidencialidade entre partes conhecidas — uma chain permissionada (Secção 3)."
   },
   "quizSecurity": {
     "question": "Os mineradores da Bitcoin gastam uma enorme fatura de eletricidade em cada bloco. Segundo esta secção, o que é que uma empresa que depende da Bitcoin lhes está realmente a pagar?",
@@ -486,52 +533,5 @@
       "A camada de aplicação do Bitcoin (Lightning, inscrições, sidechains, staking) vive à volta da chain, não em cima.",
       "Vence: reservas, liquidação neutra, valor resistente à censura. Perde: programabilidade, velocidade, privacidade."
     ]
-  },
-  "handoff": {
-    "badge": "↩ Revisão · Fundamentos de Blockchain",
-    "heading": "Mecânica coberta em Fundamentos §2 — hoje, Bitcoin como plataforma",
-    "lead": "Sabes como o Bitcoin funciona. Hoje fazemos uma pergunta diferente: o que as suas escolhas de design significam para um caso de uso empresarial?",
-    "coveredLabel": "Já coberto em Fundamentos",
-    "covered": [
-      "Hashing, blocos e chain",
-      "Carteiras, chaves e seed",
-      "Mining e Prova de Trabalho",
-      "UTXOs e como um gasto funciona",
-      "Fornecimento e halving",
-      "Modelo de segurança"
-    ],
-    "lensLabel": "A lente de hoje",
-    "lens": [
-      {
-        "emoji": "🏗️",
-        "title": "Arquitetura",
-        "desc": "Quatro camadas — e o que cada uma dá a um negócio: alcance, auditabilidade, finalidade.",
-        "question": "Qual das quatro camadas toca realmente o teu negócio?",
-        "where": "→ Arquitetura · Fluxo Tx"
-      },
-      {
-        "emoji": "⚖️",
-        "title": "O Trilema",
-        "desc": "Nenhuma plataforma tem tudo. O Bitcoin escolheu segurança e descentralização — e deixou velocidade de fora.",
-        "question": "Qual canto do triângulo o teu caso de uso pode perder?",
-        "where": "→ Trilema · Melhores e Piores Usos"
-      },
-      {
-        "emoji": "💼",
-        "title": "A camada de aplicação",
-        "desc": "O que se constrói numa chain que não consegue correr programas: canais de pagamento, inscrições, sidechains.",
-        "question": "Onde vive uma aplicação quando a chain base se mantém mínima?",
-        "where": "→ Apps · Lightning"
-      }
-    ],
-    "questionLabel": "A pergunta que vamos responder",
-    "hood": [
-      "SHA-256",
-      "UTXO",
-      "nonce",
-      "difficulty",
-      "longest chain"
-    ],
-    "keyPoint": "Mesmo Bitcoin, pergunta diferente: não como funciona, mas para que serve e onde não serve."
   }
 }

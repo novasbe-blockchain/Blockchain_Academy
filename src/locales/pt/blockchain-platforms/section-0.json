@@ -12,6 +12,45 @@
     "title": "Revisão",
     "subtitle": "Seis coisas que já sabes, uma ideia nova: o espectro com/sem permissão"
   },
+  "recapBadge": "↩ Revisão · de Fundamentos de Blockchain",
+  "recap": {
+    "heading": "Revisão em pontos-chave",
+    "subtitle": "O fio condutor de Fundamentos até este curso. Cada linha aponta para onde aprendeste isto.",
+    "refPrefix": "↩ Fundamentos",
+    "items": [
+      {
+        "ref": "Prologue",
+        "text": "O problema da confiança: estranhos precisam de um registo em que todos acreditem, sem árbitro."
+      },
+      {
+        "ref": "§1",
+        "text": "Um livro-razão partilhado de blocos em hash encadeados, copiado a cada participante, torna a adulteração computacionalmente impossível."
+      },
+      {
+        "ref": "§1",
+        "text": "Descentralização é sobre quem controla — quem pode alterar ou censurar o registo. O design decide isso."
+      },
+      {
+        "ref": "§2",
+        "text": "O Bitcoin foi a primeira chain sem permissão: fornecimento fixo, Prova de Trabalho, ninguém que possa ser banido."
+      },
+      {
+        "ref": "§2",
+        "text": "O Bitcoin não consegue correr programas — o seu scripting é deliberadamente limitado a mover valor."
+      },
+      {
+        "ref": "§3",
+        "text": "O Ethereum adicionou smart contracts, contas, gas e tokens — uma plataforma programável construída sobre os mesmos princípios."
+      }
+    ],
+    "nextLabel": "Novo nesta secção",
+    "next": [
+      "Espectro com permissão ↔ sem permissão",
+      "Chains de consórcio",
+      "A pergunta recorrente: este problema merece uma blockchain?"
+    ],
+    "keyPoint": "Tudo até agora era uma família de plataformas — agora comparamos plataformas."
+  },
   "types": {
     "title": "Tipos de Blockchain",
     "featureLabel": "Critério",
@@ -54,82 +93,9 @@
     "governance": "Com permissão = membros conhecidos concordam as regras e podem corrigir erros. Sem permissão = as regras são código e ninguém pode ser exceção.",
     "keyPoint": "Os três tipos diferem em quem pode ler, escrever e validar — não na criptografia."
   },
-  "usecases": {
-    "heading": "Este problema merece uma blockchain?",
-    "subtitle": "A pergunta que fazemos a cada plataforma neste curso.",
-    "use": {
-      "title": "Usa uma blockchain quando…",
-      "items": [
-        "Várias partes têm de partilhar um registo e nenhuma é de confiança para o manter sozinha",
-        "O registo tem de ser à prova de adulteração e auditável por externos",
-        "Um intermediário acrescenta custo ou demora sem acrescentar confiança",
-        "As regras têm de correr automaticamente, ou nenhum participante pode ser excluído"
-      ]
-    },
-    "dontUse": {
-      "title": "Não uses uma blockchain quando…",
-      "items": [
-        "Uma organização controla cada participante — uma base de dados é mais barata e rápida",
-        "Todas as partes já confiam numa parte central — um regulador, um banco, um registo",
-        "Os dados têm de ser privados e mover-se em grande volume — chains públicas expõem tudo",
-        "A verdade vive fora da chain — uma blockchain não pode verificar o que lhe dizem (o problema do oráculo)"
-      ]
-    },
-    "keyPoint": "Pergunta de cada plataforma: este problema merece uma blockchain, e se sim, qual?"
-  },
-  "takeaways": {
-    "title": "Secção 00 — Pontos-Chave",
-    "items": [
-      "Bitcoin e Ethereum são ambas chains públicas sem permissão: uma família de plataformas.",
-      "Com permissão ↔ sem permissão é um espectro, definido por quem pode escrever e validar.",
-      "Mover para com permissão troca acesso aberto por privacidade, controlo e conformidade.",
-      "Membros conhecidos podem concordar regras e corrigir erros; numa chain sem permissão ninguém pode.",
-      "Chains de consórcio permitem que concorrentes partilhem infraestrutura sem ceder controlo a um único dono.",
-      "Para cada plataforma, pergunta: este problema merece uma blockchain, e se sim, qual?"
-    ]
-  },
-  "recapBadge": "↩ Revisão · de Fundamentos de Blockchain",
-  "recap": {
-    "heading": "Revisão em pontos-chave",
-    "subtitle": "O fio condutor de Fundamentos até este curso. Cada linha aponta para onde aprendeste isto.",
-    "refPrefix": "↩ Fundamentos",
-    "items": [
-      {
-        "ref": "Prologue",
-        "text": "O problema da confiança: estranhos precisam de um registo em que todos acreditem, sem árbitro."
-      },
-      {
-        "ref": "§1",
-        "text": "Um livro-razão partilhado de blocos em hash encadeados, copiado a cada participante, torna a adulteração computacionalmente impossível."
-      },
-      {
-        "ref": "§1",
-        "text": "Descentralização é sobre quem controla — quem pode alterar ou censurar o registo. O design decide isso."
-      },
-      {
-        "ref": "§2",
-        "text": "O Bitcoin foi a primeira chain sem permissão: fornecimento fixo, Prova de Trabalho, ninguém que possa ser banido."
-      },
-      {
-        "ref": "§2",
-        "text": "O Bitcoin não consegue correr programas — o seu scripting é deliberadamente limitado a mover valor."
-      },
-      {
-        "ref": "§3",
-        "text": "O Ethereum adicionou smart contracts, contas, gas e tokens — uma plataforma programável construída sobre os mesmos princípios."
-      }
-    ],
-    "nextLabel": "Novo nesta secção",
-    "next": [
-      "Espectro com permissão ↔ sem permissão",
-      "Chains de consórcio",
-      "A pergunta recorrente: este problema merece uma blockchain?"
-    ],
-    "keyPoint": "Tudo até agora era uma família de plataformas — agora comparamos plataformas."
-  },
   "spectrum": {
     "heading": "Sem Permissão ↔ Com Permissão: um espectro, não dois campos",
-    "subtitle": "Cada plataforma neste curso situa-se algures nesta linha. Duas perguntas de negócio definem onde.",
+    "subtitle": "Cada plataforma deste curso situa-se algures nesta linha. Duas perguntas de negócio posicionam um projeto: quem é admitido e quem precisa de ver o quê?",
     "leftLabel": "Sem Permissão",
     "leftSub": "qualquer um pode aderir, ler e validar",
     "rightLabel": "Com Permissão",
@@ -138,8 +104,8 @@
       "Bitcoin",
       "Ethereum",
       "Solana",
-      "Consortium chains — Quorum, Corda, Fabric (multi-org)",
-      "Private chain — Fabric (single org)"
+      "Chains de consórcio — Quorum, Corda, Fabric (multi-org)",
+      "Chain privada — Fabric (org única)"
     ],
     "gainRight": {
       "title": "Mover para a direita e ganhares",
@@ -183,6 +149,40 @@
       "channels"
     ],
     "keyPoint": "Com permissão vs sem permissão é uma questão de quem pode escrever, não de velocidade."
+  },
+  "usecases": {
+    "heading": "Este problema merece uma blockchain?",
+    "subtitle": "A pergunta que fazemos a cada plataforma deste curso. Fundamentals §3 cobriu as indústrias; esta é a checklist.",
+    "use": {
+      "title": "Usa uma blockchain quando…",
+      "items": [
+        "Várias partes têm de partilhar um registo e nenhuma é de confiança para o manter sozinha",
+        "O registo tem de ser à prova de adulteração e auditável por externos",
+        "Um intermediário acrescenta custo ou demora sem acrescentar confiança",
+        "As regras têm de correr automaticamente, ou nenhum participante pode ser excluído"
+      ]
+    },
+    "dontUse": {
+      "title": "Não uses uma blockchain quando…",
+      "items": [
+        "Uma organização controla cada participante — uma base de dados é mais barata e rápida",
+        "Todas as partes já confiam numa parte central — um regulador, um banco, um registo",
+        "Os dados têm de ser privados e mover-se em grande volume — chains públicas expõem tudo",
+        "A verdade vive fora da chain — uma blockchain não pode verificar o que lhe dizem (o problema do oráculo)"
+      ]
+    },
+    "keyPoint": "Pergunta de cada plataforma: este problema merece uma blockchain, e se sim, qual?"
+  },
+  "takeaways": {
+    "title": "Secção 00 — Pontos-Chave",
+    "items": [
+      "Bitcoin e Ethereum são ambas chains públicas sem permissão: uma família de plataformas.",
+      "Com permissão ↔ sem permissão é um espectro, definido por quem pode escrever e validar.",
+      "Mover para com permissão troca acesso aberto por privacidade, controlo e conformidade.",
+      "Membros conhecidos podem concordar regras e corrigir erros; numa chain sem permissão ninguém pode.",
+      "Chains de consórcio permitem que concorrentes partilhem infraestrutura sem ceder controlo a um único dono.",
+      "Para cada plataforma, pergunta: este problema merece uma blockchain, e se sim, qual?"
+    ]
   },
   "sorter": {
     "heading": "Quem pode escrever neste livro-razão?",
