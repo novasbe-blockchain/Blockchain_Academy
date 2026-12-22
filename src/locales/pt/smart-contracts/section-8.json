@@ -102,10 +102,22 @@
     },
     "questionsLabel": "Para discutir: quatro perguntas para qualquer contrato",
     "questions": [
-      { "label": "Estado", "desc": "O que é que ele guarda? Descobre onde vivem os saldos." },
-      { "label": "Funções", "desc": "Que ações oferece? Quais só leem, e quais alteram o estado e custam gas?" },
-      { "label": "Acesso", "desc": "Que funções estão abertas a todos, e quais exigem um papel especial?" },
-      { "label": "Limites", "desc": "Depois do deploy, quem pode ainda mudar as regras? Alguém?" }
+      {
+        "label": "Estado",
+        "desc": "O que é que ele guarda? Descobre onde vivem os saldos."
+      },
+      {
+        "label": "Funções",
+        "desc": "Que ações oferece? Quais só leem, e quais alteram o estado e custam gas?"
+      },
+      {
+        "label": "Acesso",
+        "desc": "Que funções estão abertas a todos, e quais exigem um papel especial?"
+      },
+      {
+        "label": "Limites",
+        "desc": "Depois do deploy, quem pode ainda mudar as regras? Alguém?"
+      }
     ],
     "poke": {
       "label": "Mexer · aqui qualquer pessoa escreve",

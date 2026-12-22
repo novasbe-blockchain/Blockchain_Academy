@@ -1,0 +1,60 @@
+{
+  "title": "Exame de treino",
+  "badge": "Treino",
+  "home": "Voltar à Academy",
+  "loading": "A preparar o teu exame…",
+  "loadError": "Não foi possível carregar as perguntas. Verifica a tua ligação e tenta outra vez.",
+  "retry": "Tentar de novo",
+  "courses": {
+    "blockchain-fundamentals": "Fundamentos de Blockchain",
+    "blockchain-platforms": "Plataformas de Blockchain",
+    "smart-contracts": "Smart Contracts"
+  },
+  "exam": {
+    "questionOf": "Pergunta {{n}} de {{total}}",
+    "answered": "{{n}} / {{total}} respondidas",
+    "timeLeft": "Tempo restante",
+    "previous": "Anterior",
+    "next": "Seguinte",
+    "submit": "Entregar exame",
+    "newExam": "Novo exame",
+    "navigator": "Perguntas",
+    "goToQuestion": "Ir para a pergunta {{n}}",
+    "legendAnswered": "Respondidas",
+    "legendCurrent": "Atual",
+    "legendUnanswered": "Não respondidas",
+    "clear": "Limpar resposta",
+    "keyboardHint": "Teclas: A–D ou 1–4 para responder · ← → para navegar"
+  },
+  "confirm": {
+    "submitTitle": "Entregar o teu exame?",
+    "submitAllAnswered": "Respondeste a todas as perguntas. Não podes alterar as respostas depois de entregar.",
+    "submitUnanswered_one": "Ainda há {{count}} pergunta por responder, que será contada como errada. Não podes alterar as respostas depois de entregar.",
+    "submitUnanswered_other": "Ainda há {{count}} perguntas por responder, que serão contadas como erradas. Não podes alterar as respostas depois de entregar.",
+    "submitConfirm": "Entregar exame",
+    "newTitle": "Começar um novo exame?",
+    "newBody": "Este exame e as suas respostas são descartados, e recebes um novo conjunto de 30 perguntas com o cronómetro reiniciado.",
+    "newConfirm": "Começar novo exame",
+    "cancel": "Continuar"
+  },
+  "results": {
+    "title": "O teu resultado",
+    "scoreLabel": "{{correct}} de {{total}} corretas",
+    "timedOut": "O tempo esgotou-se, por isso o exame foi entregue automaticamente.",
+    "timeUsed": "Tempo utilizado",
+    "answeredStat": "Respondidas",
+    "byCourse": "Por curso",
+    "review": "Rever",
+    "filterAll": "Todas as perguntas",
+    "filterWrong": "Só as que falhei",
+    "nothingMissed": "Nada falhado — todas as respostas estavam corretas.",
+    "correct": "Correta",
+    "incorrect": "Incorreta",
+    "unanswered": "Não respondida",
+    "yourAnswer": "A tua resposta",
+    "correctAnswer": "Resposta correta",
+    "explanation": "Explicação",
+    "newExam": "Novo exame",
+    "backToTop": "Voltar ao topo"
+  }
+}

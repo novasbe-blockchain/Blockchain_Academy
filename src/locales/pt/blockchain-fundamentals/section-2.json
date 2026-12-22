@@ -7,7 +7,7 @@
     "g-s2-structure": "🛡️ Segurança e Estrutura",
     "g-s2-mining": "⛏️ Mineração",
     "g-s2-limits": "🚧 Limites",
-    "g-s2-realworld": "💡 Bitcoin in the Real World",
+    "g-s2-realworld": "💡 Bitcoin no Mundo Real",
     "g-s2-wrap": "✅ Conclusão"
   },
   "chapters": {
@@ -15,15 +15,15 @@
     "s2-paper": "O Artigo de 2008",
     "s2-what": "O que é o Bitcoin?",
     "s2-byzantine": "Problema Bizantino",
-    "s2-consensus": "Solving It — 1982 to Bitcoin",
+    "s2-consensus": "Resolvê-lo — de 1982 ao Bitcoin",
     "s2-doublespend": "Gasto Duplo",
-    "s2-utxo": "Bitcoin's Fix — UTXO",
-    "s2-utxo-how": "UTXO — How a Spend Works",
+    "s2-utxo": "A Solução do Bitcoin — UTXO",
+    "s2-utxo-how": "UTXO — Como Funciona um Gasto",
     "s2-supply": "🧩 Modelo de Oferta",
     "s2-stats": "Estatísticas da Rede",
     "s2-nodes": "Distribuição de Nós",
     "s2-keys": "Chaves e Seed Phrase",
-    "s2-seed": "Seed Phrase & Self-Custody",
+    "s2-seed": "Seed Phrase & Auto-custódia",
     "s2-keys-demo": "🧩 Analogias da Carteira",
     "s2-security": "Modelo de Segurança",
     "s2-merkle-build": "🧩 Construir uma Árvore de Merkle",
@@ -31,15 +31,14 @@
     "s2-immutability": "🧩 Imutabilidade",
     "s2-mining": "Mineração",
     "s2-mining-demo": "🧩 Encontra um Nonce",
-    "s2-programmability": "Programabilidade",
     "s2-limits": "O que Não Consegue Fazer",
-    "s2-ethereum-bridge": "…so a New Chain Was Built",
-    "s2-realworld-cases": "Where It Actually Mattered",
-    "s2-rw-legaltender": "El Salvador — Legal Tender",
-    "s2-rw-volcano": "Volcano-Powered Mining",
-    "s2-rw-pizza": "The 10,000-BTC Pizza",
-    "s2-rw-landfill": "The Landfill Hard Drive",
-    "s2-rw-heat": "Mining Heat Reuse",
+    "s2-ethereum-bridge": "…então foi Construída uma Nova Blockchain",
+    "s2-realworld-cases": "Onde Realmente Importou",
+    "s2-rw-legaltender": "El Salvador — Moeda com Curso Legal",
+    "s2-rw-volcano": "Mineração Alimentada por Vulcão",
+    "s2-rw-pizza": "A Pizza de 10 000 BTC",
+    "s2-rw-landfill": "O Disco Rígido no Aterro",
+    "s2-rw-heat": "Reutilização do Calor da Mineração",
     "s2-quiz": "Quiz",
     "s2-takeaways": "Conclusões"
   },
@@ -86,16 +85,8 @@
     "calloutTail": ". A prova da afirmação.",
     "readWhitepaper": "📄 Ler o whitepaper original",
     "twoProblems": "Dois problemas que ninguém tinha resolvido",
-    "teaserDoubleSpend": "Double-spending — how do you stop a digital coin being spent twice, with no referee keeping score?",
-    "teaserByzantine": "Byzantine Generals — how do strangers agree on the truth when some of them are lying?",
-    "doubleSpendName": "Gasto duplo",
-    "doubleSpendQ": "Como impedir alguém de gastar o mesmo dólar digital duas vezes — quando os ficheiros digitais são infinitamente copiáveis?",
-    "doubleSpendNoteStrong": "Ainda hoje isto exige um árbitro.",
-    "doubleSpendNote": "A Visa, a PayPal e o teu banco existem porque alguém tem de levar a conta. Tira o árbitro — e o dinheiro digital parte-se de imediato.",
-    "byzantineName": "Generais Bizantinos",
-    "byzantineQ": "Como é que estranhos chegam a acordo sobre a verdade quando alguns deles podem estar a mentir — e não há autoridade central para verificar quem?",
-    "byzantineNoteStrong": "Os sistemas modernos ainda têm dificuldade com isto.",
-    "byzantineNote": "O encaminhamento BGP pode ser sequestrado (o apagão do YouTube de 2008), as votações online são notoriamente difíceis de proteger, as bases de dados distribuídas precisam de líderes cuidadosamente escolhidos.",
+    "teaserDoubleSpend": "Gasto duplo — como impedir que uma moeda digital seja gasta duas vezes, sem um árbitro a contabilizar?",
+    "teaserByzantine": "Generais Bizantinos — como é que estranhos chegam a acordo sobre a verdade quando alguns deles estão a mentir?",
     "claimedA": "O Satoshi afirmou ter resolvido",
     "claimedBoth": "ambos",
     "claimedTail": "ao mesmo tempo.",
@@ -133,10 +124,7 @@
     "scarceTitle": "💎 Escasso por design",
     "scarceDesc": "Limite rígido de 21 milhões de moedas para sempre. Imposto por código, não pela promessa de ninguém.",
     "censorshipTitle": "⚡ Resistente à censura",
-    "censorshipDesc": "Nenhuma entidade pode congelar, reverter ou bloquear uma transação Bitcoin válida. A matemática não quer saber quem és.",
-    "twoSpecificStrong": "O artigo afirmou resolver dois problemas específicos",
-    "twoSpecificBody": "que ninguém tinha resolvido: o gasto duplo e o problema dos generais bizantinos.",
-    "twoSpecificEm": "Os próximos dois slides percorrem ambos — com a história de quem mais tentou."
+    "censorshipDesc": "Nenhuma entidade pode congelar, reverter ou bloquear uma transação Bitcoin válida. A matemática não quer saber quem és."
   },
   "byzantine": {
     "kicker": "Problema #1 que o artigo afirmou resolver",
@@ -172,11 +160,11 @@
         "value": "= estado partilhado do livro-razão"
       }
     },
-    "catchTitle": "The catch in the 1982 proof",
-    "catchBody": "Agreement is possible only if fewer than one third of the generals are traitors — and only if every general is known in advance. The open internet has no guest list. That gap stayed open for 26 years.",
-    "solvingKicker": "Problem #1 — three decades of partial solutions",
-    "solvingHeading": "Solving It — 1982 to Bitcoin",
-    "solvingLead": "Researchers kept making the generals agree — but every solution needed a guest list of known, pre-approved participants. Bitcoin dropped the guest list.",
+    "catchTitle": "O senão da prova de 1982",
+    "catchBody": "O acordo só é possível se menos de um terço dos generais forem traidores — e apenas se cada general for conhecido de antemão. A internet aberta não tem lista de convidados. Essa lacuna permaneceu aberta durante 26 anos.",
+    "solvingKicker": "Problema #1 — três décadas de soluções parciais",
+    "solvingHeading": "Resolvê-lo — de 1982 ao Bitcoin",
+    "solvingLead": "Os investigadores continuaram a fazer os generais chegar a acordo — mas cada solução exigia uma lista de convidados de participantes conhecidos e pré-aprovados. O Bitcoin eliminou a lista de convidados.",
     "answerTitle": "A resposta do Bitcoin (Nov 2008)",
     "answerLead": "Não tentes",
     "answerEm": "identificar",
@@ -236,7 +224,7 @@
     "leapTail": "onde ninguém verificou identificações à porta — e ainda assim todos concordam sobre o que foi servido."
   },
   "doubleSpend": {
-    "kicker": "Problem #2 the paper claimed to solve",
+    "kicker": "Problema #2 que o artigo afirmou resolver",
     "title": "Gasto Duplo — 20 Anos de Dinheiro Digital Falhado",
     "description": "Um ficheiro digital pode ser copiado infinitamente. Então como se faz 'dinheiro' que não pode? Os cypherpunks tentaram durante duas décadas — cada tentativa centralizou-se, colapsou ou nunca chegou a sair. O Bitcoin é a primeira que ainda funciona.",
     "timelineHeader": "📜 Duas décadas de tentativas antes do Bitcoin",
@@ -289,8 +277,8 @@
     "attackBody": "A Alice tem 1 moeda. Faz broadcast de duas transações em simultâneo — uma a pagar ao Bob, outra a pagar a si própria. Sem árbitro, ambas parecem válidas. Quem fica com a moeda?",
     "oldFixTitle": "🏦 A correção pré-Bitcoin — confiar num árbitro",
     "oldFixBody": "DigiCash, e-gold, bancos, PayPal — todos funcionavam mantendo um livro-razão central. Sem gasto duplo possível — mas tens de confiar o teu dinheiro ao operador. E os operadores podem ser apreendidos, hackeados ou simplesmente tornar-se maus.",
-    "closing": "Every prior attempt either centralised (DigiCash, e-gold) or stayed on paper (b-money, Bit Gold). Bitcoin's fix is on the next slide.",
-    "utxoKicker": "Problem #2 — Bitcoin's answer",
+    "closing": "Todas as tentativas anteriores ou centralizaram (DigiCash, e-gold) ou ficaram no papel (b-money, Bit Gold). A solução do Bitcoin está no próximo slide.",
+    "utxoKicker": "Problema #2 — a resposta do Bitcoin",
     "fixTitle": "🔗 A correção do Bitcoin — o Modelo UTXO",
     "fixLeadA": "O Bitcoin não armazena saldos. Armazena",
     "fixLeadStrong": "outputs não gastos discretos",
@@ -317,47 +305,46 @@
     "keyPoints": [
       "Todas as tentativas anteriores centralizaram-se (DigiCash, e-gold) ou ficaram no papel (b-money, Bit Gold)",
       "O modelo UTXO do Bitcoin: gastar um output destrói-o — a mesma moeda não pode ser referenciada duas vezes",
-      "Sem operador central para apreender, processar ou desligar — a validação é feita por cada nó independentemente",
-      "Após algumas confirmações, reverter uma transação custaria mais do que o valor da transação"
+      "Sem operador central para apreender, processar ou desligar — a validação é feita por cada nó independentemente"
     ]
   },
   "utxoHow": {
-    "kicker": "UTXO — how one spend actually works",
-    "title": "Spending a UTXO, Step by Step",
-    "lead": "Think physical cash, not a bank balance. Your wallet holds separate coins; to pay, you hand over a whole coin and get change back.",
-    "before": "Alice's wallet (before)",
+    "kicker": "UTXO — como um gasto funciona na prática",
+    "title": "Gastar um UTXO, Passo a Passo",
+    "lead": "Pensa em dinheiro físico, não num saldo bancário. A tua carteira guarda moedas separadas; para pagar, entregas uma moeda inteira e recebes troco.",
+    "before": "Carteira da Alice (antes)",
     "tx": "Transaction",
-    "after": "After the transaction",
+    "after": "Depois da transação",
     "aliceWallet": "Alice",
     "bobWallet": "Bob",
     "utxo": "UTXO",
     "selected": "selected",
-    "input": "Input (consumed)",
-    "outputs": "Outputs (created)",
-    "toBob": "to Bob",
-    "change": "change to Alice",
-    "gone": "0.5 no longer exists",
+    "input": "Entrada (consumida)",
+    "outputs": "Saídas (criadas)",
+    "toBob": "para o Bob",
+    "change": "troco para a Alice",
+    "gone": "0.5 já não existe",
     "newLabel": "new",
     "steps": [
       {
-        "title": "Pick a coin and consume it",
-        "body": "Alice wants to pay Bob 0.4 BTC. She references her 0.5 UTXO as input. It is spent entirely — you cannot spend part of a coin."
+        "title": "Escolhe uma moeda e consome-a",
+        "body": "A Alice quer pagar 0.4 BTC ao Bob. Ela referencia o seu UTXO de 0.5 como entrada. É gasto por completo — não podes gastar parte de uma moeda."
       },
       {
-        "title": "Create two new outputs",
-        "body": "The transaction mints 0.4 BTC to Bob and 0.1 BTC back to Alice as change. Both are fresh UTXOs."
+        "title": "Cria duas novas saídas",
+        "body": "A transação cria 0.4 BTC para o Bob e 0.1 BTC de volta para a Alice como troco. Ambos são novos UTXOs."
       },
       {
-        "title": "The old coin is gone for good",
-        "body": "Every node marks the 0.5 UTXO as spent. Any second transaction referencing it is rejected — no referee needed."
+        "title": "A moeda antiga desaparece para sempre",
+        "body": "Cada nó marca o UTXO de 0.5 como gasto. Qualquer segunda transação que o referencie é rejeitada — sem necessidade de árbitro."
       }
     ],
     "takeaways": [
-      "Spend = destroy old outputs, create new ones",
-      "Change is normal, like cash",
-      "Every node checks the inputs were unspent"
+      "Gastar = destruir saídas antigas, criar novas",
+      "O troco é normal, como no dinheiro físico",
+      "Cada nó verifica que as entradas não tinham sido gastas"
     ],
-    "feeNote": "Miner fee omitted for simplicity."
+    "feeNote": "Taxa do mineiro omitida por simplicidade."
   },
   "stats": {
     "title": "Estatísticas da Rede Bitcoin",
@@ -399,8 +386,7 @@
   },
   "nodes": {
     "title": "Distribuição e Papéis dos Nós",
-    "description": "Not every computer on the network does the same job. Four kinds of node, from the heaviest to the lightest — what each one does, what it stores, and how much it checks for itself.",
-    "featureLabel": "Tipo de Nó",
+    "description": "Nem todos os computadores na rede fazem o mesmo trabalho. Quatro tipos de nó, do mais pesado ao mais leve — o que cada um faz, o que armazena e quanto verifica por si próprio.",
     "option1Label": "Papel",
     "option2Label": "Necessidades de Armazenamento",
     "option3Label": "Método de Validação",
@@ -431,59 +417,6 @@
       }
     ]
   },
-  "cloudRisk": {
-    "heading": "Distribuição e Papéis dos Nós",
-    "leadA": "A blockchain é descentralizada por design — mas quem realmente",
-    "leadEm": "corre",
-    "leadB": "os nós importa tanto quanto as regras do protocolo.",
-    "riskHeader": "O risco oculto de centralização",
-    "cloudTitle": "Concentração no Alojamento Cloud",
-    "cloudBody": "Embora qualquer um possa correr um nó, na prática uma grande parte dos nós são máquinas virtuais alugadas a um punhado de fornecedores cloud — não servidores pessoais em casa.",
-    "cloudCaption": "Quota estimada de nós Ethereum por fornecedor cloud (dados de 2023–2024).",
-    "whatWrongTitle": "⚠️ O que pode correr mal?",
-    "incidentTitle": "🔴 Incidente real — 7 de dezembro de 2021",
-    "incidentBodyA": "A AWS us-east-1 sofreu uma grande quebra. Em poucas horas,",
-    "incidentBodyStrong1": "os validadores Solana ficaram offline",
-    "incidentBodyMid": ", fornecedores RPC da Ethereum como a",
-    "incidentBodyStrong2": "Infura e a Alchemy ficaram inacessíveis",
-    "incidentBodyTail": ", e os front-ends do Uniswap, OpenSea e dezenas de apps DeFi deixaram de carregar — apesar de os protocolos subjacentes estarem perfeitamente bem. Os utilizadores não conseguiam interagir com apps \"descentralizadas\" porque a camada de acesso estava centralizada numa única região AWS.",
-    "risks": [
-      {
-        "leadA": "Um fornecedor cloud pode ",
-        "strong": "suspender contas",
-        "tail": ", removendo nós e endpoints RPC de um dia para o outro sem recurso"
-      },
-      {
-        "leadA": "Sanções dos EUA poderiam forçar legalmente a AWS, Azure ou GCP a ",
-        "strong": "bloquear protocolos inteiros",
-        "tail": " ou regiões geográficas"
-      },
-      {
-        "leadA": "O protocolo blockchain mantém-se descentralizado — mas a ",
-        "strong": "camada de infraestrutura em que a maioria dos utilizadores confia",
-        "tail": " não está"
-      }
-    ],
-    "responseHeader": "Como o ecossistema responde",
-    "responses": [
-      {
-        "title": "Iniciativas de Nó Caseiro",
-        "desc": "Projetos como a campanha \"Run the Majority Client\" da Ethereum e guias de nós em Raspberry Pi empurram ativamente os utilizadores para auto-alojarem nós em casa."
-      },
-      {
-        "title": "Diversidade Geográfica",
-        "desc": "A diversidade de nós entre países reduz o risco de uma única jurisdição conseguir desligar a rede. Há nós em mais de 80 países a correr Bitcoin hoje."
-      },
-      {
-        "title": "RPC Descentralizado",
-        "desc": "Projetos como Pocket Network e Ankr distribuem o acesso RPC por muitos operadores independentes em vez de dependerem de um único fornecedor como a Infura."
-      },
-      {
-        "title": "Diversidade de Clientes",
-        "desc": "Correr múltiplas implementações de software independentes (Geth, Nethermind, Besu para a Ethereum) evita que um único bug derrube toda a rede."
-      }
-    ]
-  },
   "keys": {
     "title": "Chaves e Seed Phrase",
     "description": "Possuir bitcoin não significa segurar uma moeda — significa segurar a chave criptográfica que controla um endereço na rede. Três coisas importam.",
@@ -495,38 +428,32 @@
     "seedDef": "12 ou 24 palavras inglesas comuns que codificam a semente das tuas chaves privadas. Backup amigável — escreve em papel, guarda offline. Regenera toda a carteira em qualquer dispositivo.",
     "calloutTitle": "Perde a seed, perde as moedas",
     "calloutBody": "Não há reset de password, não há apoio ao cliente, não há recuperação. A seed phrase É a carteira. Trata-a como a única chave de um cofre — porque é isso que ela é.",
-    "keyPoints": [
-      "A tua carteira não 'guarda' bitcoin — guarda as chaves que controlam endereços na blockchain",
-      "Cada camada deriva da acima por uma função de sentido único: seed → privada → pública → endereço",
-      "Conhecer a chave pública não te diz nada sobre a chave privada — é isso que faz o sistema funcionar",
-      "A seed phrase é o ponto único de falha numa carteira self-custodied — faz backup, não a digitalizes"
-    ],
-    "privateTag": "Secret — never share",
-    "publicTag": "Shared — anyone may see",
-    "addressTag": "Short handle — receive here",
-    "addressTerm": "🏷️ Address",
-    "addressDef": "A short fingerprint (hash) of the public key, encoded for humans — starts with 1, 3 or bc1. This is what you give people so they can pay you.",
-    "arrowOneWay": "one-way math",
+    "privateTag": "Secreta — nunca partilhar",
+    "publicTag": "Partilhada — qualquer pessoa pode ver",
+    "addressTag": "Identificador curto — recebe aqui",
+    "addressTerm": "🏷️ Endereço",
+    "addressDef": "Uma impressão digital curta (hash) da chave pública, codificada para humanos — começa por 1, 3 ou bc1. É isto que dás às pessoas para que te possam pagar.",
+    "arrowOneWay": "matemática de sentido único",
     "arrowHash": "hash",
-    "noReverseTitle": "Easy forward, impossible backward",
-    "noReverseBody": "Private → public → address takes a computer milliseconds. Going the other way — recovering a private key from a public key or address — would take longer than the age of the universe. That asymmetry is the whole trick.",
-    "walletNoteTitle": "What a wallet really holds",
-    "walletNoteBody": "Your wallet doesn't 'hold' bitcoin — it holds the private keys that control addresses on the chain. The coins only ever live on the ledger.",
-    "curveLabel": "Why it's one-way — the picture",
-    "curveAlt": "Elliptic curve y² = x³ + 7 with points P and Q and their sum P + Q",
-    "curveCaption": "A private key is just a number; the public key is a point you reach by hopping around this curve that many times — easy forward, practically impossible to reverse.",
-    "seedTitle": "Seed Phrase & Self-Custody",
-    "seedDescription": "Nobody memorises a 64-character private key. The seed phrase is the human-friendly master backup: from it, a wallet regenerates every key and address — deterministically, on any device.",
-    "seedExampleNote": "Example phrase only (a published library test vector) — never use a phrase you have seen printed anywhere.",
+    "noReverseTitle": "Fácil para a frente, impossível para trás",
+    "noReverseBody": "Privada → pública → endereço demora milissegundos a um computador. Fazer o percurso inverso — recuperar uma chave privada a partir de uma chave pública ou endereço — demoraria mais do que a idade do universo. Essa assimetria é todo o truque.",
+    "walletNoteTitle": "O que uma carteira realmente guarda",
+    "walletNoteBody": "A tua carteira não 'guarda' bitcoin — guarda as chaves privadas que controlam endereços na blockchain. As moedas vivem sempre apenas no livro-razão.",
+    "curveLabel": "Porque é de sentido único — a imagem",
+    "curveAlt": "Curva elíptica y² = x³ + 7 com os pontos P e Q e a sua soma P + Q",
+    "curveCaption": "Uma chave privada é apenas um número; a chave pública é um ponto que alcanças saltando por esta curva esse número de vezes — fácil para a frente, praticamente impossível de reverter.",
+    "seedTitle": "Seed Phrase & Auto-custódia",
+    "seedDescription": "Ninguém memoriza uma chave privada de 64 caracteres. A seed phrase é a cópia de segurança mestra amigável para humanos: a partir dela, uma carteira regenera todas as chaves e endereços — de forma determinística, em qualquer dispositivo.",
+    "seedExampleNote": "Apenas uma frase de exemplo (um vetor de teste de biblioteca publicado) — nunca uses uma frase que tenhas visto impressa em qualquer lado.",
     "chainSeed": "seed",
-    "chainPrivate": "private key",
-    "chainPublic": "public key",
+    "chainPrivate": "chave privada",
+    "chainPublic": "chave pública",
     "chainAddress": "address",
     "seedKeyPoints": [
-      "The 12 or 24 words come from a fixed list of 2,048 — they simply spell out a big random number plus a checksum",
-      "One-way derivation: seed → private key → public key → address. You can never go backwards",
-      "Self-custody means you are the bank: full control, full responsibility — no reset, no support line",
-      "The seed phrase is the single point of failure — back it up on paper, never digitise it"
+      "As 12 ou 24 palavras vêm de uma lista fixa de 2 048 — simplesmente soletram um grande número aleatório mais um checksum",
+      "Derivação de sentido único: seed → chave privada → chave pública → endereço. Nunca podes voltar atrás",
+      "A auto-custódia significa que és o banco: controlo total, responsabilidade total — sem reposição, sem linha de apoio",
+      "A seed phrase é o único ponto de falha — faz uma cópia em papel, nunca a digitalizes"
     ]
   },
   "security": {
@@ -544,9 +471,7 @@
     "quantumBody": "Os computadores quânticos atuais não conseguem quebrar a criptografia do Bitcoin. Se avançarem o suficiente, o Bitcoin pode atualizar-se para algoritmos resistentes à computação quântica — a investigação já está em curso.",
     "keyPoints": [
       "Atacar o Bitcoin custa mais do que cooperar com ele",
-      "A rede nunca foi hackeada com sucesso em mais de 15 anos",
-      "6 confirmações (~60 min) é considerado praticamente irreversível",
-      "A segurança aumenta à medida que a taxa de hash e o número de nós crescem"
+      "A rede nunca foi hackeada com sucesso em mais de 15 anos"
     ]
   },
   "mining": {
@@ -594,8 +519,6 @@
     ]
   },
   "programmability": {
-    "heading": "O Bitcoin Não Foi Feito para Ser Programável",
-    "lead": "Por design, o Bitcoin prioriza segurança e simplicidade em vez de flexibilidade — mas isso deixou uma lacuna que outros tentaram preencher.",
     "premiseKicker": "A premissa",
     "premiseTitle": "Bitcoin Script — Simples por Design",
     "premiseBodyA": "O Bitcoin",
@@ -655,129 +578,116 @@
     "pivotEthereum": "Ethereum",
     "pivotBodyEnd": ".",
     "pivotFooter": "→ A história continua na Secção 3",
-    "bridgeHeading": "…so a new chain was built",
-    "bridgeLead": "Bitcoin wouldn't bend. So the people who wanted programmable money went and built something else.",
-    "bridgeNoTitle": "🚫 Bitcoin said no",
-    "bridgeNoBody": "More features means more attack surface. The community chose to keep Bitcoin a single-purpose tool: digital, scarce, hard-to-stop money — and nothing else.",
-    "bridgeYesTitle": "🦄 Ethereum said yes",
-    "bridgeYesBody": "Launched in 2015 as a general-purpose blockchain: a shared computer anyone can run programs on. Smart contracts, tokens, DAOs — everything Bitcoin Script couldn't express.",
-    "bridgeNextTitle": "Where this goes next",
+    "bridgeHeading": "…então foi construída uma nova blockchain",
+    "bridgeLead": "O Bitcoin não cedeu. Por isso, as pessoas que queriam dinheiro programável foram construir outra coisa.",
+    "bridgeNoTitle": "🚫 O Bitcoin disse não",
+    "bridgeNoBody": "Mais funcionalidades significam maior superfície de ataque. A comunidade escolheu manter o Bitcoin uma ferramenta de propósito único: dinheiro digital, escasso e difícil de travar — e nada mais.",
+    "bridgeYesTitle": "🦄 A Ethereum disse sim",
+    "bridgeYesBody": "Lançada em 2015 como uma blockchain de propósito geral: um computador partilhado onde qualquer pessoa pode correr programas. Smart contracts, tokens, DAOs — tudo o que o Bitcoin Script não conseguia exprimir.",
+    "bridgeNextTitle": "Para onde isto vai a seguir",
     "bridgeNext": [
       {
-        "label": "Section 3 of this course",
-        "desc": "Ethereum, accounts and gas, DeFi · NFTs · DAOs"
+        "label": "Secção 3 deste curso",
+        "desc": "Ethereum, contas e gas, DeFi · NFTs · DAOs"
       },
       {
-        "label": "Course 2 — Smart Contracts",
-        "desc": "How programmable money actually works, and what it can't do"
+        "label": "Curso 2 — Smart Contracts",
+        "desc": "Como o dinheiro programável funciona na realidade, e o que não consegue fazer"
       }
     ],
-    "bridgeClosing": "Neither choice is 'right'. Bitcoin does one thing at a quality nothing else has matched; Ethereum does many things with a larger attack surface. The rest of this course is about that tradeoff."
+    "bridgeClosing": "Nenhuma das escolhas é 'certa'. O Bitcoin faz uma coisa com uma qualidade que nada mais igualou; a Ethereum faz muitas coisas com uma superfície de ataque maior. O resto deste curso é sobre esse compromisso."
   },
   "limits": {
     "title": "O que o Bitcoin Não Consegue Fazer",
     "description": "O Bitcoin é deliberadamente limitado. As escolhas que o tornam seguro e escasso também excluem muitas coisas. Saber o que não consegue fazer é mais honesto do que fingir que faz tudo.",
-    "otherLimitsKicker": "Beyond programmability",
-    "noProgTitle": "Sem programabilidade real",
-    "noProgBodyA": "A linguagem de scripting do Bitcoin é intencionalmente simples. Podes enviar moedas, bloqueá-las, multi-assinar — mas não podes construir apps, DAOs, mercados de NFTs, ou qualquer coisa com estado.",
-    "noProgBodyStrong": "Esse é o trabalho da Ethereum.",
+    "otherLimitsKicker": "Para além da programabilidade",
     "throughputTitle": "Throughput baixo",
     "throughputBodyA": "~7 transações por segundo na camada base. A Visa faz ~24 000. O Bitcoin foi feito para liquidação, não para pontos de venda de retalho.",
     "throughputBodyStrong": "A Lightning Network adiciona uma camada por cima para pagamentos pequenos e rápidos.",
     "finalityTitle": "Finalidade lenta",
     "finalityBody": "~10 minutos por bloco, ~60 minutos para uma transação ser considerada irreversível. Bom para mover riqueza, doloroso para comprar café.",
     "energyTitle": "Consome muita energia",
-    "energyBody": "O Proof of Work usa eletricidade real por design — é isso que torna os ataques caros. Se o tradeoff vale a pena é genuinamente debatido.",
-    "calloutTitle": "Então porque continua a ser o exemplo canónico?",
-    "calloutBodyA": "Porque as coisas que o Bitcoin",
-    "calloutBodyEm": "faz",
-    "calloutBodyTail": "fazer, fá-las a uma qualidade que mais nada igualou ainda: mais de 15 anos de operação ininterrupta, um limite de oferta imutável, resistência total à censura, e um orçamento de segurança pago em eletricidade em vez de confiança.",
-    "keyPoints": [
-      "O Bitcoin é deliberadamente uma ferramenta de propósito único: ser dinheiro digital, escasso e difícil de parar",
-      "Queres dinheiro programável ou aplicações ricas? Esse é o próximo curso — Smart Contracts na Ethereum e cadeias semelhantes",
-      "Queres pagamentos mais rápidos e baratos? Redes Layer-2 como a Lightning ficam por cima da camada de liquidação do Bitcoin",
-      "Queres comparar o Bitcoin a outras plataformas? O Curso 3 — Plataformas Blockchain — faz isso de frente"
-    ]
+    "energyBody": "O Proof of Work usa eletricidade real por design — é isso que torna os ataques caros. Se o tradeoff vale a pena é genuinamente debatido."
   },
   "realWorld": {
-    "kicker": "💡 Bitcoin in the real world",
-    "casesHeading": "Where it actually mattered",
-    "casesLead": "Section 1 asked who controls your money. These are the moments when that stopped being an abstract question — and people reached for a system with no one in charge.",
+    "kicker": "💡 Bitcoin no mundo real",
+    "casesHeading": "Onde realmente importou",
+    "casesLead": "A Secção 1 perguntou quem controla o teu dinheiro. Estes são os momentos em que isso deixou de ser uma questão abstrata — e as pessoas recorreram a um sistema sem ninguém no comando.",
     "cases": [
       {
         "emoji": "🇨🇾",
         "year": "2013",
-        "title": "Cyprus — the bank bail-in",
-        "body": "In March 2013 Cypriot banks closed for nearly two weeks. When they reopened, withdrawals were capped at €300 a day and deposits above €100,000 at the largest bank lost 47.5% — converted into bank shares. Bitcoin's price roughly tripled in the following weeks.",
-        "caveat": "How much Cyprus drove that rally is debated — Bitcoin was already climbing. But it became the textbook example: a bank balance is a claim on the bank, not money in your hand."
+        "title": "Chipre — o resgate interno bancário (bail-in)",
+        "body": "Em março de 2013, os bancos cipriotas fecharam durante quase duas semanas. Quando reabriram, os levantamentos foram limitados a 300 € por dia e os depósitos acima de 100 000 € no maior banco perderam 47,5% — convertidos em ações do banco. O preço do Bitcoin praticamente triplicou nas semanas seguintes.",
+        "caveat": "O quanto Chipre impulsionou essa subida é debatido — o Bitcoin já estava a subir. Mas tornou-se o exemplo de manual: um saldo bancário é um direito sobre o banco, não dinheiro na tua mão."
       },
       {
         "emoji": "🔥",
         "year": "2018 →",
-        "title": "Hyperinflation — Argentina, Venezuela, Lebanon, Turkey, Nigeria",
-        "body": "When a currency loses value every month, savers look for an exit. Argentina (inflation above 100% in 2023, strict dollar controls), Venezuela (hyperinflation), Lebanon (banks froze withdrawals in 2019), Turkey and Nigeria all saw peer-to-peer Bitcoin trading surge — people preserving savings, not speculating.",
-        "caveat": "Honest footnote: in these countries dollar stablecoins are often used more than Bitcoin day to day. The lesson is the exit, not the asset."
+        "title": "Hiperinflação — Argentina, Venezuela, Líbano, Turquia, Nigéria",
+        "body": "Quando uma moeda perde valor todos os meses, os aforradores procuram uma saída. A Argentina (inflação acima de 100% em 2023, controlos cambiais rígidos sobre o dólar), a Venezuela (hiperinflação), o Líbano (os bancos congelaram os levantamentos em 2019), a Turquia e a Nigéria viram todos disparar a negociação peer-to-peer de Bitcoin — pessoas a preservar poupanças, não a especular.",
+        "caveat": "Nota honesta: nestes países, as stablecoins em dólar são muitas vezes mais usadas do que o Bitcoin no dia a dia. A lição é a saída, não o ativo."
       },
       {
         "emoji": "🧊",
         "year": "2022",
-        "title": "Frozen accounts and cut payment rails",
-        "body": "In February 2022 Canada invoked emergency powers and banks froze more than 200 accounts tied to the Ottawa trucker protests, with no court order. The same year, sanctions cut whole countries off from the SWIFT network. Whatever you think of each cause, the mechanism was the lesson: an account can be switched off from above.",
-        "caveat": "This is 'censorship-resistant' made concrete. Back to Section 1 — Who Controls It?: a bank is centralized control, however distributed its servers are."
+        "title": "Contas congeladas e vias de pagamento cortadas",
+        "body": "Em fevereiro de 2022, o Canadá invocou poderes de emergência e os bancos congelaram mais de 200 contas ligadas aos protestos dos camionistas em Otava, sem ordem judicial. No mesmo ano, as sanções cortaram países inteiros da rede SWIFT. Independentemente do que penses de cada causa, o mecanismo foi a lição: uma conta pode ser desligada a partir de cima.",
+        "caveat": "Isto é a 'resistência à censura' tornada concreta. De volta à Secção 1 — Quem Controla?: um banco é controlo centralizado, por mais distribuídos que sejam os seus servidores."
       }
     ],
     "casesSourcesLabel": "Sources",
     "casesSources": [
       {
-        "label": "RTÉ — Bank of Cyprus depositors to lose 47.5% (2013)",
+        "label": "RTÉ — Depositantes do Bank of Cyprus vão perder 47,5% (2013)",
         "url": "https://www.rte.ie/news/business/2013/0729/465281-cyprus-deposits"
       },
       {
-        "label": "BitMEX Research — was Cyprus really the cause? (2015)",
+        "label": "BitMEX Research — terá Chipre sido realmente a causa? (2015)",
         "url": "https://blog.bitmex.com/grexit-might-not-be-the-saviour-of-bitcoin"
       },
       {
-        "label": "Public Safety Canada — accounts frozen under the Emergencies Act (2022)",
+        "label": "Public Safety Canada — contas congeladas ao abrigo do Emergencies Act (2022)",
         "url": "https://www.publicsafety.gc.ca/cnt/trnsprnc/brfng-mtrls/prlmntry-bndrs/20220824/14-en.aspx"
       }
     ],
-    "caveatLabel": "Honest caveat",
+    "caveatLabel": "Ressalva honesta",
     "sourcesLabel": "Sources",
     "spotlights": {
       "legaltender": {
         "emoji": "🇸🇻",
         "year": "2021 → 2025",
-        "title": "El Salvador — Bitcoin as legal tender",
-        "body": "September 2021: the first country to make Bitcoin legal tender, with a state Lightning wallet (Chivo) and a $30 sign-up bonus. What worked: a cheaper remittance option, a tourism and investor story, and the state's own BTC holdings grew in value.",
-        "caveat": "What didn't: the UCA's public-opinion institute (IUDOP) found ~92% of Salvadorans did not use Bitcoin at all in 2024. In January 2025, as a condition of a $1.4B IMF loan, Congress made acceptance voluntary and began winding down Chivo. The treasury kept its coins; the public experiment was quietly rolled back.",
+        "title": "El Salvador — Bitcoin como moeda com curso legal",
+        "body": "Setembro de 2021: o primeiro país a tornar o Bitcoin moeda com curso legal, com uma carteira estatal Lightning (Chivo) e um bónus de inscrição de 30 $. O que funcionou: uma opção de remessas mais barata, uma narrativa de turismo e de investidores, e as próprias reservas de BTC do Estado valorizaram.",
+        "caveat": "O que não funcionou: o instituto de opinião pública da UCA (IUDOP) concluiu que ~92% dos salvadorenhos não usaram Bitcoin de todo em 2024. Em janeiro de 2025, como condição de um empréstimo de 1,4 mil milhões $ do FMI, o Congresso tornou a aceitação voluntária e começou a desmantelar a Chivo. O tesouro manteve as suas moedas; a experiência pública foi silenciosamente revertida.",
         "stat": "~92%",
-        "statCaption": "of Salvadorans did not use Bitcoin in 2024 (UCA/IUDOP survey, Dec 2024)",
+        "statCaption": "dos salvadorenhos não usaram Bitcoin em 2024 (inquérito UCA/IUDOP, dez. 2024)",
         "share": 92,
         "shareLabels": [
-          "Did not use it",
-          "Used it"
+          "Não o usaram",
+          "Usaram-no"
         ],
         "steps": [
           {
-            "when": "Sep 2021",
-            "label": "Bitcoin becomes legal tender; the state Chivo wallet launches with a $30 bonus"
+            "when": "Set. 2021",
+            "label": "O Bitcoin torna-se moeda com curso legal; a carteira estatal Chivo é lançada com um bónus de 30 $"
           },
           {
             "when": "2024",
-            "label": "~92% of Salvadorans report not using Bitcoin all year"
+            "label": "~92% dos salvadorenhos declaram não ter usado Bitcoin durante todo o ano"
           },
           {
-            "when": "Jan 2025",
-            "label": "Acceptance made voluntary under a $1.4B IMF deal; Chivo wound down"
+            "when": "Jan. 2025",
+            "label": "Aceitação tornada voluntária ao abrigo de um acordo de 1,4 mil milhões $ com o FMI; Chivo desmantelada"
           }
         ],
         "sources": [
           {
-            "label": "Reuters via The Block — El Salvador revises Bitcoin law under IMF deal (2025)",
+            "label": "Reuters via The Block — El Salvador revê a lei do Bitcoin ao abrigo de um acordo com o FMI (2025)",
             "url": "https://www.theblock.co/post/337885/el-salvador-passes-bill-to-revise-bitcoin-adoption-strategy-per-imf-deal-reuters"
           },
           {
-            "label": "Diario El Mundo — 92% of Salvadorans did not use Bitcoin in 2024, IUDOP survey (2025)",
+            "label": "Diario El Mundo — 92% dos salvadorenhos não usaram Bitcoin em 2024, inquérito IUDOP (2025)",
             "url": "https://diario.elmundo.sv/economia/un-92-de-salvadorenos-no-uso-el-bitcoin-en-2024-segun-encuesta"
           },
           {
@@ -789,97 +699,97 @@
       "volcano": {
         "emoji": "🌋",
         "year": "2021 →",
-        "title": "Volcano-powered mining — El Salvador",
-        "body": "El Salvador mines Bitcoin with geothermal electricity tapped from the Tecapa volcano. Official data showed ~474 BTC mined this way between September 2021 and May 2024 (worth roughly $29M at the time), feeding a state treasury that has since grown past 6,000 BTC — mining powered by heat the country already has underground.",
-        "caveat": "It is a small share of global hash rate and of the country's power: 1.5 MW of a 102 MW plant, running about 300 rigs. The holdings also swing with the Bitcoin price. The point is the idea — put stranded renewable energy to work — not the scale.",
+        "title": "Mineração alimentada por vulcão — El Salvador",
+        "body": "El Salvador minera Bitcoin com eletricidade geotérmica captada do vulcão Tecapa. Dados oficiais mostraram ~474 BTC minerados desta forma entre setembro de 2021 e maio de 2024 (valendo cerca de 29 milhões $ na altura), alimentando um tesouro estatal que desde então cresceu para além dos 6 000 BTC — mineração alimentada por calor que o país já tem no subsolo.",
+        "caveat": "É uma pequena fatia do hash rate global e da energia do país: 1,5 MW de uma central de 102 MW, a operar cerca de 300 equipamentos (rigs). As reservas também oscilam com o preço do Bitcoin. O importante é a ideia — pôr a trabalhar energia renovável desaproveitada — não a escala.",
         "stat": "~474 BTC",
-        "statCaption": "mined with Tecapa geothermal power, Sep 2021 → May 2024",
+        "statCaption": "minerados com energia geotérmica de Tecapa, set. 2021 → maio 2024",
         "facts": [
           {
-            "label": "Plant output",
+            "label": "Produção da central",
             "value": "102 MW"
           },
           {
-            "label": "Sent to miners",
-            "value": "1.5 MW (~1.5%)"
+            "label": "Enviado para os mineiros",
+            "value": "1,5 MW (~1,5%)"
           },
           {
-            "label": "Mining rigs",
+            "label": "Equipamentos de mineração",
             "value": "~300"
           }
         ],
         "steps": [
           {
-            "when": "🌋 Heat",
-            "label": "Underground heat drives the turbines of the state-owned Tecapa geothermal plant"
+            "when": "🌋 Calor",
+            "label": "O calor subterrâneo aciona as turbinas da central geotérmica estatal de Tecapa"
           },
           {
-            "when": "⚡ Power",
-            "label": "1.5 MW of the plant's 102 MW is routed to ~300 mining rigs"
+            "when": "⚡ Energia",
+            "label": "1,5 MW dos 102 MW da central são encaminhados para ~300 equipamentos de mineração"
           },
           {
-            "when": "₿ Coins",
-            "label": "~474 BTC added to the state treasury (≈ $29M in May 2024)"
+            "when": "₿ Moedas",
+            "label": "~474 BTC adicionados ao tesouro estatal (≈ 29 milhões $ em maio de 2024)"
           }
         ],
         "sources": [
           {
-            "label": "Reuters — El Salvador mined nearly 474 bitcoins via volcano geothermal plant (2024)",
+            "label": "Reuters — El Salvador minerou quase 474 bitcoins através de central geotérmica vulcânica (2024)",
             "url": "https://www.reuters.com/world/americas/el-salvador-mined-nearly-474-bitcoins-adding-state-crypto-holding-last-three-2024-05-14/"
           },
           {
-            "label": "The Block — 1.5 MW of the 102 MW Tecapa plant goes to mining (2024)",
+            "label": "The Block — 1,5 MW dos 102 MW da central de Tecapa vão para a mineração (2024)",
             "url": "https://www.theblock.co/news/ecosystems/2024-05-15-el-salvador-mined-474-bitcoin-since-2021-using-volcanic-geothermal-power-bringing-total-btc-to-5750-report-294741"
           },
           {
-            "label": "Forbes — governments mining Bitcoin; El Salvador's Tecapa geothermal facility (2026)",
+            "label": "Forbes — governos a minerar Bitcoin; a instalação geotérmica de Tecapa em El Salvador (2026)",
             "url": "https://www.forbes.com/sites/digital-assets/2026/03/14/vaneck-says-up-to-13-governments-are-mining-bitcoin-heres-who-we-know/"
           }
         ]
       },
       "pizza": {
         "emoji": "🍕",
-        "year": "May 2010",
-        "title": "The 10,000-BTC pizza",
-        "body": "On 18 May 2010 Laszlo Hanyecz posted on the Bitcoin forum: \"I'll pay 10,000 bitcoins for a couple of pizzas.\" Four days later another user took the offer and had two large Papa John's pizzas delivered. The coins were worth about $41 at the time. It was the first documented purchase of real goods with Bitcoin.",
-        "caveat": "At later prices those coins have been worth hundreds of millions of dollars. The lesson isn't regret — it's that a scarce asset is worth whatever people will pay, and in 2010 that was two pizzas. Without someone willing to spend it, Bitcoin would never have become money at all.",
-        "stat": "10,000 BTC",
-        "statCaption": "= two large pizzas ≈ $41 on 22 May 2010",
+        "year": "Maio 2010",
+        "title": "A pizza de 10 000 BTC",
+        "body": "A 18 de maio de 2010, Laszlo Hanyecz publicou no fórum do Bitcoin: \"Pago 10 000 bitcoins por umas pizzas.\" Quatro dias depois, outro utilizador aceitou a oferta e mandou entregar duas pizzas grandes da Papa John's. As moedas valiam cerca de 41 $ na altura. Foi a primeira compra documentada de bens reais com Bitcoin.",
+        "caveat": "A preços posteriores, essas moedas já valeram centenas de milhões de dólares. A lição não é o arrependimento — é que um ativo escasso vale aquilo que as pessoas estiverem dispostas a pagar e, em 2010, isso eram duas pizzas. Sem alguém disposto a gastá-lo, o Bitcoin nunca se teria tornado dinheiro de todo.",
+        "stat": "10 000 BTC",
+        "statCaption": "= duas pizzas grandes ≈ 41 $ a 22 de maio de 2010",
         "facts": [
           {
             "label": "Bought",
             "value": "🍕🍕"
           },
           {
-            "label": "Worth then",
+            "label": "Valor na altura",
             "value": "≈ $41"
           },
           {
-            "label": "Worth later",
-            "value": "Hundreds of $M"
+            "label": "Valor mais tarde",
+            "value": "Centenas de milhões $"
           }
         ],
         "steps": [
           {
-            "when": "18 May 2010",
-            "label": "Forum post: \"I'll pay 10,000 bitcoins for a couple of pizzas\""
+            "when": "18 maio 2010",
+            "label": "Publicação no fórum: \"Pago 10 000 bitcoins por umas pizzas\""
           },
           {
-            "when": "22 May 2010",
-            "label": "Deal done — two pizzas delivered for 10,000 BTC, ≈ $41 at the time"
+            "when": "22 maio 2010",
+            "label": "Negócio fechado — duas pizzas entregues por 10 000 BTC, ≈ 41 $ na altura"
           },
           {
-            "when": "Every 22 May",
-            "label": "Celebrated as Bitcoin Pizza Day: the first real-world purchase"
+            "when": "Todos os 22 de maio",
+            "label": "Celebrado como o Bitcoin Pizza Day: a primeira compra no mundo real"
           }
         ],
         "sources": [
           {
-            "label": "Bitcointalk — the original \"Pizza for bitcoins?\" thread (2010)",
+            "label": "Bitcointalk — o tópico original \"Pizza for bitcoins?\" (2010)",
             "url": "https://bitcointalk.org/index.php?topic=137.0"
           },
           {
-            "label": "Guinness World Records — first commercial Bitcoin transaction",
+            "label": "Guinness World Records — primeira transação comercial com Bitcoin",
             "url": "https://guinnessworldrecords.com/world-records/696240-first-commercial-bitcoin-transaction"
           }
         ]
@@ -887,46 +797,46 @@
       "landfill": {
         "emoji": "🗑️",
         "year": "2013 → 2025",
-        "title": "The landfill hard drive",
-        "body": "In 2013 James Howells of Newport, Wales, accidentally threw out a hard drive holding the private keys to roughly 8,000 BTC. For over a decade he asked the council for permission to excavate the landfill — and was refused every time. In January 2025 the High Court dismissed his claim: the drive became the council's property the moment it entered the tip.",
-        "caveat": "The coins still exist on the chain. Nobody can ever spend them. Lose the seed, lose the coins — exactly what the Keys & Seed Phrase slide warned. There is no \"forgot my password\" link on a system with no one in charge.",
-        "stat": "~8,000 BTC",
-        "statCaption": "still visible on the chain — and permanently unspendable",
+        "title": "O disco rígido no aterro",
+        "body": "Em 2013, James Howells, de Newport, no País de Gales, deitou fora por engano um disco rígido com as chaves privadas de cerca de 8 000 BTC. Durante mais de uma década pediu à câmara autorização para escavar o aterro — e foi recusado de todas as vezes. Em janeiro de 2025, o Tribunal Superior rejeitou a sua queixa: o disco passou a ser propriedade da câmara no momento em que entrou na lixeira.",
+        "caveat": "As moedas ainda existem na blockchain. Ninguém poderá alguma vez gastá-las. Perde a seed, perdes as moedas — exatamente o que o slide Chaves & Seed Phrase avisou. Não há nenhum link de \"esqueci-me da palavra-passe\" num sistema sem ninguém no comando.",
+        "stat": "~8 000 BTC",
+        "statCaption": "ainda visíveis na blockchain — e permanentemente impossíveis de gastar",
         "facts": [
           {
-            "label": "On the ledger",
-            "value": "✅ Yes"
+            "label": "No livro-razão",
+            "value": "✅ Sim"
           },
           {
             "label": "Spendable",
-            "value": "❌ Never"
+            "value": "❌ Nunca"
           },
           {
-            "label": "Key backup",
+            "label": "Cópia da chave",
             "value": "None"
           }
         ],
         "steps": [
           {
             "when": "2013",
-            "label": "A drive holding the private keys is thrown out by mistake"
+            "label": "Um disco com as chaves privadas é deitado fora por engano"
           },
           {
             "when": "2013 → 2024",
-            "label": "Newport council refuses every request to dig up the landfill"
+            "label": "A câmara de Newport recusa todos os pedidos para escavar o aterro"
           },
           {
-            "when": "Jan 2025",
-            "label": "High Court dismisses the claim — the drive legally belongs to the council"
+            "when": "Jan. 2025",
+            "label": "O Tribunal Superior rejeita a queixa — o disco pertence legalmente à câmara"
           }
         ],
         "sources": [
           {
-            "label": "The Block (via BBC) — judge throws out bitcoin landfill recovery attempt (2025)",
+            "label": "The Block (via BBC) — juiz rejeita tentativa de recuperação de bitcoin no aterro (2025)",
             "url": "https://www.theblock.co/post/333812/judge-throws-out-bitcoin-landfill-recovery-attempt"
           },
           {
-            "label": "Wikipedia — Bitcoin buried in Newport landfill",
+            "label": "Wikipedia — Bitcoin enterrado no aterro de Newport",
             "url": "https://en.wikipedia.org/wiki/Bitcoin_buried_in_Newport_landfill"
           }
         ]
@@ -934,50 +844,50 @@
       "heat": {
         "emoji": "🌱",
         "year": "2018 →",
-        "title": "Mining heat reuse — Quebec, BC, Manitoba",
-        "body": "Mining rigs turn almost all their electricity into heat. Heatmine (Quebec, 2018) piped that heat into greenhouses and churches — a strawberry grower reported 75–100% of its heating bill offset. MintGreen (BC, 2021) signed up to feed mining heat into North Vancouver's district heating, and Canaan announced a 3 MW tomato-greenhouse pilot in Manitoba (2026).",
-        "caveat": "Heat reuse makes the electricity do double duty. It does not make mining energy-free, and the climate benefit depends on where that electricity comes from. A rig heating a greenhouse on coal power is still a rig on coal power.",
+        "title": "Reutilização do calor da mineração — Quebec, BC, Manitoba",
+        "body": "Os equipamentos de mineração convertem quase toda a sua eletricidade em calor. A Heatmine (Quebec, 2018) canalizou esse calor para estufas e igrejas — um produtor de morangos relatou uma compensação de 75–100% da sua fatura de aquecimento. A MintGreen (BC, 2021) comprometeu-se a alimentar a rede de aquecimento urbano de North Vancouver com o calor da mineração, e a Canaan anunciou um piloto de estufa de tomate de 3 MW em Manitoba (2026).",
+        "caveat": "A reutilização do calor faz a eletricidade cumprir uma dupla função. Não torna a mineração isenta de energia, e o benefício climático depende de onde vem essa eletricidade. Um equipamento a aquecer uma estufa com energia a carvão continua a ser um equipamento a carvão.",
         "stat": "75–100%",
-        "statCaption": "of a Quebec strawberry grower's heating bill offset by mining heat (Heatmine)",
+        "statCaption": "da fatura de aquecimento de um produtor de morangos do Quebec compensada pelo calor da mineração (Heatmine)",
         "facts": [
           {
             "label": "Quebec, 2018",
-            "value": "Greenhouses + churches"
+            "value": "Estufas + igrejas"
           },
           {
             "label": "BC, 2021",
-            "value": "District heating"
+            "value": "Aquecimento urbano"
           },
           {
             "label": "Manitoba, 2026",
-            "value": "3 MW tomato pilot"
+            "value": "Piloto de tomate de 3 MW"
           }
         ],
         "steps": [
           {
-            "when": "⚡ In",
-            "label": "Electricity goes into the mining rig"
+            "when": "⚡ Entra",
+            "label": "A eletricidade entra no equipamento de mineração"
           },
           {
             "when": "⛏️ Hash",
-            "label": "The rig hashes — nearly all of that energy leaves as heat"
+            "label": "O equipamento faz hashing — quase toda essa energia sai como calor"
           },
           {
-            "when": "🔥 Out",
-            "label": "That heat warms greenhouses, churches or a district network"
+            "when": "🔥 Sai",
+            "label": "Esse calor aquece estufas, igrejas ou uma rede urbana"
           }
         ],
         "sources": [
           {
-            "label": "Cointelegraph — How Bitcoin mining heat is being tested to warm Canadian greenhouses (2026)",
+            "label": "Cointelegraph — Como o calor da mineração de Bitcoin está a ser testado para aquecer estufas canadianas (2026)",
             "url": "https://cointelegraph.com/news/how-bitcoin-mining-heat-is-being-tested-to-warm-canadian-greenhouses"
           },
           {
-            "label": "BetaKit — Heatmine's greenhouse and church heating tests in Quebec (2019)",
+            "label": "BetaKit — Testes de aquecimento de estufas e igrejas da Heatmine no Quebec (2019)",
             "url": "https://betakit.com/heatmine-says-it-has-an-eco-friendly-solution-to-bitcoin-energy-waste/"
           },
           {
-            "label": "Cointelegraph — North Vancouver to heat buildings with Bitcoin mining (2021)",
+            "label": "Cointelegraph — North Vancouver vai aquecer edifícios com mineração de Bitcoin (2021)",
             "url": "https://cointelegraph.com/news/canadian-city-plans-to-supply-residents-heat-using-bitcoin-mining"
           }
         ]
@@ -1025,14 +935,14 @@
     "explanation": "Um nó podado descarrega e valida cada bloco desde o génesis — impondo todas as regras de consenso — e depois apaga os dados em bruto de blocos mais antigos do que um limite configurável. Ao contrário de um nó SPV, não confia em outros para validação; ao contrário de um full node, não mantém todo o histórico em disco."
   },
   "quizCyprus": {
-    "question": "During the 2013 Cyprus banking crisis, why did demand for Bitcoin rise?",
+    "question": "Durante a crise bancária de Chipre de 2013, porque é que a procura de Bitcoin aumentou?",
     "options": [
-      "The Cypriot government declared Bitcoin legal tender",
-      "Savers saw accounts frozen and large deposits partly confiscated, and wanted money no bank could freeze or seize",
-      "Mining became much cheaper in Cyprus because of low electricity prices",
-      "The European Union recommended Bitcoin as a safe-haven asset"
+      "O governo cipriota declarou o Bitcoin moeda com curso legal",
+      "Os aforradores viram contas congeladas e grandes depósitos parcialmente confiscados, e queriam dinheiro que nenhum banco pudesse congelar ou apreender",
+      "A mineração tornou-se muito mais barata em Chipre devido aos baixos preços da eletricidade",
+      "A União Europeia recomendou o Bitcoin como ativo de refúgio"
     ],
-    "explanation": "Banks closed for nearly two weeks, withdrawals were capped, and uninsured deposits took a 47.5% haircut. That made the control question concrete: a bank balance can be frozen or clipped from above. Bitcoin's appeal was censorship resistance and self-custody — no operator to seize funds. (How much of the 2013 rally was Cyprus versus existing momentum is still debated.)"
+    "explanation": "Os bancos fecharam durante quase duas semanas, os levantamentos foram limitados e os depósitos não garantidos sofreram um corte de 47,5%. Isso tornou concreta a questão do controlo: um saldo bancário pode ser congelado ou cortado a partir de cima. O apelo do Bitcoin era a resistência à censura e a auto-custódia — sem operador para apreender fundos. (O quanto da subida de 2013 se deveu a Chipre versus ao impulso já existente ainda é debatido.)"
   },
   "quizUtxo": {
     "question": "A Alice tem uma única moeda de 0,5 BTC (um UTXO) e quer pagar 0,4 BTC ao Bob. Ignorando a taxa do mineiro, o que acontece?",

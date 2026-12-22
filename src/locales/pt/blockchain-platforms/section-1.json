@@ -11,19 +11,19 @@
     "s1-architecture": "Arquitetura",
     "s1-tx-lifecycle": "🧩 Ciclo de Vida da Tx",
     "s1-trilemma": "Trilema",
-    "s1-apps": "Apps: scaling",
-    "s1-apps-assets": "Apps: assets",
+    "s1-apps": "Apps: escalar",
+    "s1-apps-assets": "Apps: ativos",
     "s1-lightning": "🧩 Lightning Network",
     "s1-bestfits": "🎯 Melhores Encaixes",
     "s1-quiz": "Quiz",
     "s1-takeaways": "Conclusões"
   },
   "title": {
-    "sectionNumber": "SECTION 01",
-    "title": "Bitcoin: The First Permissionless Blockchain",
-    "subtitle": "Bitcoin as one platform: architecture, the transaction flow end to end, the Trilemma, and where it wins or loses"
+    "sectionNumber": "SECÇÃO 01",
+    "title": "Bitcoin: A Primeira Blockchain Sem Permissões",
+    "subtitle": "A Bitcoin como uma plataforma: arquitetura, o fluxo de transações de ponta a ponta, o Trilema, e onde vence ou perde"
   },
-"lightning": {
+  "lightning": {
     "badge": "🧩 Animado",
     "heading": "Lightning Network — O Modelo do Cofre",
     "layer2": "LAYER 2",
@@ -72,78 +72,125 @@
       "trickLabel": "O truque:",
       "trickBody": " o cofre guarda os fundos. Cada pagamento é um acordo assinado sobre como o conteúdo do cofre deve ser dividido. A blockchain on-chain só alguma vez vê DUAS transações — OPEN e CLOSE — independentemente de quantos pagamentos ocorreram pelo meio."
     },
-    "keyPoint": "Lightning moves everyday payments off-chain and uses Bitcoin only to open and settle."
+    "keyPoint": "A Lightning move os pagamentos do dia a dia para off-chain e usa a Bitcoin apenas para abrir e liquidar."
   },
   "txLifecycle": {
     "badge": "Recap",
-    "heading": "Blockchain transaction flow — end to end",
-    "intro": "You met each stage separately in Fundamentals; here is the whole journey once. Ethereum follows the same flow with validators instead of miners.",
-    "replay": "↻ Replay",
+    "heading": "Fluxo de uma transação blockchain — de ponta a ponta",
+    "intro": "Conheceste cada etapa em separado em Fundamentos; aqui está a jornada completa de uma só vez. A Ethereum segue o mesmo fluxo com validadores em vez de mineiros.",
+    "replay": "↻ Repetir",
     "starting": "Starting…",
     "stageCaption": "{{n}}. {{title}} — {{what}}",
     "stages": [
       {
-        "title": "Wallet signs",
-        "what": "Your wallet builds the payment and signs it with your private key.",
-        "note": "Nothing on-chain yet."
+        "title": "A carteira assina",
+        "what": "A tua carteira constrói o pagamento e assina-o com a tua chave privada.",
+        "note": "Ainda nada on-chain."
       },
       {
         "title": "Broadcast",
-        "what": "The signed transaction is handed to the handful of nodes your wallet is connected to.",
-        "note": "It has left your device."
+        "what": "A transação assinada é entregue ao punhado de nós a que a tua carteira está ligada.",
+        "note": "Já saiu do teu dispositivo."
       },
       {
-        "title": "Relay & check",
-        "what": "Every node checks the signature and that the coins are unspent, then passes it on.",
-        "note": "Invalid ones stop here."
+        "title": "Retransmitir e verificar",
+        "what": "Cada nó verifica a assinatura e que as moedas não foram gastas, e depois retransmite-a.",
+        "note": "As inválidas ficam-se por aqui."
       },
       {
         "title": "Mempool",
-        "what": "Valid but unconfirmed — the transaction waits in a queue ranked by the fee it offers.",
-        "note": "Higher fee, sooner pick."
+        "what": "Válida mas não confirmada — a transação espera numa fila ordenada pela taxa que oferece.",
+        "note": "Taxa mais alta, escolha mais cedo."
       },
       {
-        "title": "Block proposal",
-        "what": "A miner (Bitcoin) or a chosen validator (Ethereum) bundles waiting transactions into a block.",
-        "note": "Mining here · staking on Ethereum."
+        "title": "Proposta de bloco",
+        "what": "Um mineiro (Bitcoin) ou um validador escolhido (Ethereum) agrupa as transações em espera num bloco.",
+        "note": "Mineração aqui · staking na Ethereum."
       },
       {
-        "title": "Block accepted",
-        "what": "The block is broadcast; every node re-checks it and adds it to its own copy of the chain.",
-        "note": "Your tx has 1 confirmation."
+        "title": "Bloco aceite",
+        "what": "O bloco é difundido; cada nó volta a verificá-lo e acrescenta-o à sua própria cópia da chain.",
+        "note": "A tua tx tem 1 confirmação."
       },
       {
         "title": "Confirmations",
-        "what": "Each new block on top makes rewriting yours more expensive — or, on Ethereum, formally final.",
-        "note": "Bitcoin ~6 blocks · Ethereum ~13 min."
+        "what": "Cada novo bloco por cima torna mais caro reescrever o teu — ou, na Ethereum, formalmente final.",
+        "note": "Bitcoin ~6 blocos · Ethereum ~13 min."
       },
       {
         "title": "Irreversible",
-        "what": "The payment is final for all practical purposes — the recipient can release the goods.",
-        "note": "End of the journey."
+        "what": "O pagamento é final para todos os efeitos práticos — o destinatário pode entregar os bens.",
+        "note": "Fim da jornada."
       }
     ],
     "timing": {
-      "label": "⏱️ Typical timing",
-      "signLabel": "Sign & broadcast:",
+      "label": "⏱️ Tempos típicos",
+      "signLabel": "Assinar e difundir:",
       "signValue": "< 1 s",
-      "mempoolLabel": "Queue wait:",
-      "mempoolValue": "seconds → hours",
-      "mempoolSuffix": " (fee-driven)",
-      "blockLabel": "1 block:",
+      "mempoolLabel": "Espera na fila:",
+      "mempoolValue": "segundos → horas",
+      "mempoolSuffix": " (em função da taxa)",
+      "blockLabel": "1 bloco:",
       "blockValue": "~10 min Bitcoin · ~12 s Ethereum",
       "confLabel": "Irreversible:",
       "confValue": "~1 h Bitcoin · ~13 min Ethereum"
     },
     "hood": [
       "txid = double-SHA256",
-      "ECDSA / Schnorr signature",
-      "sat/vByte fee rate",
-      "Merkle root",
-      "longest chain",
-      "Casper finality"
+      "assinatura ECDSA / Schnorr",
+      "taxa sat/vByte",
+      "raiz de Merkle",
+      "chain mais longa",
+      "finalidade Casper"
     ],
-    "keyPoint": "Every blockchain payment makes the same journey; platforms differ in who proposes the block and how fast it becomes final."
+    "keyPoint": "Cada pagamento blockchain faz a mesma jornada; as plataformas diferem em quem propõe o bloco e na rapidez com que ele se torna final."
+  },
+  "handoff": {
+    "badge": "↩ Recap handoff · Blockchain Fundamentals",
+    "heading": "Mecânica feita em Fundamentos §2 — hoje, a Bitcoin como plataforma",
+    "lead": "Já sabes como a Bitcoin funciona. Hoje fazemos uma pergunta diferente: para que otimizaram os seus criadores, de que abdicaram, e para que a torna isso boa em contexto empresarial?",
+    "coveredLabel": "Já abordado em Fundamentos",
+    "covered": [
+      "Hashing, blocos e chain",
+      "Carteiras, chaves e seed",
+      "Mineração e Proof of Work",
+      "UTXOs e como funciona um gasto",
+      "Oferta e halving",
+      "Modelo de segurança"
+    ],
+    "lensLabel": "A lente de hoje",
+    "lens": [
+      {
+        "emoji": "🏗️",
+        "title": "Architecture",
+        "desc": "Quatro camadas — e o que cada uma dá a uma empresa: alcance, auditabilidade, finalidade.",
+        "question": "Qual das quatro camadas é que a tua empresa realmente toca?",
+        "where": "→ Arquitetura · Fluxo de Tx"
+      },
+      {
+        "emoji": "⚖️",
+        "title": "O Trilema",
+        "desc": "Nenhuma plataforma consegue tudo. A Bitcoin escolheu segurança e descentralização — e vive com as consequências.",
+        "question": "De que canto do triângulo é que o teu caso de uso pode abdicar?",
+        "where": "→ Trilema · Melhores e Piores Encaixes"
+      },
+      {
+        "emoji": "💼",
+        "title": "A camada de apps",
+        "desc": "O que se constrói sobre uma chain que não executa programas: canais de pagamento, inscrições, sidechains, staking.",
+        "question": "Onde vive uma aplicação quando a chain de base se mantém minimalista?",
+        "where": "→ Apps · Lightning"
+      }
+    ],
+    "questionLabel": "A pergunta a que vamos responder",
+    "hood": [
+      "SHA-256",
+      "UTXO",
+      "nonce",
+      "difficulty",
+      "chain mais longa"
+    ],
+    "keyPoint": "A mesma Bitcoin, pergunta diferente: não como funciona, mas para que serve e quanto custa."
   },
   "architecture": {
     "heading": "Arquitetura da Bitcoin",
@@ -152,11 +199,11 @@
     "emptyHint": "↑ Clica numa camada acima para a explorares",
     "layers": {
       "app": {
-        "label": "Application Layer",
-        "sublabel": "Wallets · Exchanges · Block explorers",
-        "description": "The user-facing layer. Wallets (Electrum, Ledger, Bitcoin Core), exchanges and explorers translate raw blockchain data into readable interfaces. They talk to the network via RPC calls to nodes.",
+        "label": "Camada de Aplicação",
+        "sublabel": "Carteiras · Exchanges · Exploradores de blocos",
+        "description": "A camada virada para o utilizador. As carteiras (Electrum, Ledger, Bitcoin Core), as exchanges e os exploradores traduzem os dados brutos da blockchain em interfaces legíveis. Comunicam com a rede através de chamadas RPC aos nós.",
         "examples": [
-          "Bitcoin Core wallet",
+          "Carteira Bitcoin Core",
           "Electrum",
           "Mempool.space"
         ]
@@ -172,13 +219,13 @@
         ]
       },
       "consensus": {
-        "label": "Consensus Layer",
-        "sublabel": "Proof of Work · who may add the next block",
-        "description": "Proof of Work (Fundamentals §2): adding a block costs real electricity, so rewriting history costs more than it pays. For a business this layer is the security budget — and the reason blocks arrive every ~10 minutes, not every second.",
+        "label": "Camada de Consenso",
+        "sublabel": "Proof of Work · quem pode adicionar o próximo bloco",
+        "description": "Proof of Work (Fundamentos §2): adicionar um bloco custa eletricidade real, por isso reescrever o histórico custa mais do que aquilo que rende. Para uma empresa, esta camada é o orçamento de segurança — e a razão por que os blocos chegam a cada ~10 minutos, e não a cada segundo.",
         "examples": [
-          "~10-minute blocks",
-          "Security paid in energy",
-          "Nakamoto consensus"
+          "Blocos de ~10 minutos",
+          "Segurança paga em energia",
+          "Consenso de Nakamoto"
         ]
       },
       "data": {
@@ -223,24 +270,24 @@
       ]
     },
     "consensusVisual": {
-      "title": "Consensus as a cost, not a puzzle",
-      "body": "You are not paying miners to process payments; you are paying them to make rewriting history unaffordable. The bigger the bill, the safer the record.",
+      "title": "O consenso como custo, não como enigma",
+      "body": "Não estás a pagar aos mineiros para processarem pagamentos; estás a pagar-lhes para tornarem incomportável reescrever o histórico. Quanto maior a fatura, mais seguro o registo.",
       "buys": [
         {
-          "label": "What it buys",
-          "text": "Finality without a referee — nobody can be asked to reverse a payment."
+          "label": "O que compra",
+          "text": "Finalidade sem árbitro — não se pode pedir a ninguém que reverta um pagamento."
         },
         {
-          "label": "What it costs",
-          "text": "Slow blocks, limited throughput and a large energy bill carried by fees and new coins."
+          "label": "O que custa",
+          "text": "Blocos lentos, débito limitado e uma grande fatura de energia suportada pelas taxas e por novas moedas."
         }
       ],
       "hood": [
         "nonce",
         "target",
         "SHA-256d",
-        "2,016-block retarget",
-        "51% attack"
+        "reajuste a cada 2016 blocos",
+        "ataque de 51%"
       ]
     },
     "appVisual": {
@@ -261,9 +308,9 @@
       ],
       "caption": "As apps comunicam com a rede através de chamadas RPC aos nós Bitcoin Core (porta 8332)."
     },
-    "keyPoint": "A business touches the app layer; the other three layers are what make the record trustworthy without a bank."
+    "keyPoint": "Uma empresa toca na camada de apps; as outras três camadas são o que torna o registo fiável sem um banco."
   },
-"trilemma": {
+  "trilemma": {
     "heading": "O Trilema da Blockchain",
     "subtitle": "Uma blockchain pode destacar-se em quaisquer duas destas — a terceira torna-se um compromisso.",
     "chooseLabel": "ESCOLHE",
@@ -271,18 +318,39 @@
     "tradedOff": "↓ sacrificada",
     "hoverHint": "Passa o rato sobre uma plataforma para comparar ↓",
     "pickPrefix": "✓ ",
+    "hood": [
+      "Consenso de Nakamoto",
+      "tamanho do bloco",
+      "número de validadores",
+      "Layer 2"
+    ],
     "vertices": {
-      "security":         { "name": "Segurança",        "desc": "Resistente a ataques" },
-      "decentralization": { "name": "Descentralização", "desc": "Sem ponto único de controlo" },
-      "scalability":      { "name": "Escalabilidade",   "desc": "Débito elevado, fees baixas" }
+      "security": {
+        "name": "Segurança",
+        "desc": "Resistente a ataques"
+      },
+      "decentralization": {
+        "name": "Descentralização",
+        "desc": "Sem ponto único de controlo"
+      },
+      "scalability": {
+        "name": "Escalabilidade",
+        "desc": "Débito elevado, fees baixas"
+      }
     },
     "platforms": {
       "bitcoin": {
         "name": "Bitcoin",
         "tagline": "Segurança & descentralização primeiro",
         "stats": [
-          { "label": "TPS on-chain", "value": "~7" },
-          { "label": "Nós alcançáveis", "value": "50k+" }
+          {
+            "label": "TPS on-chain",
+            "value": "~7"
+          },
+          {
+            "label": "Nós alcançáveis",
+            "value": "50k+"
+          }
         ],
         "detail": "Cada nó completo valida cada transação. A Layer 2 (Lightning Network) trata dos micropagamentos off-chain."
       },
@@ -290,8 +358,14 @@
         "name": "Ethereum + L2",
         "tagline": "Modular: a L1 protege, a L2 escala",
         "stats": [
-          { "label": "TPS L1", "value": "~15" },
-          { "label": "TPS L2 efetivo", "value": "1000s" }
+          {
+            "label": "TPS L1",
+            "value": "~15"
+          },
+          {
+            "label": "TPS L2 efetivo",
+            "value": "1000s"
+          }
         ],
         "detail": "Os rollups (Arbitrum, Optimism, zkSync) agrupam milhares de transações L2 numa única prova L1 — herdando a segurança da Ethereum."
       },
@@ -299,19 +373,24 @@
         "name": "Solana",
         "tagline": "Débito primeiro, menos validadores",
         "stats": [
-          { "label": "TPS teórico", "value": "~65k" },
-          { "label": "Validadores", "value": "~2k" }
+          {
+            "label": "TPS teórico",
+            "value": "~65k"
+          },
+          {
+            "label": "Validadores",
+            "value": "~2k"
+          }
         ],
         "detail": "Os elevados requisitos de hardware concentram o conjunto de validadores. A rede já sofreu várias interrupções."
       }
     },
-    "hood": ["Nakamoto consensus", "block size", "validator count", "Layer 2"],
-    "keyPoint": "Bitcoin chose security and decentralisation and paid with speed: good for settling high-value transfers, not for small retail payments."
+    "keyPoint": "A Bitcoin escolheu segurança e descentralização e pagou com velocidade: boa para liquidar transferências de valor elevado, não para pequenos pagamentos de retalho."
   },
-"apps": {
+  "apps": {
     "heading": "Para além dos pagamentos — a camada de apps da Bitcoin",
     "subtitle": "Durante a maior parte da sua vida, a Bitcoin fazia apenas uma coisa: enviar valor. Desde 2018 — e acelerando desde 2023 — emergiu uma verdadeira camada de aplicação sobre, em torno de e por cima da chain de base.",
-    "subtitleAssets": "Newer and more contested: assets inscribed on satoshis, and BTC used as staking collateral for other networks.",
+    "subtitleAssets": "Mais recente e mais contestado: ativos inscritos em satoshis, e BTC usado como colateral de staking para outras redes.",
     "adoptionLabel": "Adoção: ",
     "limitLabel": "Limite honesto: ",
     "items": [
@@ -346,43 +425,63 @@
     ],
     "caveatLabel": "Ressalva pedagógica — ",
     "caveatBody": "A camada de apps da Bitcoin é debatida dentro da comunidade Bitcoin. Os puristas querem a chain de base minimalista (\"ouro digital\"); os construtores defendem usá-la como camada de liquidação para apps mais ricas. Sê cético quanto ao hype de ambos os lados — os dois campos têm preocupações legítimas.",
-    "keyPoint": "Bitcoin's base layer stays deliberately simple; scaling happens around it, and each layer brings its own trust model.",
-    "keyPointAssets": "Inscriptions and BTC staking turn Bitcoin into a settlement layer for new assets — both are young, and both are contested."
+    "keyPoint": "A camada de base da Bitcoin mantém-se deliberadamente simples; a escalabilidade acontece à sua volta, e cada camada traz o seu próprio modelo de confiança.",
+    "keyPointAssets": "As inscrições e o staking de BTC transformam a Bitcoin numa camada de liquidação para novos ativos — ambos são jovens, e ambos são contestados."
   },
-"bestFits": {
+  "bestFits": {
     "heading": "Onde a Bitcoin Vence — Os Casos de Uso que Realmente Domina",
     "subtitle": "As escolhas de desenho da Bitcoin (oferta fixa, modelo UTXO, Script intencionalmente limitado, segurança PoW) tornam-na espetacularmente boa num conjunto restrito de tarefas — e explicitamente não a ferramenta certa para muitas outras.",
     "whyLabel": "Porquê",
     "wildLabel": "No terreno",
     "items": [
-      { "emoji": "🏦", "name": "Reserva de Valor / Ouro Digital",  "why": "A oferta fixa de 21M + mais de 15 anos de uptime + segurança PoW fazem dela o ativo digital escasso mais credível.", "example": "A MicroStrategy detém 450k+ BTC em tesouraria · reserva nacional de El Salvador · ETF IBIT da BlackRock (50 mil M$+ sob gestão)." },
-      { "emoji": "💸", "name": "Liquidação transfronteiriça",       "why": "Resistente à censura, sem intermediário, disponível 24/7. Liquida em minutos vs dias no SWIFT.", "example": "Usada em economias inflacionárias (Argentina, Venezuela, Turquia) como trilhos de liquidação próximos do USD." },
-      { "emoji": "⚡", "name": "Micropagamentos via Lightning",     "why": "Os canais de pagamento L2 entregam pagamentos instantâneos e de fee quase nula sem tocar na chain de base.", "example": "Strike, Cash App, Wallet of Satoshi · streaming de sats por segundo para conteúdo (podcasts Fountain)." },
-      { "emoji": "🛡️", "name": "Ativo de reserva estratégica",      "why": "Escassez verificável + neutralidade jurisdicional + infraestrutura de nível carrier → atrativa como reserva \"neutra\".", "example": "US Strategic Bitcoin Reserve (2025) · alocações de fundos soberanos · políticas de tesouraria empresarial." }
+      {
+        "emoji": "🏦",
+        "name": "Reserva de Valor / Ouro Digital",
+        "why": "A oferta fixa de 21M + mais de 15 anos de uptime + segurança PoW fazem dela o ativo digital escasso mais credível.",
+        "example": "A MicroStrategy detém 450k+ BTC em tesouraria · reserva nacional de El Salvador · ETF IBIT da BlackRock (50 mil M$+ sob gestão)."
+      },
+      {
+        "emoji": "💸",
+        "name": "Liquidação transfronteiriça",
+        "why": "Resistente à censura, sem intermediário, disponível 24/7. Liquida em minutos vs dias no SWIFT.",
+        "example": "Usada em economias inflacionárias (Argentina, Venezuela, Turquia) como trilhos de liquidação próximos do USD."
+      },
+      {
+        "emoji": "⚡",
+        "name": "Micropagamentos via Lightning",
+        "why": "Os canais de pagamento L2 entregam pagamentos instantâneos e de fee quase nula sem tocar na chain de base.",
+        "example": "Strike, Cash App, Wallet of Satoshi · streaming de sats por segundo para conteúdo (podcasts Fountain)."
+      },
+      {
+        "emoji": "🛡️",
+        "name": "Ativo de reserva estratégica",
+        "why": "Escassez verificável + neutralidade jurisdicional + infraestrutura de nível carrier → atrativa como reserva \"neutra\".",
+        "example": "US Strategic Bitcoin Reserve (2025) · alocações de fundos soberanos · políticas de tesouraria empresarial."
+      }
     ],
     "notFitLabel": "Não encaixa em:",
-    "notFitBody": " smart contracts, DeFi or NFTs (use Ethereum or another programmable chain), high-volume retail payments on the base layer (use Lightning), private B2B consortia (use Fabric). Bitcoin is not a general-purpose computer.",
-    "keyPoint": "Bitcoin wins where neutrality and scarcity matter more than features: reserves, settlement, censorship-resistant value."
+    "notFitBody": " smart contracts, DeFi ou NFTs (usa a Ethereum ou outra chain programável), pagamentos de retalho de alto volume na camada de base (usa a Lightning), consórcios B2B privados (usa a Fabric). A Bitcoin não é um computador de uso geral.",
+    "keyPoint": "A Bitcoin vence onde a neutralidade e a escassez importam mais do que as funcionalidades: reservas, liquidação, valor resistente à censura."
   },
   "quizTrilemma": {
-    "question": "A payments app needs 5,000 transactions per second and must never go down. Which corner of the trilemma does Bitcoin give you least of — and what does that imply?",
+    "question": "Uma app de pagamentos precisa de 5000 transações por segundo e nunca pode ir abaixo. De que canto do trilema é que a Bitcoin te dá menos — e o que é que isso implica?",
     "options": [
-      "Security — Bitcoin's small blocks make it easy to attack, so the app should pick a chain with more validators.",
-      "Scalability — Bitcoin's base layer handles single-digit transactions per second, so the app must move payments to a Layer 2 like Lightning or pick a platform that made a different trade.",
-      "Decentralization — Bitcoin is run by a handful of mining pools, so the app should move to a consortium chain instead.",
-      "None — difficulty adjustment speeds blocks up when demand rises, so 5,000 tx/s is reachable on the base layer."
+      "Segurança — os blocos pequenos da Bitcoin tornam-na fácil de atacar, por isso a app deve escolher uma chain com mais validadores.",
+      "Escalabilidade — a camada de base da Bitcoin processa transações por segundo na ordem das unidades, por isso a app tem de mover os pagamentos para uma Layer 2 como a Lightning ou escolher uma plataforma que fez um compromisso diferente.",
+      "Descentralização — a Bitcoin é gerida por um punhado de mining pools, por isso a app deve antes mudar para uma chain de consórcio.",
+      "Nenhum — o ajuste de dificuldade acelera os blocos quando a procura sobe, por isso 5000 tx/s é alcançável na camada de base."
     ],
-    "explanation": "Bitcoin chose security and decentralization and paid with throughput: roughly 7 transactions per second on the base layer and 10-minute blocks. That is a design choice, not a bug. A high-volume app either batches payments off-chain on Lightning and settles on Bitcoin, or picks a platform that made a different trade — Ethereum rollups, or a permissioned chain when the participants are known. Difficulty adjustment only keeps blocks near 10 minutes; it never makes them faster."
+    "explanation": "A Bitcoin escolheu segurança e descentralização e pagou com débito: cerca de 7 transações por segundo na camada de base e blocos de 10 minutos. Isso é uma escolha de desenho, não um bug. Uma app de alto volume ou agrupa os pagamentos off-chain na Lightning e liquida na Bitcoin, ou escolhe uma plataforma que fez um compromisso diferente — rollups da Ethereum, ou uma chain permissionada quando os participantes são conhecidos. O ajuste de dificuldade apenas mantém os blocos perto dos 10 minutos; nunca os torna mais rápidos."
   },
   "quizFit": {
-    "question": "Which of these is Bitcoin actually the right tool for?",
+    "question": "Para qual destes é que a Bitcoin é realmente a ferramenta certa?",
     "options": [
-      "A retail loyalty-points programme run by one supermarket chain.",
-      "A decade-long treasury reserve that no government or company can freeze, inflate or reverse.",
-      "An in-game economy with thousands of micro-trades per minute.",
-      "Private invoices between four B2B partners who already know each other."
+      "Um programa de pontos de fidelização de retalho gerido por uma única cadeia de supermercados.",
+      "Uma reserva de tesouraria de uma década que nenhum governo ou empresa pode congelar, inflacionar ou reverter.",
+      "Uma economia dentro de um jogo com milhares de microtransações por minuto.",
+      "Faturas privadas entre quatro parceiros B2B que já se conhecem."
     ],
-    "explanation": "Bitcoin wins where neutrality and scarcity matter more than features: a fixed supply, no issuer, and a security budget that makes rewriting history unaffordable — exactly what a long-term reserve needs. Loyalty points have one trusted issuer who must be able to change the rules — a database. A game economy needs fast, cheap, programmable trades — a smart-contract platform. Private B2B invoices need confidentiality between known parties — a permissioned chain (Section 3)."
+    "explanation": "A Bitcoin vence onde a neutralidade e a escassez importam mais do que as funcionalidades: uma oferta fixa, sem emissor, e um orçamento de segurança que torna incomportável reescrever o histórico — exatamente o que uma reserva de longo prazo precisa. Os pontos de fidelização têm um único emissor de confiança que tem de poder mudar as regras — uma base de dados. Uma economia de jogo precisa de transações rápidas, baratas e programáveis — uma plataforma de smart contracts. As faturas B2B privadas precisam de confidencialidade entre partes conhecidas — uma chain permissionada (Secção 3)."
   },
   "quizSecurity": {
     "question": "Os mineradores da Bitcoin gastam uma enorme fatura de eletricidade em cada bloco. Segundo esta secção, o que é que uma empresa que depende da Bitcoin lhes está realmente a pagar?",
@@ -425,61 +524,14 @@
     "explanation": "A Stacks, a Liquid e a Rootstock são chains programáveis separadas, ancoradas a BTC. Cada uma tem o seu próprio modelo de confiança — uma federação, ou merge-mining — e nenhuma herda a segurança da Bitcoin. A camada base da Bitcoin mantém-se simples de propósito; tudo o que se constrói à volta traz o seu próprio modelo de confiança."
   },
   "takeaways": {
-    "title": "Section 01 — Key Takeaways",
+    "title": "Secção 01 — Principais Conclusões",
     "items": [
-      "Bitcoin is permissionless: anyone can join, nobody can be excluded, nobody can undo",
-      "Four layers (apps, network, consensus, data); a business touches the app layer, the rest make the record trustworthy",
-      "Every payment makes the same journey (sign, broadcast, queue, block, confirm); platforms differ in who proposes blocks and how fast they become final",
-      "Trilemma: Bitcoin chose security and decentralization and paid with throughput; speed lives on Lightning or another platform",
-      "Bitcoin's app layer (Lightning, inscriptions, sidechains, staking) lives around the chain, each piece with its own trust model",
-      "Wins: reserves, neutral settlement, censorship-resistant value. Loses: programmable logic, private data, high-volume retail"
+      "A Bitcoin é sem permissões: qualquer um pode juntar-se, ninguém pode ser excluído, ninguém pode desfazer",
+      "Quatro camadas (apps, rede, consenso, dados); uma empresa toca na camada de apps, as restantes tornam o registo fiável",
+      "Cada pagamento faz a mesma jornada (assinar, difundir, fila, bloco, confirmar); as plataformas diferem em quem propõe os blocos e na rapidez com que se tornam finais",
+      "Trilema: a Bitcoin escolheu segurança e descentralização e pagou com débito; a velocidade vive na Lightning ou noutra plataforma",
+      "A camada de apps da Bitcoin (Lightning, inscrições, sidechains, staking) vive à volta da chain, cada peça com o seu próprio modelo de confiança",
+      "Vence: reservas, liquidação neutra, valor resistente à censura. Perde: lógica programável, dados privados, retalho de alto volume"
     ]
-  },
-  "handoff": {
-    "badge": "↩ Recap handoff · Blockchain Fundamentals",
-    "heading": "Mechanics done in Fundamentals §2 — today, Bitcoin as a platform",
-    "lead": "You know how Bitcoin works. Today we ask a different question: what did its designers optimise for, what did they give up, and what does that make it good for in business?",
-    "coveredLabel": "Already covered in Fundamentals",
-    "covered": [
-      "Hashing, blocks & chain",
-      "Wallets, keys & seed",
-      "Mining & Proof of Work",
-      "UTXOs & how a spend works",
-      "Supply & halving",
-      "Security model"
-    ],
-    "lensLabel": "Today's lens",
-    "lens": [
-      {
-        "emoji": "🏗️",
-        "title": "Architecture",
-        "desc": "Four layers — and what each one buys a business: reach, auditability, finality.",
-        "question": "Which of the four layers does your business actually touch?",
-        "where": "→ Architecture · Tx Flow"
-      },
-      {
-        "emoji": "⚖️",
-        "title": "The Trilemma",
-        "desc": "No platform gets everything. Bitcoin chose security and decentralization — and lives with the consequences.",
-        "question": "Which corner of the triangle can your use case afford to lose?",
-        "where": "→ Trilemma · Best & Worst Fits"
-      },
-      {
-        "emoji": "💼",
-        "title": "The app layer",
-        "desc": "What gets built on a chain that cannot run programs: payment channels, inscriptions, sidechains, staking.",
-        "question": "Where does an application live when the base chain stays minimal?",
-        "where": "→ Apps · Lightning"
-      }
-    ],
-    "questionLabel": "The question we'll answer",
-    "hood": [
-      "SHA-256",
-      "UTXO",
-      "nonce",
-      "difficulty",
-      "longest chain"
-    ],
-    "keyPoint": "Same Bitcoin, different question: not how it works, but what it is for and what it costs."
   }
 }
