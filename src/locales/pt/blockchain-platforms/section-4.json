@@ -6,7 +6,7 @@
     "g-s4-bridges": "🔥 Bridges em Detalhe",
     "g-s4-cosmos": "Cosmos",
     "g-s4-xrp": "XRP Ledger",
-    "g-s4-layers": "A Pilha",
+    "g-s4-layers": "O Stack",
     "g-s4-wrap": "✅ Resumo"
   },
   "chapters": {
@@ -14,13 +14,13 @@
     "s4-interop": "Porque Têm de Falar",
     "s4-usecases": "Casos de Uso Reais",
     "s4-ways": "As Três Formas",
-    "s4-chooser": "Que Ligação?",
+    "s4-chooser": "Qual Ligação?",
     "s4-layer0": "🧩 Layer 0: Conceito",
     "s4-layer0-2": "Layer 0: Plataformas",
-    "s4-wrapped": "Tokens Wrapped",
+    "s4-wrapped": "Tokens Envolvidos",
     "s4-bridges": "O Que É uma Bridge",
     "s4-bridge-risk": "Risco das Bridges",
-    "s4-bridge-hacks": "Ataques a Bridges",
+    "s4-bridge-hacks": "Hacks de Bridge",
     "s4-cosmos": "Cosmos",
     "s4-xrp": "XRPL: O Que É",
     "s4-xrp-how": "XRPL: Como Funciona",
@@ -34,8 +34,8 @@
     "subtitle": "Bridges cross-chain, Cosmos IBC, Layer 0 e XRP"
   },
   "ui": {
-    "hood": "por dentro →",
-    "recap": "Já abordado",
+    "hood": "sob o capô →",
+    "recap": "Já coberto",
     "keyPoint": "Ponto-chave",
     "trustLabel": "Em quem confias",
     "riskLabel": "Onde pode falhar"
@@ -157,38 +157,38 @@
   },
   "usecases": {
     "heading": "Onde isto aparece na vida real",
-    "subtitle": "Seis situações do dia a dia, e como o valor atravessa hoje.",
-    "howLabel": "Como atravessa",
+    "subtitle": "Seis situações do quotidiano, e como o valor circula hoje.",
+    "howLabel": "Como circula",
     "items": [
       {
-        "title": "Mudar para uma via mais barata",
-        "scenario": "Tens ETH na Ethereum, mas um swap custa 20 $ em taxas. Move-lo para a Arbitrum ou a Base, onde o mesmo swap custa cêntimos.",
-        "how": "Bridge canónica do rollup (Secção 02)"
+        "title": "Mover para uma via mais barata",
+        "scenario": "Tens ETH no Ethereum, mas uma troca custa $20 em taxas. Moves para Arbitrum ou Base, onde a mesma troca custa cêntimos.",
+        "how": "Bridge canónica de rollup (Secção 02)"
       },
       {
         "title": "Usar Bitcoin em DeFi",
-        "scenario": "Queres obter rendimento sobre BTC dentro de uma app de empréstimos na Ethereum. Um custodiante guarda o BTC e emite WBTC que podes usar.",
-        "how": "Wrapped token · risco de custodiante"
+        "scenario": "Queres ganhar yield em BTC dentro de uma app de empréstimos do Ethereum. Um custodiante guarda o BTC e o Ethereum recebe um token representativo.",
+        "how": "Token envolvido · risco de custodiante"
       },
       {
-        "title": "Uma stablecoin, muitas chains",
-        "scenario": "A USDC existe nativamente em mais de uma dezena de chains; o CCTP da Circle queima-a numa chain e emite-a noutra. A RLUSD liquida na XRPL e na Ethereum.",
-        "how": "Emissão nativa multi-chain"
+        "title": "Uma stablecoin, várias chains",
+        "scenario": "O USDC existe nativamente em mais de uma dúzia de chains; o CCTP da Circle queima-o numa chain e emite-o noutra — sem custodiante.",
+        "how": "Emissão multi-chain nativa"
       },
       {
         "title": "Itens de jogo que viajam",
-        "scenario": "Um jogo corre na sua própria chain por rapidez (Ronin, Immutable), mas os jogadores querem vender itens num marketplace na Ethereum.",
-        "how": "Bridge · NFT wrapped"
+        "scenario": "Um jogo corre na sua própria chain por velocidade (Ronin, Immutable), mas os jogadores querem vender itens no Ethereum.",
+        "how": "Bridge · NFT envolvido"
       },
       {
         "title": "Dados privados, liquidação pública",
-        "scenario": "Um consórcio mantém os dados dos fornecedores numa rede Fabric privada, mas quer a liquidação final ou tokens numa chain pública para ter liquidez.",
+        "scenario": "Um consórcio mantém dados de fornecedores numa rede privada Fabric mas quer liquidação final ou prova de conformidade numa chain pública.",
         "how": "Ancoragem · camada de mensagens"
       },
       {
         "title": "Rotas de pagamento transfronteiriço",
-        "scenario": "Um pagamento começa como stablecoin numa chain e tem de chegar como token de moeda local a outra — numa só viagem, não em três saltos.",
-        "how": "Encaminhamento de mensagem + valor (Axelar, IBC)"
+        "scenario": "Um pagamento começa como stablecoin numa chain e tem de chegar como token em moeda local noutra.",
+        "how": "Roteamento de mensagem + valor (Axelar, IBC)"
       }
     ]
   },
@@ -437,38 +437,38 @@
     ]
   },
   "wrapped": {
-    "heading": "O que é um wrapped token",
-    "subtitle": "A cópia que uma bridge emite é um wrapped token. WBTC, wETH e companhia não são a moeda em si: são um direito sobre uma moeda que outra pessoa detém.",
+    "heading": "O que é um token envolvido",
+    "subtitle": "A cópia que uma bridge emite é um token envolvido. WBTC, wETH e similares não são a moeda em si — são uma reivindicação sobre ela.",
     "svg": {
       "sourceChain": "Bitcoin",
       "sourceAsset": "1 BTC",
       "sourceNote": "guardado na carteira do custodiante",
       "issuer": "Custodiante / bridge",
       "issuerNote": "emite e queima as cópias",
-      "issuerPowers": "pode pausar · pode recusar o resgate",
+      "issuerPowers": "pode pausar · pode recusar resgatar",
       "targetChain": "Ethereum",
       "targetAsset": "1 WBTC",
       "targetNote": "o teu saldo, um IOU",
-      "mint": "depositar → emitir",
-      "burn": "queimar → levantar",
-      "caption": "O saldo wrapped vale 1 BTC apenas enquanto o custodiante ainda detiver 1 BTC e o devolver."
+      "mint": "depósito → emissão",
+      "burn": "queima → levantamento",
+      "caption": "O saldo envolvido vale 1 BTC apenas enquanto o custodiante ainda guardar 1 BTC e estiver disposto a entregá-lo."
     },
     "cards": [
       {
         "title": "O que é",
-        "desc": "Um token numa chain que representa uma moeda detida noutra. 1 WBTC na Ethereum é um direito sobre 1 BTC guardado por um custodiante, tal como uma ficha de casino é um direito sobre dinheiro na caixa."
+        "desc": "Um token numa chain que representa uma moeda guardada noutra. 1 WBTC no Ethereum é uma reivindicação sobre 1 BTC numa carteira custodiada."
       },
       {
         "title": "Quem o pode resgatar",
-        "desc": "Envia o WBTC de volta pela bridge (custodiante) que o emitiu e o BTC real é libertado na Bitcoin. Na prática, só comerciantes aprovados e com identidade verificada fazem isto; todos os outros vendem numa exchange. O preço aguenta-se apenas enquanto as pessoas acreditarem que o cofre está cheio."
+        "desc": "Envia WBTC de volta pela bridge (custodiante) que o emitiu e o BTC real é libertado — mas és dependente do operador."
       },
       {
         "title": "Quem o pode congelar",
-        "desc": "O emissor. O contrato WBTC pode ser pausado pelo seu dono, e um operador de bridge pode parar de emitir ou libertar. Se o cofre for esvaziado, como na Wormhole em 2022, as cópias não têm nada por trás."
+        "desc": "O emitente. O contrato WBTC pode ser pausado pelo seu dono, e um operador de bridge pode parar emissões e resgates."
       }
     ],
-    "noteLabel": "Nem todo o wrapper precisa de um custodiante",
-    "note": "A WETH na própria Ethereum é um contrato simples: qualquer pessoa troca ETH por WETH e de volta 1:1 sem ninguém no meio. A pergunta a fazer sobre qualquer wrapped token é quem detém o original."
+    "noteLabel": "Nem todo o wrapper precisa de custodiante",
+    "note": "O WETH no próprio Ethereum é um contrato simples: qualquer um troca ETH por WETH e vice-versa 1:1 sem custodiante — sem risco de contraparte."
   },
   "bridgeHacks": {
     "heading": "Porque é que as bridges são atacadas — e os quatro maiores ataques",
@@ -891,15 +891,15 @@
   "keyPoints": {
     "s4-closed": "Cada blockchain é um sistema fechado: só verifica o seu próprio registo. Estar na internet não torna as chains interoperáveis.",
     "s4-interop": "As pessoas, o dinheiro e as apps não ficam numa só chain, por isso as chains fechadas precisam de ser ligadas — e cada ligação exige confiar em alguém ou em alguma coisa.",
-    "s4-usecases": "Em cada caso real, alguém detém o ativo ou verifica a outra chain; quem é esse alguém é a questão de desenho.",
+    "s4-usecases": "Em cada caso real alguém guarda o ativo ou verifica a outra chain; quem é isso é o risco principal.",
     "s4-ways": "Três caminhos, uma pergunta: em quem confias — num operador, nas próprias chains ou num conjunto de validadores partilhado?",
-    "s4-chooser": "A ligação mais segura é aquela com menos pessoas em quem confiar.",
+    "s4-chooser": "A ligação mais segura é a que tem menos pessoas a confiar.",
     "s4-bridges": "Uma bridge nunca move uma moeda: um operador de confiança bloqueia o original numa chain e emite um talão na outra.",
     "s4-bridge-risk": "É nas bridges que aconteceram os maiores roubos; usar uma é uma decisão de confiança.",
-    "s4-wrapped": "Um wrapped token é um IOU; vale o original apenas enquanto alguém detiver essa moeda e aceitar devolvê-la.",
-    "s4-bridge-hacks": "Todos os grandes ataques a bridges resumiram-se a algumas chaves roubadas ou a um bug nas verificações do cofre; um único cofre partilhado transformou-o numa perda total.",
+    "s4-wrapped": "Um token envolvido é um IOU; vale o original apenas enquanto alguém guardar essa moeda e quiser devolvê-la.",
+    "s4-bridge-hacks": "Cada grande hack de bridge resumiu-se a poucas chaves roubadas ou um bug nas verificações do cofre; uma bridge é tão segura quanto o seu conjunto de assinantes.",
     "s4-cosmos": "A Cosmos troca segurança partilhada por soberania; o IBC permite que as chains se verifiquem sem intermediário.",
-    "s4-layer0": "Uma Layer 0 é uma equipa de segurança para alugar; as novas chains herdam proteção no primeiro dia.",
+    "s4-layer0": "Um Layer 0 é uma equipa de segurança de aluguer; as novas chains herdam proteção desde o primeiro dia.",
     "s4-layer0-2": "Segurança partilhada ou soberania total: alugas uma ou constróis a outra.",
     "s4-xrp": "A XRPL é um rail de pagamentos, não uma plataforma de apps; é rápida e barata porque faz menos.",
     "s4-xrp-how": "A XRPL decide por voto entre validadores conhecidos: final em segundos e sem mineração, ao preço de confiar numa lista publicada.",
@@ -908,95 +908,95 @@
   "chooser": {
     "badge": "Experimenta",
     "heading": "Como devem estas duas chains comunicar?",
-    "subtitle": "Escolhe uma situação, depois uma rota, para ver o encaixe e o principal risco.",
+    "subtitle": "Escolhe uma situação, depois uma via, para ver a adequação e o risco principal.",
     "scenarioLabel": "1 · A situação",
-    "optionLabel": "2 · A tua rota",
-    "feedbackLabel": "3 · Encaixe e principal risco",
-    "idle": "Escolhe uma situação à esquerda e uma rota ao meio…",
-    "riskLabel": "Principal risco",
+    "optionLabel": "2 · A tua via",
+    "feedbackLabel": "3 · Adequação e risco principal",
+    "idle": "Escolhe uma situação à esquerda e uma via no meio…",
+    "riskLabel": "Risco principal",
     "verdicts": {
-      "best": "Melhor encaixe",
-      "ok": "Workable",
-      "poor": "Mau encaixe"
+      "best": "Melhor opção",
+      "ok": "Aceitável",
+      "poor": "Má opção"
     },
     "scenarios": [
       {
-        "title": "Mover stablecoins para uma L2",
-        "desc": "Tens USDC na Ethereum e queres usá-la na Arbitrum ou na Base, onde as taxas são cêntimos."
+        "title": "Mover stablecoins para um L2",
+        "desc": "Tens USDC no Ethereum e queres usá-lo no Arbitrum ou Base, onde as taxas são cêntimos."
       },
       {
         "title": "Uma app, duas chains, estado partilhado",
-        "desc": "Uma app de empréstimos corre em duas chains independentes e precisa que os saldos e os preços se mantenham sincronizados."
+        "desc": "Uma app de empréstimos corre em duas chains independentes e precisa que saldos e preços fiquem sincronizados."
       },
       {
-        "title": "Consórcio bancário encontra uma chain pública",
-        "desc": "Os bancos correm uma chain de liquidação privada, mas querem tokens e liquidação final numa rede pública."
+        "title": "Consórcio bancário encontra chain pública",
+        "desc": "Os bancos correm uma chain privada de liquidação mas querem tokens e liquidação final numa rede pública."
       }
     ],
     "options": {
       "bridge": {
         "label": "Bridge",
-        "sub": "Bloquear aqui, emitir uma cópia ali — um operador no meio"
+        "sub": "Bloqueia aqui, emite uma cópia ali — um operador no meio"
       },
       "ibc": {
-        "label": "Mensagens ao estilo IBC",
-        "sub": "As duas chains verificam diretamente as provas uma da outra"
+        "label": "Mensagens tipo IBC",
+        "sub": "Ambas as chains verificam as provas uma da outra diretamente"
       },
       "l0": {
         "label": "Layer 0",
-        "sub": "As duas chains assentam num conjunto de validadores partilhado"
+        "sub": "Ambas as chains estão sob um conjunto de validadores partilhado"
       }
     },
     "feedback": {
       "s0": {
         "bridge": {
           "verdict": "best",
-          "text": "Usa a bridge própria (canónica) do rollup. É protegida pelo sistema de provas do rollup, não por um grupo separado de signatários.",
-          "risk": "Voltar à L1 é lento: horas num ZK rollup, cerca de 7 dias num otimista. As bridges de terceiros 'rápidas' resolvem isso acrescentando um operador em quem tens de confiar."
+          "text": "Usa a bridge própria (canónica) do rollup. É garantida pelo sistema de provas do rollup, não por um operador externo.",
+          "risk": "Voltar ao L1 é lento: horas num rollup ZK, cerca de 7 dias num optimistic. Bridges 'rápidas' de terceiros são mais rápidas mas têm operadores externos."
         },
         "ibc": {
           "verdict": "poor",
-          "text": "A Ethereum e os seus rollups não usam IBC; o rollup já tem uma rota nativa, protegida por provas, até à L1.",
-          "risk": "Estarias a construir um segundo caminho, menos testado, ao lado de um que já existe."
+          "text": "O Ethereum e os seus rollups não usam IBC; o rollup já tem uma via nativa garantida por provas.",
+          "risk": "Estavas a construir uma segunda via menos testada ao lado de uma que já existe."
         },
         "l0": {
           "verdict": "poor",
-          "text": "A Arbitrum e a Base não são parachains — não há aqui nenhuma Layer 0. A própria Ethereum é a segurança partilhada que os rollups tomam de empréstimo.",
-          "risk": "Acrescentar uma Layer 0 significa acrescentar um conjunto de validadores e um token de que não precisas para este trabalho."
+          "text": "Arbitrum e Base não são parachains — não há Layer 0 aqui. O próprio Ethereum é a segurança partilhada.",
+          "risk": "Adicionar um Layer 0 significa adicionar um conjunto de validadores e um token que não precisas para este trabalho."
         }
       },
       "s1": {
         "bridge": {
           "verdict": "ok",
-          "text": "As bridges de mensagens gerais (Axelar, LayerZero, Wormhole) conseguem hoje transportar atualizações de estado entre quase quaisquer duas chains — o maior alcance.",
-          "risk": "O estado da tua app passa a depender do conjunto de signatários da bridge. Se for comprometido, ambas as implementações podem ser corrompidas ao mesmo tempo — o problema do honeypot."
+          "text": "Bridges de mensagens gerais (Axelar, LayerZero, Wormhole) conseguem transportar atualizações de estado entre quase quaisquer chains.",
+          "risk": "O estado da tua app depende agora do conjunto de assinantes da bridge. Se for comprometido, ambas as implementações são afetadas."
         },
         "ibc": {
           "verdict": "best",
-          "text": "Se ambas as chains falarem IBC (zonas Cosmos, ou a Ethereum via IBC Eureka), cada uma verifica diretamente as provas da outra — as mensagens viajam sem intermediário nem um cofre gigante.",
-          "risk": "Só é tão forte quanto a chain mais fraca, e ambas têm de implementar a norma — o alcance está hoje limitado ao ecossistema IBC."
+          "text": "Se ambas as chains suportam IBC (zonas Cosmos, ou Ethereum via IBC Eureka), cada uma verifica as provas da outra — sem operador externo.",
+          "risk": "Apenas tão forte quanto a chain mais fraca, e ambas têm de implementar o padrão — o alcance é limitado."
         },
         "l0": {
           "verdict": "ok",
-          "text": "Se ambas as chains viverem dentro da mesma Layer 0 (duas parachains, duas L1s Avalanche), as mensagens são nativas — XCM ou Warp — e verificadas pelos validadores partilhados.",
-          "risk": "Só funciona dentro do clube. No momento em que uma chain fica de fora, voltas a uma bridge."
+          "text": "Se ambas as chains vivem dentro do mesmo Layer 0 (dois parachains, dois L1s da Avalanche), as mensagens são verificadas pelos validadores partilhados.",
+          "risk": "Só funciona dentro do clube. No momento em que uma chain está fora, voltas a precisar de uma bridge."
         }
       },
       "s2": {
         "bridge": {
           "verdict": "ok",
-          "text": "Ancora o estado da chain privada, ou liquida tokens, através de uma bridge que o consórcio controla. Simples e agnóstica à chain — é assim que a maioria dos pilotos começa.",
+          "text": "Ancora o estado da chain privada, ou liquida tokens, através de uma bridge que o consórcio controla.",
           "risk": "O operador da bridge é um ponto único de falha, e o regulador vai perguntar quem detém as chaves. Governar essa bridge torna-se o verdadeiro projeto."
         },
         "ibc": {
           "verdict": "poor",
           "text": "Uma chain de consórcio Fabric ou Besu não fala IBC. Terias primeiro de a reconstruir sobre uma stack compatível com IBC — uma migração, não uma integração.",
-          "risk": "Uma grande reconstrução para uma norma que a chain pública que visas também pode não suportar."
+          "risk": "Uma grande reconstrução para um padrão que a chain pública que pretendes pode também não suportar."
         },
         "l0": {
           "verdict": "best",
           "text": "Corre a chain do consórcio como uma L1 permissionada dentro de uma Layer 0 (uma L1 Avalanche ou uma parachain). Manténs os teus próprios validadores e regras, mas as mensagens para a rede pública são nativas — o modelo que a JP Morgan pilotou na Avalanche.",
-          "risk": "Ficas vinculado às regras, ao token e à segurança dos validadores dessa Layer 0 — e chegar a chains fora dela continua a exigir uma bridge."
+          "risk": "Estás vinculado às regras, token e segurança de validadores do Layer 0 — e chegar a chains fora do clube requer ainda uma bridge."
         }
       }
     }

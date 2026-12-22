@@ -379,54 +379,54 @@
     "questionTail": "algo digital — se há sempre alguém que te pode tirar?"
   },
   "decentralization": {
-    "heading": "O Que a Descentralização Significa Realmente",
-    "lead": "Descentralização é a palavra que todos usam e poucos definem. Eis o que significa — e o que não significa.",
+    "heading": "O Que a Descentralização Realmente Significa",
+    "lead": "A descentralização é a palavra que toda a gente usa e poucos definem. Eis o que ela significa — e o que não significa.",
     "definitionTitle": "Descentralização, definida",
     "definitionA": "Descentralização significa que não existe",
-    "definitionEm": "nenhum ponto único capaz de congelar os seus fundos, censurar as suas transações ou alterar unilateralmente as regras.",
-    "definitionTail": "O controlo está distribuído por muitos participantes independentes, em vez de concentrado numa única empresa, banco ou governo.",
-    "notTitle": "NÃO significa…",
+    "definitionEm": "nenhum ponto único capaz de congelar os teus fundos, censurar as tuas transações ou alterar as regras unilateralmente.",
+    "definitionTail": "O controlo está distribuído por muitos participantes independentes, em vez de concentrado numa só empresa, banco ou governo.",
+    "notTitle": "O que NÃO significa…",
     "notItems": [
       {
         "title": "Sem regras",
-        "body": "As regras são rigorosas. Apenas são aplicadas por código e consenso, e não por uma autoridade."
+        "body": "As regras são rígidas. São apenas aplicadas por código e consenso, e não por uma autoridade."
       },
       {
-        "title": "Ninguém está no comando",
-        "body": "Milhares de participantes estão — coletivamente. Nenhum deles pode decidir sozinho."
+        "title": "Sem ninguém responsável",
+        "body": "Há milhares de participantes responsáveis — coletivamente. Nenhum deles pode decidir sozinho."
       },
       {
-        "title": "É gratuito ou instantâneo",
+        "title": "É gratuita ou instantânea",
         "body": "A descentralização tem custos reais. Cada participante repete o mesmo trabalho para manter o sistema honesto."
       },
       {
         "title": "É automaticamente melhor",
-        "body": "É um compromisso, não uma vitória. Para muitos problemas, uma base de dados central é a resposta certa."
+        "body": "É uma troca, não uma vitória. Para muitos problemas, uma base de dados centralizada é a resposta certa."
       }
     ],
     "costTitle": "O que custa",
     "costItems": [
       {
-        "title": "Mais lento e menos eficiente",
-        "body": "Milhares de computadores têm de concordar em cada atualização. Uma base de dados central limita-se a escrever uma linha."
+        "title": "Mais lenta e menos eficiente",
+        "body": "Milhares de computadores têm de concordar em cada atualização. Uma base de dados centralizada escreve apenas uma linha."
       },
       {
         "title": "Experiência de utilizador mais difícil",
-        "body": "Sem reposição de palavra-passe, sem linha de apoio, sem botão de desfazer."
+        "body": "Sem redefinição de palavra-passe, sem linha de apoio, sem botão de desfazer."
       },
       {
-        "title": "A responsabilidade é sua",
-        "body": "Perde as suas chaves, perde os seus fundos. Não há ninguém a quem ligar."
+        "title": "Tu carregas a responsabilidade",
+        "body": "Perdes as chaves, perdes os fundos. Não há ninguém a quem ligar."
       },
       {
         "title": "A governação é confusa e lenta",
-        "body": "Alterar as regras significa convencer uma multidão global, e não marcar uma reunião."
+        "body": "Alterar as regras significa convencer uma multidão global, não marcar uma reunião."
       }
     ],
-    "closingKicker": "De volta a quem controla o seu dinheiro",
-    "closingA": "Dinheiro físico, contas bancárias e plataformas de pagamento entregam, cada um, um ponto de controlo a outra pessoa. A descentralização pergunta se pode",
-    "closingEm": "manter esse controlo consigo",
-    "closingTail": "— e aquilo a que tem de renunciar para o fazer."
+    "closingKicker": "De volta a quem controla o teu dinheiro",
+    "closingA": "Dinheiro em espécie, contas bancárias e plataformas de pagamento entregam um ponto de controlo a outra entidade. A descentralização questiona se podes",
+    "closingEm": "manter esse controlo tu mesmo",
+    "closingTail": "— e o que tens de ceder para o fazer."
   },
   "takeaways": {
     "title": "Conclusões do Prólogo",

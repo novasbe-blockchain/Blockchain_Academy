@@ -12,8 +12,8 @@
   },
   "chapters": {
     "s2-why": "Porquê Ethereum?",
-    "s2-turing": "Turing-complete",
-    "s2-wallet": "Wallets",
+    "s2-turing": "Turing-completo",
+    "s2-wallet": "Carteiras",
     "s2-accounts-visual": "Contas (Visual)",
     "s2-evm": "EVM",
     "s2-transaction": "Transação",
@@ -23,7 +23,7 @@
     "s2-consensus": "PoW → PoS",
     "s2-staking-flow": "Fluxo do Staking",
     "s2-staking": "🧩 Staking",
-    "s2-issuance": "🧩 ETH Issuance",
+    "s2-issuance": "🧩 Emissão de ETH",
     "s2-evmecosystem": "EVM em Todo o Lado",
     "s2-why-l2": "Porquê L2?",
     "s2-rollups": "Rollups e L2s",
@@ -46,31 +46,31 @@
     "subtitle": "Contas, EVM, smart contracts, evolução do consenso e o ecossistema EVM"
   },
   "hood": {
-    "label": "por dentro →",
-    "why": "state machine · Turing-completeness · world state · EVM bytecode",
-    "turing": "Turing completeness · halting problem · gas limit",
-    "wallet": "BIP-39 seed · secp256k1 key pair · address = last 20 bytes of keccak256(public key) · ECDSA signature",
-    "accounts": "ECDSA key pairs · nonce · code hash · storage root · msg.sender",
-    "gas": "opcode gas table · gasLimit vs gasUsed · revert · block gas limit (~30M)",
-    "smartContracts": "Solidity → bytecode · ABI · CREATE / CREATE2 · immutability vs proxies",
-    "consensus": "RANDAO (random picker) · committees · BLS signature aggregation · slots (12 s) / epochs · Casper FFG finality",
+    "label": "sob o capô →",
+    "why": "máquina de estados · completude de Turing · estado mundial · bytecode EVM",
+    "turing": "completude de Turing · problema da paragem · limite de gas",
+    "wallet": "seed BIP-39 · par de chaves secp256k1 · endereço = últimos 20 bytes de keccak256(chave pública) · ECDSA",
+    "accounts": "pares de chaves ECDSA · nonce · hash do código · raiz de armazenamento · msg.sender",
+    "gas": "tabela de gas por opcode · gasLimit vs gasUsed · revert · limite de gas do bloco (~30M)",
+    "smartContracts": "Solidity → bytecode · ABI · CREATE / CREATE2 · imutabilidade vs proxies",
+    "consensus": "RANDAO (selecionador aleatório) · comités · agregação de assinaturas BLS · slots (12 s) / epochs · finalidade de Casper",
     "stakingFlow": "RANDAO · atestações · slashing · stETH · custódia",
-    "staking": "validator keys · withdrawal credentials · slashing conditions · churn limit · stETH / rETH",
-    "issuance": "EIP-1559 base-fee burn · PoS issuance curve (∝ √ staked ETH) · ultrasound.money",
-    "whyL2": "scalability trilemma · block gas limit",
-    "rollups": "sequencer · state root · L1 bridge",
-    "rollups2": "fraud proof · validity proof · blobs",
+    "staking": "chaves de validador · credenciais de levantamento · condições de corte · limite de rotatividade · stETH / rETH",
+    "issuance": "queima da base fee do EIP-1559 · curva de emissão PoS (∝ √ ETH em staking) · ultrasound.money",
+    "whyL2": "trilema da escalabilidade · limite de gas do bloco",
+    "rollups": "sequenciador · raiz de estado · bridge L1",
+    "rollups2": "prova de fraude · prova de validade · blobs",
     "dataWhere": "calldata · blobs EIP-4844 · KZG · validium · DAC",
     "dataAvail": "dados disponíveis · fraud proof · saída forçada",
-    "defi": "x·y=k · collateral ratio · liquidation bots · LP tokens · composability",
-    "stablecoins": "ERC-20 mint/redeem · proof of reserves · liquidation ratio · delta-neutral hedge",
-    "apps": "ERC-20 · ERC-721 · ERC-1155 · tokenURI · governor contracts · ENS · SIWE"
+    "defi": "x·y=k · rácio de colateral · bots de liquidação · tokens LP · composabilidade",
+    "stablecoins": "mint/redeem ERC-20 · prova de reservas · rácio de liquidação · cobertura delta-neutra",
+    "apps": "ERC-20 · ERC-721 · ERC-1155 · tokenURI · contratos de governador · ENS · SIWE"
   },
   "keyPoint": {
     "label": "🔑 Ponto-chave",
-    "why": "O Bitcoin move um ativo segundo uma regra; a Ethereum corre qualquer regra que consigas escrever.",
-    "turing": "Turing-completa = consegue computar tudo o que é computável, com gas suficiente.",
-    "wallet": "Uma carteira gere chaves, não moedas: as moedas vivem on-chain e quem detém a chave controla-as.",
+    "why": "O Bitcoin move um ativo com uma regra; o Ethereum corre qualquer regra que consigues escrever.",
+    "turing": "Turing-completo = consegue computar qualquer coisa computável, dado gas suficiente.",
+    "wallet": "Uma carteira gere chaves, não moedas: as moedas vivem na chain e quem tiver a chave controla-as.",
     "accountsVisual": "Only wallets can start a transaction; contracts just react — so every action traces back to someone's key.",
     "evm": "Thousands of machines run the same program and must agree on one result — that's what makes code trustworthy.",
     "transaction": "Every change on Ethereum starts as a signed message from a wallet — and that wallet pays for it.",
@@ -80,19 +80,19 @@
     "consensus": "A segurança passou de queimar eletricidade para arriscar capital.",
     "stakingFlow": "Fazer staking é bloquear ETH para ajudar a validar blocos; um ETF apenas acompanha o preço, de fora.",
     "staking": "A yield with a queue — the return is real, the liquidity isn't instant.",
-    "issuance": "O Bitcoin vende escassez por regra; a Ethereum vende escassez pelo uso.",
+    "issuance": "O Bitcoin vende escassez por regra; o Ethereum vende escassez por uso.",
     "evmEcosystem": "The EVM is the shared standard — build once, deploy on a dozen chains.",
-    "whyL2": "A Ethereum mantém a L1 pequena e segura de propósito; a Layer 2 é para onde vai o volume.",
+    "whyL2": "O Ethereum mantém o L1 pequeno e seguro de propósito; o Layer 2 é onde o volume vai.",
     "rollups": "Rollups make Ethereum cheap without making it less secure: execution moves out, security stays.",
-    "rollups2": "Os rollups optimistic esperam uma semana para terem a certeza; os rollups ZK provam-no à partida. De qualquer forma, os utilizadores pagam cêntimos.",
+    "rollups2": "Rollups optimistas esperam uma semana para ter a certeza; rollups ZK provam de imediato. De qualquer forma, os utilizadores pagam cêntimos em vez de dólares.",
     "dataWhere": "Os blobs tornaram barato publicar os dados dos rollups na Ethereum; guardá-los fora é ainda mais barato, mas obriga a confiar em mais alguém.",
     "dataAvail": "Um rollup só é tão seguro quanto os seus dados: publicá-los na Ethereum é o que permite aos utilizadores sair sem o operador.",
     "defi": "Three building blocks — swap, lend, earn — recombine into almost every DeFi product.",
     "stablecoins": "A stablecoin is only as stable as whatever backs it — always ask what sits behind the peg.",
     "apps1": "Tokens prove who owns what and who gets to decide — the business is in the proof, not the picture.",
     "apps2": "Identity and gaming show the model works — adoption, not technology, is the open question.",
-    "comparison": "O Bitcoin é um ativo de liquidação; a Ethereum é uma plataforma de liquidação.",
-    "bestFits": "Escolhe a Ethereum quando a composabilidade e a liquidez partilhada são o produto.",
+    "comparison": "O Bitcoin é um ativo de liquidação; o Ethereum é uma plataforma de liquidação.",
+    "bestFits": "Escolhe o Ethereum quando a composabilidade e a liquidez partilhada são o produto.",
     "worstFits": "A public world computer is a cost, not a feature, when you don't need programmability or openness."
   },
   "why": {
@@ -133,7 +133,7 @@
       },
       {
         "label": "Ethereum Virtual Machine (EVM)",
-        "desc": "Um runtime em sandbox replicado em cada nó do mundo"
+        "desc": "Um runtime em sandbox replicado em cada node do mundo"
       }
     ],
     "teaserTextA": "…e em 2022, a Ethereum fez algo que o Bitcoin não consegue: ",
@@ -145,15 +145,15 @@
     "posValueHighlight": "(−99,95%)"
   },
   "turing": {
-    "heading": "O que significa “Turing-complete”",
-    "subtitle": "A linguagem de scripting do Bitcoin é um menu fixo. A máquina da Ethereum é uma cozinha.",
+    "heading": "O que significa 'Turing-completo'",
+    "subtitle": "A linguagem de scripting do Bitcoin é um menu fixo. A máquina do Ethereum é uma cozinha.",
     "menu": {
       "title": "Bitcoin Script",
       "tag": "Uma máquina de venda automática — como uma calculadora",
       "buttons": [
         "Enviar moedas",
         "Bloquear moedas",
-        "Multi-signature",
+        "Multi-assinatura",
         "Bloqueio temporal"
       ],
       "display": "um botão → um resultado fixo",
@@ -164,31 +164,31 @@
       "tag": "Uma cozinha — como um computador",
       "tools": [
         {
-          "label": "Repeat",
-          "desc": "Ciclos — repetir um passo vezes sem conta"
+          "label": "Repetir",
+          "desc": "Loops — fazer um passo vezes e vezes"
         },
         {
-          "label": "Remember",
-          "desc": "Memória — manter valores entre passos"
+          "label": "Lembrar",
+          "desc": "Memória — guardar valores entre passos"
         },
         {
-          "label": "Decide",
+          "label": "Decidir",
           "desc": "Condições — se isto, então aquilo"
         }
       ],
-      "body": "Qualquer receita que consigas escrever, ela consegue cozinhar: um leilão, um empréstimo, um token, um sistema de votação."
+      "body": "Qualquer receita que consigues escrever, ela consegue cozinhar: um leilão, um empréstimo, um token, um sistema de votação."
     },
-    "catchLabel": "O senão: ",
-    "catchBody": "uma receita também pode dizer “repetir para sempre”. É por isso que cada passo custa gas — quando o gas se esgota, o programa para."
+    "catchLabel": "O problema: ",
+    "catchBody": "uma receita pode também dizer 'repetir para sempre'. Por isso cada passo custa gas — quando o gas acaba, a execução para."
   },
   "wallet": {
-    "heading": "O Que É Realmente uma Carteira",
-    "subtitle": "A aplicação, a chave e o endereço são três coisas diferentes",
+    "heading": "O Que É Realmente Uma Carteira",
+    "subtitle": "A app, a chave e o endereço são três coisas diferentes",
     "layers": [
       {
-        "label": "Frase-semente",
+        "label": "Frase semente",
         "sub": "12 ou 24 palavras",
-        "detail": "A cópia de segurança mestra. Regenera todas as chaves da carteira. Quem a tiver controla os fundos."
+        "detail": "O backup mestre. Regenera cada chave na carteira. Quem a tiver controla tudo."
       },
       {
         "label": "Chave privada",
@@ -196,17 +196,17 @@
         "detail": "Assina transações no teu dispositivo. A assinatura prova que o dono da conta aprovou a ação."
       },
       {
-        "label": "Address",
+        "label": "Endereço",
         "sub": "0x… (20 bytes)",
-        "detail": "Derivado da chave e seguro de partilhar. Os outros enviam para ele; não pode ser revertido para obter a chave."
+        "detail": "Derivado da chave e seguro de partilhar. Outros enviam para ele; não pode ser trabalhado de volta para a chave."
       }
     ],
-    "derives": "derives",
-    "appHeading": "O que a MetaMask guarda",
+    "derives": "deriva",
+    "appHeading": "O que o MetaMask guarda",
     "appPoints": [
-      "As tuas chaves, encriptadas por trás de uma palavra-passe",
-      "Não o teu ETH: os saldos vivem na blockchain, a aplicação apenas os lê",
-      "Perde a aplicação mas mantém a frase-semente: nada se perde. Perde a frase-semente: nada é recuperável."
+      "As tuas chaves, encriptadas atrás de uma palavra-passe",
+      "Não o teu ETH: os saldos vivem na blockchain, a app apenas os lê",
+      "Perde a app e guarda a frase semente: nada se perde. Perde a frase semente: nada é recuperável."
     ],
     "gasLabel": "Quem paga o gas",
     "gasBody": "A conta que assina a transação paga a taxa em ETH, mesmo quando apenas chama um contrato."
@@ -340,7 +340,7 @@
       },
       {
         "field": "maxPriorityFeePerGas",
-        "value": "1.5 Gwei",
+        "value": "1,5 Gwei",
         "comment": "// gorjeta paga ao validador"
       },
       {
@@ -350,7 +350,7 @@
       },
       {
         "field": "gasLimit",
-        "value": "21,000",
+        "value": "21.000",
         "comment": "// máximo de unidades de gas a consumir"
       },
       {
@@ -360,7 +360,7 @@
       },
       {
         "field": "value",
-        "value": "1.5 ETH",
+        "value": "1,5 ETH",
         "comment": "// ETH a transferir"
       },
       {
@@ -449,7 +449,7 @@
     "beforeMinerTitle": "Só o minerador",
     "beforeMinerSub": "100% para o minerador",
     "afterTitle": "Depois — Base Fee + Gorjeta",
-    "baseFeeLabel": "Base fee",
+    "baseFeeLabel": "Taxa base",
     "baseFeeBodyA": "Definida pelo protocolo. Ajusta-se automaticamente ",
     "baseFeeBodyPct": "±12,5%",
     "baseFeeBodyB": " por bloco para atingir 50% de ocupação. ",
@@ -506,7 +506,7 @@
     ]
   },
   "consensus": {
-    "heading": "The Merge: PoW → PoS",
+    "heading": "A Fusão: PoW → PoS",
     "subtitle": "15 de setembro de 2022 — a maior atualização da Ethereum",
     "before": {
       "title": "Antes (Proof of Work)",
@@ -561,22 +561,22 @@
     "howHeading": "How Proof of Stake works — in plain language",
     "steps": [
       {
-        "label": "Deposit",
-        "detail": "Bloqueias 32 ETH como depósito de segurança. Esse depósito é o que arriscas perder se fizeres batota.",
+        "label": "Depósito",
+        "detail": "Bloqueias 32 ETH como depósito de segurança. É o que arriscas perder se fizeres batota.",
         "metric": "depósito de segurança de 32 ETH"
       },
       {
-        "label": "Propose",
-        "detail": "A cada 12 segundos é sorteado um validador ao acaso para construir o próximo bloco.",
+        "label": "Proposta",
+        "detail": "A cada 12 segundos um validador é escolhido aleatoriamente para construir o próximo bloco.",
         "metric": "um novo bloco a cada 12 s"
       },
       {
-        "label": "Attest",
+        "label": "Atestação",
         "detail": "The other validators check the block and vote on it. Most of the work is voting, not building.",
         "metric": "precisa de 2/3 dos votos"
       },
       {
-        "label": "Finalize",
+        "label": "Finalização",
         "detail": "After enough votes the block is final. Undoing it would mean burning a third of all staked ETH — tens of billions of dollars.",
         "metric": "final em ~13 min"
       }
@@ -587,11 +587,11 @@
     "subtitle": "Bloquear ETH, juntar-se aos validadores, propor e verificar blocos à vez, ganhar novo ETH. Há duas portas de entrada, e um produto que fica de fora.",
     "waysIn": "Duas portas de entrada",
     "solo": {
-      "title": "Solo",
+      "title": "Individual",
       "body": "Bloqueia 32 ETH e opera o teu próprio validador."
     },
     "liquid": {
-      "title": "Liquid staking",
+      "title": "Staking líquido",
       "pool": "pool",
       "body": "Qualquer montante. Um protocolo como a Lido junta os depósitos e opera os validadores.",
       "receipt": "volta para ti",
@@ -675,60 +675,60 @@
     }
   },
   "staking": {
-    "heading": "Staking — a Taxa de Juro do ETH",
+    "heading": "Staking — A Taxa de Juro do ETH",
     "subtitleA": "Bloqueia ETH como depósito de segurança, ajuda a validar blocos, e ganha ",
     "subtitleRate": "~3–4% ao ano",
     "subtitleB": " in new ETH — often called ETH's native interest rate. Cheat and you get ",
-    "subtitleSlash": "slashed",
+    "subtitleSlash": "corte",
     "subtitleC": " (part of your deposit is burned). The twist: you can't get in or out instantly.",
     "instructorLabel": "Do instrutor:",
     "instructorBody": " Ether Capital (Toronto, publicly listed) was one of the first public companies to run its own ETH staking operation — turning validator yield into a line item a listed company reports.",
     "sim": {
       "step1": "A tua escolha",
       "step2": "O que acontece",
-      "amountLabel": "Amount",
+      "amountLabel": "Montante",
       "amountMeaning": {
         "1": "Um pequeno aforrador — abaixo do mínimo de 32 ETH para operar um validador.",
         "32": "Exatamente o depósito de segurança de um validador.",
         "1000": "Uma tesouraria ou fundo — o equivalente a 31 validadores."
       },
-      "pathLabel": "Path",
+      "pathLabel": "Via",
       "paths": {
-        "solo": "Solo",
-        "liquid": "Liquid staking",
+        "solo": "Individual",
+        "liquid": "Staking líquido",
         "etf": "ETF"
       },
       "pathMeaning": {
-        "solo": "Opera o teu próprio validador: 32 ETH por validador, uma máquina online 24/7, recompensas totais e responsabilidade total.",
-        "liquid": "Deposita qualquer montante na Lido ou Rocket Pool e recebe um token negociável (stETH, rETH) que representa o teu stake.",
-        "etf": "Compra ações de um fundo de ETH em staking numa conta de corretagem. Os ETFs spot de ETH dos EUA foram autorizados a fazer staking em 2025."
+        "solo": "Corre o teu próprio validador: 32 ETH por validador, uma máquina online 24/7, recompensas e riscos completos.",
+        "liquid": "Deposita qualquer montante no Lido ou Rocket Pool e recebe um token negociável (stETH, rETH) que acumula recompensas.",
+        "etf": "Compra ações de um fundo de ETH em staking numa corretora. Os ETFs de ETH spot nos EUA foram aprovados para distribuir rendimento de staking."
       },
-      "canLabel": "Podes fazer staking desta forma?",
+      "canLabel": "Consegues fazer staking desta forma?",
       "can": {
-        "soloNo": "✗ Não — o solo staking precisa de 32 ETH por validador; {{amount}} ETH está abaixo do mínimo.",
+        "soloNo": "✗ Não — o staking individual precisa de 32 ETH por validador; {{amount}} ETH está abaixo do mínimo.",
         "soloOne": "✓ Sim — exatamente um validador.",
         "soloMany": "✓ Sim — suficiente para {{validators}} validadores (ou um validador grande desde a atualização Pectra de 2025).",
-        "liquid": "✓ Sim — qualquer montante. A pool opera os validadores; o teu token continua a render na tua carteira.",
-        "etf": "✓ Sim — qualquer montante. O fundo faz staking do ETH e detém as chaves, não tu."
+        "liquid": "✓ Sim — qualquer montante. A pool gere os validadores; o teu token continua a acumular na carteira.",
+        "etf": "✓ Sim — qualquer montante. O fundo faz staking do ETH e guarda as chaves, não tu."
       },
       "earnLabel": "O que ganhas",
       "earn": "≈ {{eth}} ETH por ano a ~{{pct}}%",
-      "earnNone": "— nada está em staking",
+      "earnNone": "— nada em staking",
       "earnNote": {
-        "solo": "Recompensas totais. Assumes sozinho o risco de uptime e de slashing.",
-        "liquid": "Depois da taxa de ~10% da pool. Risco de smart contract; só a Lido detém ≈25–30% de todo o ETH em staking.",
-        "etf": "Depois da taxa do fundo. O risco de contraparte e regulatório recai sobre o fundo."
+        "solo": "Recompensas completas. Tu carregas o risco de tempo de atividade e corte.",
+        "liquid": "Após a taxa de ~10% da pool. Risco de smart contract; o Lido por si só detém ≈25–30% de todo o ETH em staking.",
+        "etf": "Após a taxa do fundo. Risco de contraparte e regulatório fica com o fundo."
       },
-      "exitLabel": "Quanto tempo até reaver o teu ETH",
+      "exitLabel": "Quanto tempo para recuperar o teu ETH",
       "exit": {
-        "solo": "Entra na fila de saída: horas a semanas, consoante quantos outros estão a sair. Depois cerca de um dia até o ETH voltar à tua carteira.",
-        "liquid": "Vende o token instantaneamente no mercado — mas quando muitos querem sair ao mesmo tempo pode transacionar abaixo de 1:1 (≈0,94 em junho de 2022). Resgatar a 1:1 demora dias.",
-        "etf": "Vende as tuas ações em qualquer dia de bolsa; o dinheiro chega no dia útil seguinte — nunca chegas a deter ETH. O próprio fundo espera na mesma fila de saída, por isso mantém parte do seu ETH fora de staking."
+        "solo": "Entra na fila de saída: horas a semanas, dependendo de quantos outros estão a sair. Depois cerca de um dia.",
+        "liquid": "Vende o token imediatamente no mercado — mas quando muitos querem sair pode ser negociado abaixo do valor.",
+        "etf": "Vende as tuas ações qualquer dia de negociação; o dinheiro chega no dia útil seguinte — nunca seguras ETH."
       },
       "stops": [
-        "Enter",
-        "Earning",
-        "Exit",
+        "Entrar",
+        "A ganhar",
+        "Sair",
         "De volta à carteira"
       ],
       "waits": {
@@ -739,16 +739,16 @@
           "cerca de um dia depois"
         ],
         "liquid": [
-          "instantâneo — token cunhado",
+          "imediato — token criado",
           "~3,1% ao ano após taxa",
-          "vende instantaneamente, ou resgata em dias",
-          "instantâneo se vendido"
+          "vende imediatamente, ou resgata em dias",
+          "imediato se vendido"
         ],
         "etf": [
-          "dia útil seguinte",
+          "próximo dia útil",
           "~3,0% ao ano após taxa",
-          "vende ações em qualquer dia de bolsa",
-          "dinheiro, dia útil seguinte"
+          "vende ações qualquer dia de negociação",
+          "dinheiro, próximo dia útil"
         ]
       }
     }
@@ -758,33 +758,33 @@
     "subtitle": "Bitcoin's supply is fixed by schedule. Ethereum's is a balance between what the protocol prints and what it burns.",
     "facts": [
       {
-        "title": "Sem limite rígido",
+        "title": "Sem limite máximo",
         "detail": "Nothing in the protocol limits total ETH. Supply is a policy outcome — it has changed by upgrade."
       },
       {
-        "title": "O Merge cortou a emissão em ~88%",
-        "detail": "Os mineiros ganhavam ~13.000 ETH/dia. Os validadores ganhavam ~1.700/dia logo após o Merge (≈2.600 hoje, a subir lentamente com o montante em staking)."
+        "title": "A Fusão cortou a emissão ~88%",
+        "detail": "Os miners ganhavam ~13.000 ETH/dia. Os validadores ganharam ~1.700/dia logo após a Fusão (≈2.600 hoje)."
       },
       {
-        "title": "A EIP-1559 queima a base fee",
-        "detail": "Cada transação destrói a sua base fee. Rede movimentada → mais queimado do que emitido → a oferta diminui (“ultrasound money”)."
+        "title": "EIP-1559 queima a taxa base",
+        "detail": "Cada transação destrói a sua taxa base. Rede movimentada → mais queimado do que emitido → oferta encolhe."
       }
     ],
     "chart": {
       "title": "Oferta total de ETH, 2015 → 2030 (milhões de ETH)",
-      "liveLink": "Dados em direto: ultrasound.money ↗",
-      "genesis": "génese de 2015 ≈72M",
-      "powLabel": "Proof of Work · +4–5% ao ano",
-      "powSub": "novas moedas pagas aos mineiros",
-      "merge": "The Merge · set. 2022",
+      "liveLink": "Dados em tempo real: ultrasound.money ↗",
+      "genesis": "2015 génese ≈72M",
+      "powLabel": "Prova de Trabalho · +4–5% ao ano",
+      "powSub": "novas moedas pagas a miners",
+      "merge": "A Fusão · Set 2022",
       "mergeSub": "≈120,5M · nova emissão −88%",
-      "projection": "projection",
-      "quiet": "rede calma · ligeiro crescimento",
+      "projection": "projeção",
+      "quiet": "rede tranquila · ligeiro crescimento",
       "busy": "rede movimentada · ligeira redução",
-      "zoomTitle": "Zoom · desde o Merge",
-      "issuedLegend": "▲ emitido para validadores (+) · ≈2.600 ETH/dia",
+      "zoomTitle": "Zoom · desde a Fusão",
+      "issuedLegend": "▲ emitido a validadores (+) · ≈2.600 ETH/dia",
       "burnLegend": "▼ queima EIP-1559 (−) · sobe com o uso",
-      "mergeDot": "≈120.5M",
+      "mergeDot": "≈120,5M",
       "dipLabel": "mínimo de 2024 ≈120,1M",
       "footnote": "Stylised curve; dashed lines are projections, not forecasts. Quiet network → issuance beats burn → supply drifts up; busy network → burn beats issuance → supply shrinks. Either way, well under 1% a year."
     },
@@ -795,8 +795,8 @@
       "ethCap": "sem limite",
       "ethNote": "≈estável desde 2022"
     },
-    "btcLabel": "₿ Bitcoin, para contraste",
-    "btcBody": "21M fixos · as novas moedas reduzem-se para metade a cada ~4 anos (halvings) · nada é alguma vez queimado · última moeda ≈2140. Previsível por regra."
+    "btcLabel": "₿ Bitcoin, para comparação",
+    "btcBody": "Máximo fixo de 21M · novas moedas reduzem para metade a cada ~4 anos (halvings) · nada é queimado · última moeda ~2140."
   },
   "evmEcosystem": {
     "heading": "EVM em Todo o Lado",
@@ -821,45 +821,45 @@
     "l1Label": "L1s compatíveis com EVM"
   },
   "whyL2": {
-    "heading": "Porquê L2? O Problema de Escalabilidade da Ethereum",
-    "subtitle": "A camada base da Ethereum (L1) é mantida pequena de propósito. As apps populares atingem esse limite rapidamente.",
-    "problemHeading": "O problema na L1",
+    "heading": "Porquê L2? O Problema de Escalabilidade do Ethereum",
+    "subtitle": "A camada base do Ethereum (L1) é mantida pequena de propósito. Apps populares atingem esse limite rapidamente.",
+    "problemHeading": "O problema no L1",
     "problems": [
       {
         "label": "Espaço limitado",
-        "detail": "A L1 da Ethereum processa cerca de 15–30 transações por segundo para o mundo inteiro. As redes de cartões processam milhares."
+        "detail": "O Ethereum L1 processa cerca de 15–30 transações por segundo para o mundo inteiro. As redes de cartões processam dezenas de milhares."
       },
       {
-        "label": "As taxas disparam quando a cadeia está movimentada",
-        "detail": "O espaço no bloco é limitado, por isso os utilizadores licitam por ele. Em momentos movimentados (um lançamento de NFT em grande hype, um crash de mercado) uma simples transação já custou 50 $ ou mais."
+        "label": "As taxas disparam quando a chain está movimentada",
+        "detail": "O espaço de blocos é limitado, por isso os utilizadores fazem licitações. Em momentos movimentados as taxas podem chegar a dezenas de dólares."
       },
       {
         "label": "Blocos maiores não são gratuitos",
-        "detail": "Blocos maiores e mais rápidos precisam de computadores mais potentes para os verificar. Menos pessoas conseguiriam operar um nó, por isso menos pessoas estariam a verificar a cadeia."
+        "detail": "Blocos maiores e mais rápidos precisam de computadores mais potentes para os verificar. Menos pessoas conseguiriam correr um nó — menos descentralização."
       }
     ],
-    "trilemmaHeading": "O compromisso: o trilema da blockchain",
-    "trilemmaStrong": "Três objetivos, e uma cadeia não consegue maximizar os três ao mesmo tempo: ",
-    "trilemmaRest": "descentralização, segurança e escala. A Ethereum mantém os dois primeiros na L1 e empurra a escala pura para uma segunda camada.",
+    "trilemmaHeading": "O trade-off: o trilema da blockchain",
+    "trilemmaStrong": "Três objetivos, e uma chain não consegue maximizar os três ao mesmo tempo: ",
+    "trilemmaRest": "descentralização, segurança e escala. O Ethereum mantém os primeiros dois no L1 e empurra a escala bruta para o L2.",
     "corners": [
       {
-        "label": "Decentralisation",
-        "detail": "Qualquer pessoa pode operar um nó e verificar a cadeia.",
-        "where": "Mantido na L1"
+        "label": "Descentralização",
+        "detail": "Qualquer um pode correr um nó e verificar a chain.",
+        "where": "Mantido no L1"
       },
       {
-        "label": "Security",
-        "detail": "Atacar ou reescrever a cadeia é demasiado dispendioso.",
-        "where": "Mantido na L1"
+        "label": "Segurança",
+        "detail": "Atacar ou reescrever a chain é demasiado caro.",
+        "where": "Mantido no L1"
       },
       {
-        "label": "Scale",
+        "label": "Escala",
         "detail": "Muitas transações, rápidas e baratas.",
-        "where": "Empurrado para a L2"
+        "where": "Empurrado para L2"
       }
     ],
     "answerStrong": "Layer 2 (L2): ",
-    "answerRest": "uma rede separada que processa transações de forma barata e depois reporta de volta à Ethereum. O próximo slide mostra como."
+    "answerRest": "uma rede separada que processa transações a baixo custo e depois reporta ao Ethereum. A segurança é herdada do L1."
   },
   "rollups": {
     "heading": "Rollups — Escalar Sem Confiar",
@@ -966,14 +966,14 @@
     "eip4844B": " — uma faixa barata e efémera na L1 dedicada aos rollups. As taxas da L2 caíram ~10× de um dia para o outro."
   },
   "rollups2": {
-    "heading": "Rollups: Dois Sabores e o Que os Utilizadores Notam",
-    "subtitle": "Os rollups optimistic e ZK diferem na forma como a L1 verifica o lote. Ambos baixam as taxas de dólares para cêntimos.",
-    "optimisticMotto": "“Inocente até prova em contrário”",
-    "optimisticModel": "Confiável por predefinição. Levantar para a L1 implica esperar uma janela de contestação de ~7 dias.",
-    "zkMotto": "“Prova primeiro”",
-    "zkModel": "Cada lote traz uma prova de validade. Levanta para a L1 em horas.",
+    "heading": "Rollups: Dois Tipos e o Que os Utilizadores Notam",
+    "subtitle": "Rollups optimistas e ZK diferem em como o L1 verifica o lote. Ambos movem as taxas de dólares para cêntimos.",
+    "optimisticMotto": "\"Inocente até prova em contrário\"",
+    "optimisticModel": "Confiado por defeito. Levantar para L1 aguarda uma janela de desafio de ~7 dias.",
+    "zkMotto": "\"Prova de imediato\"",
+    "zkModel": "Uma prova de validade vem com cada lote. Levanta para L1 em horas.",
     "noteLabel": "Bom saber: ",
-    "note": "\"ZK\" aqui compra verificação barata, não segredo. Um rollup ZK é tão público como a própria Ethereum."
+    "note": "\"ZK\" aqui compra verificação barata, não sigilo. Um rollup ZK é tão público quanto o próprio Ethereum."
   },
   "dataWhere": {
     "heading": "Para Onde Vão os Dados dos Rollups",
@@ -1073,7 +1073,7 @@
     },
     "amm": {
       "title": "AMM",
-      "subtitle": "Automated Market Maker",
+      "subtitle": "Criador de Mercado Automatizado",
       "replacesPre": "Substitui as ",
       "replaces": "bolsas de order book",
       "body": "Dois tokens ficam numa pool. Uma fórmula define o preço automaticamente — sem compradores e vendedores para emparelhar.",
@@ -1083,7 +1083,7 @@
       "live": "Uniswap · Curve · Balancer"
     },
     "lending": {
-      "title": "Lending",
+      "title": "Empréstimos",
       "subtitle": "Empréstimos Sobre-Colateralizados",
       "replacesPre": "Substitui os ",
       "replaces": "bancos (poupanças + empréstimos)",
@@ -1210,12 +1210,12 @@
         "label": "oferta total de stablecoins"
       },
       {
-        "value": "Visa-scale",
-        "label": "liquidação on-chain anual"
+        "value": "escala Visa",
+        "label": "liquidação anual on-chain"
       },
       {
         "value": "MiCA · GENIUS Act",
-        "label": "leis de stablecoins da UE (2024) · EUA (2025)"
+        "label": "leis de stablecoin UE (2024) · EUA (2025)"
       }
     ]
   },
@@ -1586,7 +1586,7 @@
       "Os smart contracts são programas guardados on-chain que executam de forma determinística quando acionados",
       "The Merge (2022) substituiu o Proof of Work por Proof of Stake — reduzindo o consumo de energia em 99,95%",
       "Staking is ETH's interest rate (~3–4%) — solo, liquid (stETH/rETH) or via ETFs — but entry and exit go through rate-limited queues",
-      "O ETH não tem limite rígido: a emissão de PoS menos a queima da EIP-1559 mantém a oferta aproximadamente estável, e os períodos movimentados tornam-no deflacionário",
+      "O ETH não tem limite máximo: a emissão do PoS menos a queima do EIP-1559 mantém a oferta aproximadamente estável, e o uso movimentado pode torná-la deflacionária.",
       "A EVM é um padrão da indústria; os rollups executam-na, liquidam na Ethereum e publicam lá os seus dados",
       "O Bitcoin é dinheiro digital; a Ethereum é uma camada de liquidação programável"
     ]

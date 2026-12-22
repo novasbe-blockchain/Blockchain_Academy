@@ -1,6 +1,6 @@
 {
   "chapters": {
-    "s3-discussion": "💬 Debate",
+    "s3-discussion": "💬 Discussão",
     "s3-industries-intro": "Visão das Indústrias",
     "s3-defi-title": "1 · DeFi",
     "s3-defi-intro": "Porquê DeFi?",
@@ -18,7 +18,7 @@
     "s3-dao-title": "3 · DAOs",
     "s3-dao-intro": "Porquê DAOs?",
     "s3-dao-structures": "🧩 Blocos de Governação",
-    "s3-dao-vote": "🧩 Quem Detém o Poder?",
+    "s3-dao-vote": "🧩 Quem Tem o Poder?",
     "s3-dao-examples": "DAOs Reais: O Que Funciona",
     "s3-dao-broke": "DAOs Reais: O Que Falhou",
     "s3-dao-prosCons": "Ganha / Falha",
@@ -100,12 +100,12 @@
   "discussion": {
     "badge": "💬 Class discussion",
     "duration": "5 min",
-    "title": "Debate: que indústria sofre mais?",
-    "lead": "Antes das cinco análises detalhadas: onde é que o processo atual causa mais dor — e será que código a impor as regras resolveria mesmo isso?",
+    "title": "Discussão: que setor sofre mais?",
+    "lead": "Antes das cinco análises aprofundadas: onde é que o processo atual causa mais dor — e o código ajudaria?",
     "questions": [
-      "Das cinco verticais do próximo slide — finanças, jogos e NFTs, ativos do mundo real, cadeia de abastecimento, certificação — com que processo lento ou caro já te deparaste pessoalmente? Quem é que ganha com essa fricção hoje?",
-      "Em que única parte desse processo toda a gente tem atualmente de confiar? O que acontece quando essa parte falha, engana ou encerra?",
-      "Se as regras fossem código em vez de um contrato entre pessoas, o que continuaria a precisar de um humano para decidir?"
+      "Dos cinco setores no próximo diapositivo — finanças, gaming & NFTs, ativos do mundo real, cadeia de fornecimento, certificados — qual tem o maior problema de coordenação?",
+      "Qual a única parte nesse processo em que todos têm de confiar? O que acontece quando ela falha?",
+      "Se as regras fossem código em vez de um contrato entre pessoas, o que ainda precisaria de um humano?"
     ],
     "note": "Keep your answer in mind — the Section 4 framework and the Section 8 one-pager both start from exactly this question."
   },
@@ -186,28 +186,28 @@
     "subtitle": "Two live deployments — a AAA studio running a game economy on NFTs, and a lending desk that takes NFTs as collateral.",
     "columns": [
       {
-        "kicker": "Jogos · Ubisoft",
+        "kicker": "Gaming · Ubisoft",
         "title": "Champions Tactics: Grimoria Chronicles",
-        "tag": "Strategic Innovation Lab · lançado em out. 2024 na blockchain Oasys",
+        "tag": "Strategic Innovation Lab · lançado Out 2024 na chain Oasys",
         "points": [
           "75,000 Champion NFTs minted in a capped drop — sold out in hours, funding live-ops upfront",
-          "Os jogadores batalham com esquadrões em PvP; as vitórias rendem tokens de recompensa on-chain que podem ser trocados por equipamento",
-          "Cada venda secundária encaminha um royalty de 5% para a Ubisoft e os artistas colaboradores — quando o marketplace o respeita",
-          "Os servidores, a arte e o matchmaking continuam a ser da Ubisoft — o NFT só abrange quem é dono do item"
+          "Os jogadores batalham em equipas em PvP; as vitórias ganham tokens de recompensa on-chain resgatáveis por equipamento",
+          "Cada venda secundária direciona uma royalty de 5% para a Ubisoft e artistas colaboradores — quando o mercado aceita pagá-la",
+          "Os servidores, obras de arte e matchmaking são ainda da Ubisoft — o NFT apenas cobre quem possui o personagem"
         ],
         "footnote": "A mainstream studio using NFTs for an active game economy — and a reminder that the chain owns the item, not the game."
       },
       {
-        "kicker": "Finança NFT · Zharta",
-        "title": "Pedir emprestado contra um NFT sem o vender",
-        "tag": "Empréstimo com garantia · também NFTfi, BendDAO",
+        "kicker": "Finanças de NFTs · Zharta",
+        "title": "Empresta contra um NFT sem o vender",
+        "tag": "Empréstimo colateralizado · também NFTfi, BendDAO",
         "points": [
-          "O NFT fica bloqueado num contrato; se o empréstimo entrar em incumprimento, o contrato entrega-o ao credor — sem tribunal, sem agência de cobranças",
-          "A Zharta cresceu para mais de 300 empréstimos a ~13,6% APR com prazos até dois anos, garantidos por garantia on-chain",
-          "Os alugueres seguem o mesmo padrão: emprestar o ativo a um novo jogador e dividir os ganhos automaticamente",
-          "O ponto fraco é a definição de preço — um NFT ilíquido pode perder a maior parte do seu valor antes de qualquer liquidação ser acionada"
+          "O NFT fica bloqueado num contrato; se o empréstimo entrar em incumprimento, o contrato entrega-o ao credor",
+          "A Zharta cresceu para 300+ empréstimos a ~13,6% APR com prazos até dois anos, garantidos por colateral on-chain",
+          "Os alugueres seguem o mesmo padrão: empresta o ativo a um novo jogador e divide os ganhos automaticamente",
+          "O ponto fraco é a valorização — um NFT ilíquido pode perder a maior parte do valor antes de qualquer liquidação"
         ],
-        "footnote": "Se um ativo digital tem valor, é possível construir à sua volta empréstimo, aluguer e rendimento — com os mesmos riscos de liquidação de qualquer garantia."
+        "footnote": "Se um ativo digital tem valor, empréstimos, alugueres e yield podem ser construídos à volta dele — com o código a aplicar as regras."
       }
     ]
   },
@@ -216,169 +216,169 @@
     "subtitle": "Onde os ativos do mundo real já vivem on-chain — e o que ainda acontece off-chain.",
     "columns": [
       {
-        "kicker": "Securities",
+        "kicker": "Valores mobiliários",
         "title": "BlackRock BUIDL · Securitize · BNY Mellon",
         "tag": "Emissão regulada · plataforma registada na SEC/FINRA",
         "points": [
-          "Fundos de mercado monetário e de crédito tokenizados, emitidos na Ethereum, Polygon e Avalanche",
-          "Cada token é uma participação num fundo off-chain; o KYC/AML corre através de módulos de conformidade on-chain",
-          "Liquidação 24/7 em vez de T+1 / T+2, e acesso fracionado a produtos institucionais"
+          "Fundos tokenizados de mercado monetário e crédito emitidos no Ethereum, Polygon e Avalanche",
+          "Cada token é uma quota num fundo off-chain; KYC/AML corre através de módulos de conformidade on-chain",
+          "Liquidação 24/7 em vez de T+1 / T+2, e acesso fracionário a produtos institucionais"
         ],
-        "footnote": "O token liquida em segundos; a participação no fundo que representa continua a ser regida por um prospeto e por um agente de transferência."
+        "footnote": "O token liquida em segundos; a quota do fundo que representa ainda é regida por um prospeto."
       },
       {
-        "kicker": "Property",
-        "title": "Suécia · Brickblock · Bahnhofstrasse de Zurique",
+        "kicker": "Propriedade",
+        "title": "Suécia · Brickblock · Zurique Bahnhofstrasse",
         "tag": "Piloto de registo predial e tokens imobiliários",
         "points": [
-          "O piloto de registo predial da Suécia reduziu o registo de título de cerca de 4 meses para poucos dias (poupança anual estimada em mais de €100M)",
-          "A Brickblock (Frankfurt) emitiu tokens de propriedade na Ethereum sob supervisão da BaFin",
-          "Um edifício na Bahnhofstrasse de Zurique foi tokenizado através de uma GmbH suíça — os investidores recebem renda e negoceiam participações ao abrigo das diretrizes da FINMA"
+          "O piloto de registo predial da Suécia reduziu o registo de título de cerca de 4 meses para alguns dias",
+          "A Brickblock (Frankfurt) emitiu tokens de propriedade no Ethereum sob supervisão BaFin",
+          "Um edifício da Bahnhofstrasse em Zurique foi tokenizado através de uma GmbH suíça — os investidores recebem rendimento"
         ],
         "footnote": "O MiCA da UE (2024) dá aos criptoativos um regulamento único em 27 Estados; os valores mobiliários tokenizados continuam sob a MiFID II e o Regime Piloto DLT da UE."
       },
       {
-        "kicker": "Lending",
-        "title": "Hipotecas automatizadas e garantia tokenizada",
-        "tag": "Pilotos e credores nativos de DeFi",
+        "kicker": "Empréstimos",
+        "title": "Hipotecas automatizadas e colateral tokenizado",
+        "tag": "Pilotos e credores nativos DeFi",
         "points": [
-          "O contrato guarda os fundos, acompanha os reembolsos, aplica penalizações por atraso e liquida a garantia por si próprio",
-          "Pedir emprestado contra valores mobiliários tokenizados mantém a exposição ao mercado enquanto liberta liquidez; as chamadas de margem liquidam instantaneamente",
-          "Limitação: a própria casa continua a mudar de mãos através de uma transferência legal de título off-chain"
+          "O contrato guarda fundos, rastreia reembolsos, aplica penalidades de atraso e liquida colateral automaticamente",
+          "Emprestar contra valores mobiliários tokenizados mantém a exposição ao mercado enquanto liberta liquidez",
+          "Limitação: a casa em si ainda muda de mãos através de uma transferência de título legal off-chain"
         ],
-        "footnote": "Quanto mais à direita no espetro, mais o token depende de um encapsulamento legal — e é no encapsulamento que o risco reside."
+        "footnote": "Quanto mais à direita no espectro, mais o token depende de um invólucro legal — e mais o risco está off-chain."
       }
     ]
   },
   "scReal": {
-    "heading": "Proveniência e documentos de expedição em produção",
-    "subtitle": "Três consórcios onde rivais concordaram em escrever num único registo partilhado — luxo, alimentação e transporte marítimo global.",
+    "heading": "Proveniência e documentos de envio em produção",
+    "subtitle": "Três consórcios onde rivais concordaram em escrever num único registo partilhado — luxo, alimentação e logística global.",
     "columns": [
       {
-        "kicker": "Luxo · anticontrafação",
+        "kicker": "Luxo · anticópia",
         "title": "LVMH · Aura Blockchain Consortium",
         "tag": "Louis Vuitton, Prada, Cartier e parceiros",
         "points": [
-          "Cada mala, relógio ou perfume recebe um passaporte digital numa blockchain permissionada: materiais, data de produção, mudanças de propriedade",
-          "Os compradores leem a etiqueta NFC ou QR para ver a proveniência; as plataformas de revenda e o pós-venda leem o mesmo registo verificado pela marca",
-          "Objetivo: tornar as contrafações detetáveis e manter o mercado de revenda honesto"
+          "Cada mala, relógio ou perfume recebe um passaporte digital numa chain com permissão: materiais, fabrico, proprietários anteriores",
+          "Os compradores digitalizam o tag NFC ou QR para ver a proveniência; plataformas de revenda e após-venda leem o mesmo registo",
+          "Objetivo: tornar as falsificações detetáveis e manter o mercado de revenda honesto"
         ],
-        "footnote": "Os concorrentes partilham infraestrutura porque nenhum deles conseguiria combater a contrafação sozinho."
+        "footnote": "Os concorrentes partilham infraestrutura porque nenhum conseguia combater as falsificações sozinho."
       },
       {
         "kicker": "Alimentação · rastreabilidade",
         "title": "Carrefour BIO · frango biológico",
-        "tag": "Código QR virado para o consumidor em cada embalagem",
+        "tag": "Código QR voltado para o consumidor em cada embalagem",
         "points": [
-          "Agricultores, processadores e parceiros de logística carregam dados em cada entrega: raça, quinta, alimentação, estatuto sem antibióticos, data de abate, temperatura de transporte",
-          "O registo fica bloqueado num livro-razão permissionado; a leitura por um comprador mostra o rasto completo",
-          "Recompensa: recolhas mais rápidas e um selo biológico mais forte"
+          "Agricultores, processadores e parceiros logísticos carregam em cada entrega: raça, fazenda, alimentação, antibióticos",
+          "O registo fica bloqueado num livro-razão com permissão; a leitura do comprador mostra o trilho completo",
+          "Resultado: recolhas mais rápidas e um rótulo biológico mais forte"
         ],
-        "footnote": "A blockchain prova quem inseriu o quê e quando — não consegue provar que o frango era realmente biológico."
+        "footnote": "A chain prova quem introduziu o quê e quando — não pode provar que o frango era realmente biológico."
       },
       {
-        "kicker": "Transporte marítimo · documentos",
-        "title": "Conhecimentos de embarque eletrónicos da GSBN",
+        "kicker": "Transporte · documentos",
+        "title": "GSBN electronic Bills of Lading",
         "tag": "COSCO · Hapag-Lloyd · OOCL · Hutchison Ports · PSA",
         "points": [
-          "Os conhecimentos de embarque costumavam viajar em papel por correio — perdidos, falsificados ou atrasados durante semanas",
-          "Cada eBL é assinado criptograficamente, partilhado em segundos e à prova de adulteração; os contratos notificam a alfândega no carregamento e libertam a mercadoria na transferência de propriedade",
-          "Ativo desde 2021: mais de 2M de contentores processados, tempo de tratamento de documentos reduzido de dias para horas"
+          "Os Conhecimentos de Embarque costumavam viajar como papel via correio — perdido, falsificado ou atrasado semanas",
+          "Cada eBL é assinado criptograficamente, partilhado em segundos e à prova de adulteração; os contratos notificam automaticamente",
+          "Em funcionamento desde 2021: 2M+ contentores processados, turnaround de documentos reduzido de dias para horas"
         ],
-        "footnote": "Mesma indústria que a TradeLens — esta funciona porque os transportadores e os operadores portuários são donos dela em conjunto."
+        "footnote": "Mesmo setor que o TradeLens — este funciona porque as transportadoras e operadores portuários são co-proprietários."
       }
     ]
   },
   "certReal": {
     "heading": "Registos verificáveis em produção",
-    "subtitle": "Um governo, uma universidade e um consórcio de luxo — todos a usar a blockchain para que qualquer pessoa possa verificar um registo sem telefonar ao emissor.",
+    "subtitle": "Um governo, uma universidade e um consórcio de luxo — todos usando a chain para que qualquer um possa verificar sem pedir permissão.",
     "columns": [
       {
         "kicker": "Governo · Estónia",
         "title": "KSI blockchain (Guardtime)",
         "tag": "Desde 2012 · registos, tribunais, registos de saúde",
         "points": [
-          "Cadeia de hashes permissionada que garante a integridade do registo predial, do registo comercial, do sistema judicial e dos registos de saúde",
-          "Assinaturas \"sem chave\": qualquer alteração posterior a um registo histórico é detetável — mesmo por um futuro infiltrado do governo",
-          "A blockchain é tratada como infraestrutura, não como um produto; a mesma espinha dorsal suporta a e-Residency e a X-Road"
+          "Chain de hash com permissão garantindo a integridade do registo predial, empresarial e de saúde",
+          "Assinaturas 'sem chave': qualquer alteração posterior a um registo histórico é detetável — mesmo por um futuro auditor",
+          "Blockchain tratada como infraestrutura, não como produto; a mesma base suporta a e-Residência"
         ],
         "footnote": "\"A história não pode ser reescrita por ninguém e a autenticidade dos dados eletrónicos pode ser garantida.\""
       },
       {
         "kicker": "Educação · MIT",
-        "title": "Diplomas digitais Blockcerts",
-        "tag": "Norma aberta · piloto 2017",
+        "title": "Blockcerts diplomas digitais",
+        "tag": "Padrão aberto · piloto 2017",
         "points": [
-          "Verificar um diploma costumava significar enviar um email aos serviços académicos e esperar dias; as credenciais falsas são um mercado de milhares de milhões de dólares",
-          "O MIT emitiu certificados ancorados em blockchain a mais de 100 licenciados; os empregadores leem um código QR e verificam instantaneamente",
-          "Os licenciados detêm a sua própria credencial — a universidade já não está presente em cada verificação"
+          "Verificar um diploma costumava significar enviar um email ao registo e esperar dias; credenciais falsas eram difíceis de detetar",
+          "O MIT emitiu certificados ancorados em blockchain a 100+ licenciados; os empregadores digitalizam um código QR e verificam instantaneamente",
+          "Os licenciados guardam as suas próprias credenciais — a universidade já não precisa de estar em cada verificação"
         ],
-        "footnote": "Uma norma aberta, desde então adotada por universidades em todo o mundo."
+        "footnote": "Um padrão aberto entretanto adotado por universidades em todo o mundo."
       },
       {
         "kicker": "Luxo · AURA",
         "title": "Certificados de autenticidade de produtos",
-        "tag": "LVMH · Prada · Cartier, parceiros fundadores",
+        "tag": "LVMH · Prada · Cartier fundadores",
         "points": [
-          "Cada item traz um certificado único on-chain: origem, materiais, data de fabrico, histórico de propriedade",
-          "Os compradores verificam instantaneamente, os revendedores provam a proveniência, o pós-venda está ligado à propriedade verificada",
-          "Os falsificadores não conseguem forjar o histórico — mas continuam a conseguir copiar a mala"
+          "Cada item tem um certificado único on-chain: origem, materiais, data de fabrico, histórico de propriedade",
+          "Os compradores verificam instantaneamente, os revendedores provam a proveniência, o após-venda está ligado à propriedade verificada",
+          "Os falsificadores não conseguem falsificar a história — mas ainda conseguem copiar a mala"
         ],
-        "footnote": "Infraestrutura colaborativa em vez de competitiva — o mesmo consórcio que encontrámos na cadeia de abastecimento."
+        "footnote": "Infraestrutura colaborativa em vez de competitiva — o mesmo consórcio que encontrámos na Cadeia de Fornecimento."
       }
     ]
   },
   "caseGallery": {
-    "heading": "Galeria de casos transversal a indústrias",
-    "subtitle": "Cinco implementações em produção numa só vista — o problema, o que corre on-chain, o resultado principal. A Secção 4 acrescenta mais três lições.",
-    "problemLabel": "Problem",
+    "heading": "Galeria de casos entre setores",
+    "subtitle": "Cinco implementações em produção numa visão — o problema, o que corre on-chain, o resultado.",
+    "problemLabel": "Problema",
     "solutionLabel": "O que corre on-chain",
-    "platformLabel": "Platform",
+    "platformLabel": "Plataforma",
     "items": [
       {
-        "industry": "Cadeia de abastecimento",
+        "industry": "Cadeia de fornecimento",
         "name": "Home Depot",
-        "problem": "As disputas com fornecedores sobre mercadoria danificada ou atrasada levavam 3–5 semanas de emails e reconciliação em papel.",
-        "solution": "Ordens de compra, entregas e faturas num único livro-razão partilhado; os contratos associam automaticamente as entregas às ordens de compra e assinalam discrepâncias instantaneamente.",
+        "problem": "Disputas com fornecedores sobre bens danificados ou atrasados levavam 3–5 semanas de emails e reconciliação.",
+        "solution": "Ordens de compra, entregas e faturas num livro-razão partilhado; contratos fazem corresponder automaticamente entrega a fatura.",
         "metric": "Semanas → horas",
-        "metricLabel": "tempo de resolução de disputas",
-        "platform": "IBM · Hyperledger Fabric (permissionada)"
+        "metricLabel": "tempo de resolução de disputa",
+        "platform": "IBM · Hyperledger Fabric (com permissão)"
       },
       {
         "industry": "Imobiliário",
         "name": "Propy",
-        "problem": "Fechar a venda de um imóvel demora 30–60 dias e cerca de 6% em comissões de intermediários.",
-        "solution": "A escritura fica numa LLC; um NFT ERC-721 representa a LLC, e o escrow liberta os fundos apenas quando o título é confirmado.",
-        "metric": "$653,000",
-        "metricLabel": "primeira venda de casa em NFT nos EUA (2022)",
-        "platform": "Ethereum · encapsulamento legal em LLC"
+        "problem": "Fechar uma venda de propriedade demora 30–60 dias e cerca de 6% em taxas de intermediários.",
+        "solution": "A escritura está numa LLC; um NFT ERC-721 representa a LLC, e o escrow liberta fundos apenas após a verificação.",
+        "metric": "$653.000",
+        "metricLabel": "primeira venda de casa por NFT nos EUA (2022)",
+        "platform": "Ethereum · invólucro legal LLC"
       },
       {
-        "industry": "Government",
+        "industry": "Governo",
         "name": "California DMV",
-        "problem": "42M de títulos de propriedade de veículos em papel — fáceis de perder ou falsificar, e cerca de duas semanas para transferir um pelo processo tradicional.",
-        "solution": "Cada título passa a ser um NFT numa subnet Avalanche permissionada; as transferências e os levantamentos de ónus são transações na blockchain.",
+        "problem": "42M títulos de veículos em papel — fáceis de perder ou falsificar, e cerca de duas semanas para transferir um.",
+        "solution": "Cada título torna-se um NFT numa subnet Avalanche com permissão; transferências e liberações de penhora em minutos.",
         "metric": "42 milhões",
         "metricLabel": "títulos digitalizados (2024)",
         "platform": "Subnet Avalanche · Oxhead Alpha"
       },
       {
-        "industry": "Abastecimento alimentar",
+        "industry": "Cadeia alimentar",
         "name": "Walmart",
         "problem": "Rastrear uma embalagem de manga fatiada até à quinta demorava quase 7 dias; num surto, categorias inteiras são retiradas das prateleiras.",
-        "solution": "Agricultores, embaladores, distribuidores e lojas registam cada entrega na IBM Food Trust; os códigos QR ligam o produto à sua proveniência.",
+        "solution": "Agricultores, embaladores, distribuidores e lojas registam cada entrega no IBM Food Trust; os QR codes dão acesso aos consumidores.",
         "metric": "7 dias → 2,2 s",
-        "metricLabel": "tempo de rastreio de origem",
+        "metricLabel": "tempo de rastreabilidade",
         "platform": "IBM Food Trust · Hyperledger Fabric"
       },
       {
-        "industry": "Banking",
+        "industry": "Banca",
         "name": "Santander",
         "problem": "A liquidação de obrigações entre jurisdições demora T+2 através de uma cadeia de intermediários.",
-        "solution": "Uma obrigação de $20M emitida na Ethereum pública em 2019 com a componente de numerário também tokenizada — liquidação on-chain de ponta a ponta.",
+        "solution": "Uma obrigação de $20M emitida no Ethereum público em 2019 com a perna de dinheiro também tokenizada — liquidação de ponta a ponta.",
         "metric": "T+2 → mesmo dia",
-        "metricLabel": "liquidação · redução de custo estimada em ~50%",
-        "platform": "Ethereum mainnet (pública)"
+        "metricLabel": "liquidação · ~50% de redução estimada de custo",
+        "platform": "Ethereum mainnet (público)"
       }
     ]
   },
@@ -1120,7 +1120,7 @@
     "theProblem": "O Problema",
     "theSolution": "A Solução",
     "theResults": "Os Resultados",
-    "whatHappened": "O que aconteceu"
+    "whatHappened": "O Que Aconteceu"
   },
   "dividers": {
     "kicker": "Parte {{n}} de {{total}}",
@@ -1233,48 +1233,48 @@
   "nftUtility": {
     "heading": "NFTs Para Além da Arte: o Token como Chave",
     "subtitle": "Forget the JPEG. An NFT is a transferable, verifiable record that this wallet holds this right — and rights are what businesses actually sell.",
-    "replacesLabel": "Replaces:",
-    "endedTag": "Piloto terminado",
+    "replacesLabel": "Substitui:",
+    "endedTag": "Piloto encerrado",
     "cards": [
       {
-        "title": "Adesões e clubes",
-        "how": "O NFT é o cartão de membro. Revende-o e a adesão move-se com ele — o clube ganha em cada revenda.",
-        "example": "Flyfish Club: um restaurante de Nova Iorque cuja adesão é um NFT · acesso à conferência VeeFriends",
+        "title": "Memberships e clubes",
+        "how": "O NFT é o cartão de membro. Vende-o e a membership move-se com ele — o clube ganha uma royalty de cada revenda.",
+        "example": "Flyfish Club: um restaurante em Nova Iorque cuja membership é um NFT · VeeFriends acesso a conferências",
         "replaces": "Bases de dados de membros, cartões de plástico",
         "ended": false
       },
       {
-        "title": "Conteúdos, lojas e comunidades com acesso restrito",
-        "how": "Prova que detens o token → desbloqueia um canal de Discord, um lançamento de produto, um ficheiro. Nada para registar; a carteira é o login.",
-        "example": "Comércio com restrição por token da Shopify · controlo de acesso ao Discord da Collab.Land",
-        "replaces": "Logins, palavras-passe, listas de permissões",
+        "title": "Conteúdo, lojas e comunidades com gate",
+        "how": "Prova que tens o token → desbloqueia um canal Discord, um lançamento de produto, um ficheiro. Sem login para configurar.",
+        "example": "Comércio tokengated da Shopify · gating de Discord Collab.Land",
+        "replaces": "Logins, palavras-passe, listas de permissão",
         "ended": false
       },
       {
-        "title": "Tickets",
-        "how": "Cada bilhete é único e verificável à porta, com regras de revenda escritas no contrato — limites de preço, vinculação à identidade, uma parte para o artista.",
-        "example": "GET Protocol (milhões de bilhetes NFT emitidos) · vendas com restrição por token da Ticketmaster (2023)",
-        "replaces": "Códigos de barras, revenda propícia à especulação",
+        "title": "Bilhetes",
+        "how": "Cada bilhete é único e verificável à entrada, com regras de revenda escritas no contrato.",
+        "example": "GET Protocol (milhões de bilhetes NFT emitidos) · vendas tokengated da Ticketmaster (2023)",
+        "replaces": "Códigos de barras, revenda amiga dos scalpers",
         "ended": false
       },
       {
         "title": "Credenciais e presença",
-        "how": "Prova de que estiveste lá ou de que a mereceste — um crachá que ninguém consegue forjar nem revogar discretamente. As versões não transferíveis (\"soulbound\") servem para diplomas e KYC.",
-        "example": "POAP (milhões de crachás de presença desde 2019) · tokens soulbound",
-        "replaces": "Certificados, alegações no LinkedIn",
+        "how": "Prova de que estiveste lá ou que mereceste — um badge que ninguém pode falsificar ou revogar silenciosamente. Não-transferível.",
+        "example": "POAP (milhões de badges de presença desde 2019) · soulbound tokens",
+        "replaces": "Certificados, afirmações no LinkedIn",
         "ended": false
       },
       {
-        "title": "Gémeos digitais para bens físicos",
-        "how": "Um relógio, ténis ou mala recebe um token que viaja com ele através da revenda — garantia, histórico de assistência e autenticidade num só registo.",
-        "example": "Passaportes digitais da Breitling (Arianee) · LVMH Aura (ver Cadeia de Abastecimento)",
+        "title": "Gémeos digitais de bens físicos",
+        "how": "Um relógio, sapatilha ou mala recebe um token que viaja com ele através da revenda — garantia, serviço, autenticidade.",
+        "example": "Passaportes digitais Breitling (Arianee) · LVMH Aura (ver Cadeia de Fornecimento)",
         "replaces": "Certificados em papel, cartões de garantia",
         "ended": false
       },
       {
-        "title": "Fidelização e envolvimento com a marca",
-        "how": "Os pontos tornam-se colecionáveis que os fãs podem negociar; as marcas chegam diretamente às carteiras dos clientes. Grandes nomes tentaram — e, entretanto, a maioria dos pilotos encerrou.",
-        "example": "Starbucks Odyssey (dez. 2022 → encerrado em mar. 2024) · Nike .SWOOSH / RTFKT (encerrado em 2024)",
+        "title": "Fidelidade e envolvimento de marca",
+        "how": "Os pontos tornam-se colecionáveis que os fãs podem trocar; as marcas chegam diretamente às carteiras dos clientes.",
+        "example": "Starbucks Odyssey (Dez 2022 → encerrado Mar 2024) · Nike .SWOOSH / RTFKT (encerrado 2024)",
         "replaces": "Programas de pontos",
         "ended": true
       }
@@ -1289,40 +1289,40 @@
     "wallets": {
       "member": {
         "name": "Carteira A",
-        "holds": "Detém o NFT de Adesão #0421"
+        "holds": "Tem NFT de Membro #0421"
       },
       "wrong": {
         "name": "Carteira B",
-        "holds": "Detém um NFT — de uma coleção diferente"
+        "holds": "Tem um NFT — de outra coleção"
       },
       "empty": {
         "name": "Carteira C",
-        "holds": "Não detém nada"
+        "holds": "Não tem nada"
       }
     },
     "enter": "Connect & enter →",
-    "tryAnother": "↺ Experimenta outra carteira",
-    "stepsLabel": "O que a porta faz",
+    "tryAnother": "↺ Tentar outra carteira",
+    "stepsLabel": "O que o gate faz",
     "steps": [
       {
-        "label": "Provar o controlo",
-        "desc": "A carteira assina uma mensagem única. Sem palavra-passe, sem conta — a assinatura prova que detens a chave."
+        "label": "Prova controlo",
+        "desc": "A carteira assina uma mensagem de utilização única. Sem palavra-passe, sem conta — a assinatura prova que controlas o endereço."
       },
       {
-        "label": "Ler a blockchain",
-        "desc": "A porta pergunta ao contrato de adesão: quantos tokens detém este endereço? Uma leitura gratuita — sem transação, sem gas."
+        "label": "Lê a chain",
+        "desc": "O gate pergunta ao contrato de membership: quantos tokens este endereço tem? Uma leitura gratuita, sem transação."
       },
       {
         "label": "Decide",
-        "desc": "Saldo ≥ 1 → a porta abre. Caso contrário → acesso negado. O conteúdo em si permanece num servidor comum."
+        "desc": "Saldo ≥ 1 → a porta abre. Caso contrário → negado. O conteúdo em si fica num servidor comum."
       }
     ],
     "granted": "✓ Access granted — welcome, member",
     "deniedWrong": "✗ Denied — that token is from another collection",
     "deniedEmpty": "✗ Denied — no membership token in this wallet",
     "idle": "Escolhe uma carteira e clica em entrar",
-    "noteLabel": "Porque é que as empresas gostam disto:",
-    "noteBody": " não há base de dados de clientes para violar, uma adesão que os clientes podem revender, e uma só chave que funciona em todos os parceiros que leem o mesmo contrato."
+    "noteLabel": "Porque as empresas gostam:",
+    "noteBody": " sem base de dados de clientes a violar, membership que os clientes podem revender, e uma chave que funciona em qualquer plataforma que leia a chain."
   },
   "nftHonest": {
     "heading": "A História Honesta dos NFTs",
@@ -1330,38 +1330,38 @@
     "lessonLabel": "Lição: ",
     "cards": [
       {
-        "title": "Os royalties nunca foram impostos pela blockchain",
-        "body": "O ERC-2981 apenas declara um royalty; é o marketplace que decide se o paga. Quando a Blur competiu com royalties a zero (2022), a OpenSea tornou-os opcionais (2023). O rendimento de royalties dos criadores caiu mais de 90% face ao pico do início de 2022.",
-        "lesson": "Um modelo de negócio que depende de os marketplaces se voluntariarem para pagar não é imposto por código."
+        "title": "As royalties nunca foram aplicadas pela chain",
+        "body": "O ERC-2981 apenas declara uma royalty; o mercado decide se a paga. Quando a Blur competiu sem royalties, a maioria dos artistas perdeu o rendimento de um dia para o outro.",
+        "lesson": "Um modelo de negócio que depende de os mercados voluntariamente pagarem não é aplicado por código."
       },
       {
         "title": "O volume foi inflacionado por wash trading",
-        "body": "Vender um token a ti próprio a partir de uma segunda carteira inflaciona os \"floor prices\" e cultiva recompensas em tokens do marketplace. Os analistas estimam que dezenas de milhares de milhões de dólares do volume de NFT reportado em 2022 foram wash trades.",
-        "lesson": "Os dados on-chain são transparentes — mas transparente não é o mesmo que verdadeiro. Lê o volume como qualquer número não auditado."
+        "body": "Vender um token a ti mesmo de uma segunda carteira bombeia 'preços de piso' e faz farming de recompensas de mercado.",
+        "lesson": "Os dados on-chain são transparentes — mas transparente não é o mesmo que verdadeiro. Lê o volume como um auditor."
       },
       {
         "title": "A maior parte do ativo não está on-chain",
-        "body": "O token está on-chain; a imagem ou ficheiro fica normalmente num servidor ou no IPFS, referenciado por um link. Se o anfitrião desaparecer, o token aponta para nada.",
+        "body": "O token está on-chain; a imagem ou ficheiro normalmente fica num servidor ou IPFS, referenciado por um URL.",
         "lesson": "Pergunta o que o token realmente controla: um direito, um acesso, um registo — ou um URL."
       },
       {
         "title": "O que sobreviveu",
         "body": "Ticketing, provenance twins, credentials and token-gating — uses where the token is a key, not a speculation. Quiet, unglamorous, and still running.",
-        "lesson": "A utilidade que não depende de o preço subir é a utilidade que perdura."
+        "lesson": "A utilidade que não depende do preço a subir é a utilidade que dura."
       }
     ],
     "stats": [
       {
         "value": "~$25B → uma fração",
-        "label": "Volume de negociação de NFT, pico de 2021 vs 2023"
+        "label": "volume de trading de NFTs, pico 2021 vs 2023"
       },
       {
         "value": "−90%+",
-        "label": "Pagamentos de royalties a criadores face ao pico de 2022"
+        "label": "pagamentos de royalties de criadores desde o pico de 2022"
       },
       {
         "value": "15 meses",
-        "label": "Starbucks Odyssey: do lançamento ao encerramento"
+        "label": "Starbucks Odyssey: lançamento ao encerramento"
       }
     ]
   },
@@ -1420,231 +1420,231 @@
     "title": "Blocos de governação · Explora",
     "subtitle": "Clica num bloco. Uns copiam estruturas que qualquer empresa tem; outros só são possíveis em código. As DAOs reais combinam quatro ou cinco.",
     "mimicTag": "Imita o mundo real",
-    "newTag": "Só possível em código",
+    "newTag": "Apenas possível em código",
     "analogyLabel": "Equivalente no mundo real",
     "howLabel": "Como funciona",
     "exampleLabel": "Visto em",
     "riskLabel": "Atenção",
     "blocks": {
       "tokenVote": {
-        "name": "Voto ponderado por token",
-        "analogy": "Uma ação, um voto na assembleia geral",
-        "how": "Cada token de governação é um voto. Uma proposta é aprovada quando atinge um quórum e uma maioria — contados pelo contrato, não por um secretário.",
+        "name": "Votação ponderada por tokens",
+        "analogy": "Uma ação, um voto na AG",
+        "how": "Cada token de governação é um voto. Uma proposta passa quando ultrapassa um quórum e uma maioria.",
         "example": "Uniswap: os detentores de UNI votam; quórum de 40M UNI",
-        "risk": "As baleias dominam, e a participação é muitas vezes inferior a 10% dos tokens."
+        "risk": "As baleias dominam, e a participação costuma ser inferior a 10% dos tokens."
       },
       "multisig": {
         "name": "Carteira multisig",
-        "analogy": "Uma conta bancária que exige as assinaturas de 3 de 5 administradores",
-        "how": "Os fundos só se movem quando M de N chaves nomeadas aprovam. Usado para tesourarias, poderes de emergência e chaves de administração.",
-        "example": "A maioria das tesourarias de DAO está num multisig Safe",
+        "analogy": "Uma conta bancária que precisa da assinatura de 3 de 5 diretores",
+        "how": "Os fundos movem-se apenas quando M de N chaves nomeadas aprovam. Usado para tesouros, poderes de emergência e operações diárias.",
+        "example": "A maioria dos tesouros de DAO fica numa multisig Safe",
         "risk": "Os signatários são pessoas identificáveis — pressão, chaves perdidas, conluio."
       },
       "nested": {
         "name": "Multisigs aninhados e sub-DAOs",
         "analogy": "Uma holding com subsidiárias — mas cada camada é código",
-        "how": "Um signatário do multisig principal pode ser, ele próprio, um multisig ou uma sub-DAO com o seu próprio voto. Os orçamentos fluem para baixo; a responsabilização flui para cima — tudo on-chain.",
-        "example": "Core Units e SubDAOs da MakerDAO · Arbitrum Security Council (9 de 12)",
-        "risk": "A complexidade esconde o poder; poucos membros conseguem mapear quem controla o quê."
+        "how": "Um signatário na multisig principal pode ser ele próprio uma multisig ou um sub-DAO com o seu próprio voto. Os orçamentos fluem de camada em camada.",
+        "example": "MakerDAO Core Units & SubDAOs · Arbitrum Security Council (9 de 12)",
+        "risk": "A complexidade esconde poder; poucos membros conseguem mapear quem controla o quê."
       },
       "quadratic": {
-        "name": "Voto e financiamento quadráticos",
+        "name": "Votação e financiamento quadrático",
         "analogy": "Nenhum — 10 votos custam 100 créditos",
-        "how": "Emitir n votos custa n² tokens, por isso 10 000 tokens compram apenas 100 votos. Atenua a plutocracia — se cada votante for uma pessoa real.",
-        "example": "A Gitcoin Grants faz correspondência das pequenas doações de forma quadrática",
+        "how": "Lançar n votos custa n² tokens, por isso 10.000 tokens compram apenas 100 votos. Atenua a plutocracia — mas precisa de resistência a Sybil.",
+        "example": "O Gitcoin Grants faz corresponder pequenas doações de forma quadrática",
         "risk": "Ataques Sybil: dividir uma carteira em 100 para parecer 100 pessoas. Precisa de identidade (Gitcoin Passport)."
       },
       "timelock": {
         "name": "Timelock",
-        "analogy": "Um período de pré-aviso de 30 dias antes de uma alteração de regra",
-        "how": "Uma proposta aprovada só é executada após um atraso fixo, muitas vezes 24–72 horas. Os dissidentes podem sair; os atacantes não conseguem esvaziar uma tesouraria instantaneamente.",
-        "example": "Compound e Uniswap: Timelock de 2 dias · pausa GSM da MakerDAO",
-        "risk": "Abranda a resposta de emergência — razão pela qual muitas DAOs acrescentam um multisig guardião."
+        "analogy": "Um período de aviso de 30 dias antes de uma mudança de regra",
+        "how": "Uma proposta aprovada executa apenas após um atraso fixo, muitas vezes 24–72 horas. Os dissidentes podem sair antes.",
+        "example": "Compound & Uniswap: Timelock de 2 dias · Pausa GSM do MakerDAO",
+        "risk": "Atrasa a resposta de emergência — por isso muitas DAOs adicionam uma multisig guardiã."
       },
       "roles": {
-        "name": "Papéis, conselhos e guardiões",
-        "analogy": "Um conselho que pode atuar entre assembleias gerais; o veto de emergência de um CEO",
-        "how": "Os conselhos eleitos detêm poderes delimitados — pausa, subsídios, atualizações — segundo regras definidas pelo voto por token. O controlo de acesso dos contratos impõe quem pode fazer o quê.",
+        "name": "Funções, conselhos e guardiões",
+        "analogy": "Um conselho que pode agir entre AGs; o veto de emergência do CEO",
+        "how": "Conselhos eleitos detêm poderes delimitados — pausa, subsídios, atualizações — sob regras definidas pelos detentores de tokens.",
         "example": "Optimism Token House + Citizens' House · Aave Guardian",
-        "risk": "Recria a hierarquia que a DAO prometeu remover — a questão é se é transparente."
+        "risk": "Recria a hierarquia que a DAO prometia remover — a questão é se é transparente e tem prazo."
       },
       "ragequit": {
-        "name": "Rage-quit (direitos de saída)",
-        "analogy": "O mais próximo: resgatar uma participação num fundo — à velocidade do código",
-        "how": "Um membro que perde uma votação pode queimar as suas participações e levantar a sua fatia proporcional da tesouraria antes de a decisão ser executada.",
+        "name": "Rage-quit (direito de saída)",
+        "analogy": "Mais próximo: resgatar uma quota de fundo — à velocidade do código",
+        "how": "Um membro que perde um voto pode queimar as suas ações e levantar a sua fatia proporcional do tesouro — sem aprovação necessária.",
         "example": "Moloch DAO (2019) e os seus muitos forks",
-        "risk": "A tesouraria pode encolher subitamente; funciona melhor para grupos pequenos e alinhados."
+        "risk": "O tesouro pode encolher de repente; funciona melhor para grupos pequenos e alinhados."
       }
     }
   },
   "daoVote": {
     "title": "Simulador de poder de voto",
     "subtitle": "Cinco membros votam a mesma proposta. Muda a regra de contagem e vê quem ganha.",
-    "proposal": "Proposta: gastar 10% da tesouraria numa campanha de marketing",
+    "proposal": "Proposta: gastar 10% do tesouro numa campanha de marketing",
     "modeLabel": "Regra de contagem",
     "modes": {
       "token": {
         "name": "1 token = 1 voto",
-        "lesson": "O capital decide. Defensável quando a votação é sobre dinheiro em risco — mas uma baleia supera quatro membros em votos."
+        "lesson": "O capital decide. Defensável quando o voto é sobre dinheiro em risco — mas uma baleia supera mil utilizadores."
       },
       "quadratic": {
         "name": "Quadrático (√ tokens)",
-        "lesson": "Atenua a baleia — mas só se cada carteira for uma pessoa distinta. Divide a baleia em 100 carteiras e ela volta a ganhar (o problema Sybil)."
+        "lesson": "Atenua a baleia — mas apenas se cada carteira for uma pessoa distinta. Divide a baleia em 100 carteiras e é como 100 pessoas."
       },
       "person": {
         "name": "1 pessoa = 1 voto",
-        "lesson": "Igualitário — mas precisa de prova de personalidade, e um membro com 50 tokens pesa mais do que um com 5000."
+        "lesson": "Igualitário — mas precisa de prova de identidade, e um membro com 50 tokens supera um com 1."
       }
     },
     "voters": [
       {
-        "name": "Whale",
+        "name": "Baleia",
         "role": "investidor inicial"
       },
       {
-        "name": "Fund",
+        "name": "Fundo",
         "role": "delegado de VC"
       },
       {
         "name": "Membro C",
-        "role": "contribuidor ativo"
+        "role": "colaborador ativo"
       },
       {
         "name": "Membro D",
-        "role": "user"
+        "role": "utilizador"
       },
       {
         "name": "Membro E",
-        "role": "recém-chegado"
+        "role": "novo membro"
       }
     ],
     "tokensLabel": "{{count}} tokens",
     "yes": "Yes",
     "no": "No",
-    "resultLabel": "Result",
+    "resultLabel": "Resultado",
     "passes": "✓ Aprovada",
-    "fails": "✗ Rejeitada",
+    "fails": "✗ Reprovada",
     "votesFor": "for",
-    "votesAgainst": "against",
+    "votesAgainst": "contra",
     "clickHint": "Clica num membro para inverter o seu voto",
-    "lessonLabel": "Lesson"
+    "lessonLabel": "Lição"
   },
   "daoExamples": {
-    "heading": "DAOs reais: o que funciona",
-    "subtitle": "Três organizações que funcionam há anos. Repara em quanta governação acontece em fóruns e em multisigs, não apenas na votação.",
-    "brokeHeading": "DAOs reais: o que falhou",
-    "brokeSubtitle": "Duas organizações que juntaram dinheiro depressa e falharam no que veio a seguir.",
+    "heading": "DAOs Reais: o que funciona",
+    "subtitle": "Três organizações que funcionam há anos. Nota a quantidade de governação que acontece em fóruns e chats — o on-chain é apenas a última etapa.",
+    "brokeHeading": "DAOs Reais: o que falhou",
+    "brokeSubtitle": "Duas organizações que reuniram dinheiro rapidamente e falharam no que veio a seguir.",
     "whatLabel": "O que faz",
     "structureLabel": "Como está estruturada",
-    "lessonLabel": "Lesson",
+    "lessonLabel": "Lição",
     "items": [
       {
         "name": "MakerDAO → Sky",
         "tag": "✅ Running since 2017",
         "stat": "stablecoin DAI",
-        "what": "Emite a stablecoin DAI (e agora a USDS); os detentores de tokens definem as regras de garantia e as taxas de juro.",
-        "structure": "Voto por token → \"spell\" executivo → timelock GSM. As Core Units e as SubDAOs gerem as operações; existe um Emergency Shutdown como último recurso.",
-        "lesson": "A DAO de DeFi mais antiga mostra que a governação pode funcionar — e que tende para delegados profissionais e estruturas complexas."
+        "what": "Emite a stablecoin DAI (e agora USDS); os detentores de tokens definem regras de colateral e taxas de juro através de propostas de governação.",
+        "structure": "Voto de token → 'feitiço' executivo → GSM timelock. Core Units e SubDAOs gerem operações; um Emergency Shutdown permanece.",
+        "lesson": "A DAO de DeFi com maior duração mostra que a governação pode funcionar — e que deriva para a profissionalização com o tempo."
       },
       {
         "name": "Uniswap DAO",
         "tag": "✅ Slow but alive",
         "stat": "UNI · 2020",
-        "what": "Governa o protocolo Uniswap e uma tesouraria em UNI de milhares de milhões de dólares.",
-        "structure": "Sondagem de temperatura no Snapshot → voto on-chain (quórum de 40M UNI) → Timelock de 2 dias. A maior parte dos UNI está delegada em algumas dezenas de delegados.",
-        "lesson": "Anos de debate sobre ativar um \"fee switch\" do protocolo mostram quão lenta e política pode ser a governação por token."
+        "what": "Governa o protocolo Uniswap e um tesouro UNI de vários mil milhões de dólares.",
+        "structure": "Verificação de temperatura Snapshot → voto on-chain (quórum 40M UNI) → Timelock de 2 dias. A maior parte do UNI é delegada a poucos delegados.",
+        "lesson": "Anos de debate sobre ativar um 'fee switch' de protocolo mostram como a governação de tokens pode ser lenta e política."
       },
       {
         "name": "Gitcoin",
         "tag": "✅ New mechanism at work",
-        "stat": "Subsídios desde 2019",
-        "what": "Financia projetos de código aberto e de bens públicos através de rondas comunitárias — dezenas de milhões de dólares distribuídos.",
-        "structure": "Financiamento quadrático: muitas pequenas doações atraem mais correspondência do que um único cheque grande. A Gitcoin Passport combate identidades falsas.",
-        "lesson": "Uma regra de financiamento impossível de aplicar sem código — e uma luta contínua e em curso contra ataques Sybil."
+        "stat": "Grants desde 2019",
+        "what": "Financia projetos de código aberto e bens públicos através de rondas comunitárias — dezenas de milhões de dólares distribuídos.",
+        "structure": "Financiamento quadrático: muitas pequenas doações atraem mais correspondência do que um grande cheque. O Gitcoin Passport combate os ataques Sybil.",
+        "lesson": "Uma regra de financiamento impossível de executar sem código — e uma luta contínua contra a manipulação."
       },
       {
         "name": "ConstitutionDAO",
         "tag": "⚠️ Coordination win, governance gap",
-        "stat": "~$47M numa semana",
-        "what": "Em nov. 2021, mais de 17 000 pessoas juntaram ~$47M em ETH em menos de uma semana para licitar por um exemplar raro da Constituição dos EUA na Sotheby's.",
-        "structure": "Um multisig guardava os fundos; os contribuidores receberam tokens PEOPLE. Nenhum plano para a custódia do documento — nem para o caso de perder.",
-        "lesson": "Superados na licitação por um único bilionário. Os reembolsos custaram aos pequenos doadores mais em gas do que tinham dado. A coordenação funcionou; a governação e as operações não."
+        "stat": "~$47M em uma semana",
+        "what": "Em Nov 2021, 17.000+ pessoas reuniram ~$47M em ETH em menos de uma semana para licitar uma rara cópia da Constituição dos EUA.",
+        "structure": "Uma multisig guardava os fundos; os contribuintes receberam tokens PEOPLE. Sem plano para custódia do documento se a licitação fosse bem-sucedida.",
+        "lesson": "Superada por um único milionário. Os reembolsos custaram aos pequenos doadores mais em gas do que tinham dado."
       },
       {
         "name": "The DAO (2016)",
         "tag": "❌ The original failure",
         "stat": "$150M → $60M drenados",
-        "what": "Um fundo de capital de risco financiado por crowdfunding e gerido inteiramente por contrato — o maior crowdfund da sua época.",
-        "structure": "Voto por token nos investimentos; uma função \"split\" com um bug de reentrancy e sem botão de pausa.",
-        "lesson": "Drenada de $60M; a Ethereum fez um hard fork para o desfazer. História completa na Secção 4 — Três Lições."
+        "what": "Um fundo de capital de risco financiado por multidão e gerido inteiramente por contrato — o maior crowdfunding da época.",
+        "structure": "Voto de token em investimentos; uma função 'split' com um bug de reentrância e sem botão de pausa.",
+        "lesson": "Drenado de $60M; o Ethereum fez um hard fork para o desfazer. História completa na Secção 4 — Três Lições."
       }
     ],
-    "legalLabel": "O estatuto legal não está definido:",
-    "legalBody": " O Wyoming reconhece as DAO LLCs (2021), mas um tribunal dos EUA tratou os votantes de tokens da Ooki DAO como membros de uma associação não constituída — pessoalmente expostos às suas responsabilidades (2022–23). A maioria das DAOs sérias emparelha agora os contratos com um encapsulamento legal."
+    "legalLabel": "O estatuto legal está por definir:",
+    "legalBody": " O Wyoming reconhece DAO LLCs (2021), mas um tribunal dos EUA tratou os detentores de tokens da Ooki DAO como membros responsáveis."
   },
   "tradelens": {
     "kicker": "Case Study 06 — Shipping · ❌ Shut down",
     "heading": "TradeLens: Maersk × IBM",
-    "subtitle": "Uma plataforma global de dados de transporte marítimo com investidores de referência — descontinuada em 2023 ao fim de cinco anos. A tecnologia funcionou; o modelo de negócio não.",
+    "subtitle": "Uma plataforma global de dados de transporte com apoiantes de topo — descontinuada em 2023 após cinco anos.",
     "problemBodyA": "Mover um contentor envolve ",
     "problemBodyStrong": "dezenas de organizações",
     "problemBodyB": " e um rasto de papel que mal mudou em décadas:",
     "problemPoints": [
-      "Conhecimentos de embarque, certificados e formulários alfandegários enviados por correio ou email entre transportadores, portos, transitários e bancos",
-      "Sem uma visão partilhada de onde está a carga ou os seus documentos",
+      "Conhecimentos de Embarque, certificados e formulários alfandegários enviados por correio ou email entre transportadoras, portos e agentes",
+      "Sem visão partilhada de onde estão a carga ou os seus documentos",
       "As discrepâncias levam dias de telefonemas a reconciliar",
-      "A fraude e os documentos perdidos são rotina"
+      "Fraude e documentos perdidos são rotina"
     ],
-    "problemCostLabel": "Stakes:",
-    "problemCostBody": "A documentação está estimada em até um quinto do custo de movimentar mercadorias",
-    "solutionBodyA": "Em 2018, a Maersk e a IBM lançaram ",
+    "problemCostLabel": "O que está em jogo:",
+    "problemCostBody": "A documentação estimada em até um quinto do custo de mover bens",
+    "solutionBodyA": "Em 2018 a Maersk e a IBM lançaram ",
     "solutionBodyStrong": "TradeLens",
-    "solutionBodyB": " na Hyperledger Fabric — um livro-razão permissionado partilhado por todo o ecossistema comercial:",
+    "solutionBodyB": " no Hyperledger Fabric — um livro-razão com permissão partilhado por todo o ecossistema comercial:",
     "solutionPoints": [
-      "Eventos de expedição e documentos publicados uma só vez, visíveis para todas as partes autorizadas",
-      "Conhecimentos de embarque eletrónicos e declarações alfandegárias na mesma plataforma",
-      "Mais de 100 organizações aderiram, incluindo vários dos maiores transportadores do mundo",
-      "Tecnicamente sólida, bem financiada, ativa em produção"
+      "Eventos e documentos de envio publicados uma vez, visíveis a cada parte autorizada",
+      "Conhecimentos de Embarque eletrónicos e declarações alfandegárias na mesma plataforma",
+      "100+ organizações aderiram, incluindo várias das maiores transportadoras mundiais",
+      "Tecnicamente sólida, bem financiada, em produção"
     ],
-    "solutionFlow": "Evento registado uma vez → partilhado com todas as partes → os documentos acompanham a carga",
+    "solutionFlow": "Evento registado uma vez → partilhado com todas as partes → documentos seguem a carga",
     "happenedPoints": [
-      "Nov. 2022: a Maersk e a IBM anunciam a descontinuação; a plataforma é encerrada no início de 2023",
-      "Razão oficial: \"não atingiu o nível de viabilidade comercial necessário\"",
-      "Os transportadores rivais estavam relutantes em alimentar com dados uma plataforma detida pelo seu maior concorrente",
-      "O valor exigia uma participação quase universal — um problema de efeito de rede e de propriedade, não um problema de tecnologia"
+      "Nov 2022: Maersk e IBM anunciam descontinuação; a plataforma é encerrada no início de 2023",
+      "Razão oficial: 'não atingiu o nível de viabilidade comercial necessária'",
+      "As transportadoras rivais relutavam em alimentar dados a uma plataforma com a marca do seu maior concorrente",
+      "O valor requeria participação quase universal — um problema de efeitos de rede e propriedade, não de tecnologia"
     ],
     "lessonLabel": "A lição:",
-    "lessonBody": " uma blockchain de consórcio só é tão útil quanto os rivais dispostos a aderir. Quem é dono da plataforma decide quem a adota — compara com a GSBN, detida conjuntamente por transportadores e operadores portuários, que continua a funcionar."
+    "lessonBody": " uma chain de consórcio é apenas tão útil quanto os rivais dispostos a aderir. Quem é dono da plataforma importa tanto quanto o que ela faz."
   },
   "keyPoints": {
     "s3-industries-intro": "Every winning use case here replaces a slow, paid-for middleman with a shared rule — look for that pattern first.",
     "s3-defi-intro": "O DeFi substitui o banco ou a câmara de compensação por um contrato que liquida quando as suas condições são cumpridas.",
-    "s3-defi-real": "Trocar, emprestar, pagar: cada tarefa que um banco faz já corre como um contrato que qualquer pessoa pode chamar.",
+    "s3-defi-real": "Troca, empresta, paga: cada trabalho que um banco faz já corre como um contrato que qualquer um pode chamar.",
     "s3-defi-amm": "Price comes from a formula, not a market maker — big trades move it, so liquidity depth is the product.",
     "s3-defi-stablecoins": "The most-used thing on Ethereum is a dollar — and every stablecoin design is a bet on what backs it.",
     "s3-defi-prosCons": "DeFi removes the bank but not the risk — it moves risk into code, collateral and the people holding the admin keys.",
-    "s3-nft-intro": "Um NFT é um token único cujo dono fica registado on-chain, por isso a posse pode ser provada e transferida sem o emissor.",
+    "s3-nft-intro": "Um NFT é um token único cujo proprietário é registado on-chain, por isso a propriedade pode ser provada e transferida sem intermediário.",
     "s3-nft-real": "The NFT only controls ownership — the game servers, the artwork and the marketplace are still run by companies.",
-    "s3-nft-prosCons": "A posse que podes provar e revender é uma novidade; a procura pelo ativo não é garantida pela blockchain.",
+    "s3-nft-prosCons": "A propriedade que podes provar e revender é nova; a procura pelo ativo não é garantida pela blockchain.",
     "s3-nft-utility": "Think of an NFT as a key, not a picture — tickets, memberships and credentials are where the utility is.",
-    "s3-nft-gate": "Um cartão de membro que o clube não pode revogar em segredo e que podes revender.",
+    "s3-nft-gate": "Um cartão de membro que o clube não pode revogar secretamente e que podes revender.",
     "s3-nft-honest": "Royalties, floor prices and 'community' were promises by marketplaces and founders — only what the contract enforces survived.",
     "s3-dao-intro": "Code can enforce the rules, but people still choose the rules — governance design is the product.",
     "s3-dao-structures": "Each building block trades speed for legitimacy — a multisig moves fast, a token vote looks fair, a timelock protects both.",
-    "s3-dao-vote": "Pergunta quem detém o poder após o lançamento — não quem prometeu o quê antes dele.",
+    "s3-dao-vote": "Pergunta quem tem o poder após o lançamento — não quem prometeu o quê antes.",
     "s3-dao-examples": "Successful DAOs manage billions with a small active group — low turnout and whale votes are the norm, not the exception.",
-    "s3-dao-broke": "Juntar dinheiro é a parte fácil; decidir, guardar e desfazer com segurança é onde as DAOs falham.",
-    "s3-dao-prosCons": "Uma DAO compra transparência e participação global ao custo da velocidade, da clareza legal e da superfície de ataque.",
+    "s3-dao-broke": "Reunir dinheiro é a parte fácil; decidir, guardar e desfazê-lo em segurança é onde as DAOs falham.",
+    "s3-dao-prosCons": "Uma DAO compra transparência e participação global ao custo de velocidade, clareza legal e ataques de manipulação.",
     "s3-rwa-spectrum": "The simpler the legal claim, the easier the token — treasuries went first, real estate and infrastructure come last.",
-    "s3-rwa-real": "A BlackRock e um registo predial nacional estão on-chain porque o tempo de liquidação e o custo de reconciliação são mensuráveis.",
+    "s3-rwa-real": "A BlackRock e um registo nacional predial estão on-chain porque o tempo de liquidação e a reconciliação custam dinheiro real.",
     "s3-rwa-prosCons": "A token moves in seconds; the legal title it represents still moves at the speed of the law — the wrapper is the risk.",
     "s3-sc-provenance": "The chain proves who recorded what and when — it cannot prove the goods are what the record says.",
     "s3-sc-real": "LVMH, Carrefour and GSBN work because rivals agreed to share one record — the hard part was the consortium, not the code.",
     "s3-sc-prosCons": "Traceability pays when recalls, counterfeits or paperwork are expensive — and only if every partner actually uploads.",
-    "s3-cert-howitworks": "Armazena a impressão digital, não o documento: o hash prova que o registo está inalterado, e o contrato que o escreveu prova quem o emitiu.",
+    "s3-cert-howitworks": "Guarda a impressão digital, não o documento: o hash prova que o registo não foi alterado, e o timestamp prova quando foi criado.",
     "s3-cert-real": "Estonia, MIT and the luxury brands use the chain for one thing: letting anyone verify a record without calling the issuer.",
-    "s3-cert-prosCons": "A verificação torna-se instantânea e gratuita; a honestidade do emissor ao criar o registo continua a ser o ponto fraco.",
-    "s3-case-gallery": "Cinco implementações em produção partilham um padrão: muitas partes, um registo partilhado, e um custo mensurável que desapareceu.",
+    "s3-cert-prosCons": "A verificação torna-se instantânea e gratuita; a honestidade do emitente ao criar o registo ainda é um pressuposto.",
+    "s3-case-gallery": "Cinco implementações em produção partilham um padrão: muitas partes, um registo partilhado, e um resultado mensurável no processo antigo.",
     "s3-tradelens": "Great technology, wrong owner — rivals would not join a platform run by their biggest competitor.",
     "s3-exercise": "Pain point, parties, trigger, output, risk — if you can't fill all five in a sentence each, it isn't a smart-contract brief yet."
   }

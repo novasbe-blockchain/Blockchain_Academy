@@ -1,6 +1,6 @@
 {
   "chapters": {
-    "s0-recap": "↩ Recapitulação",
+    "s0-recap": "↩ Revisão",
     "s0-types": "Tipos de Blockchain",
     "s0-spectrum": "O Espectro",
     "s0-sorter": "🧩 Quem pode escrever?",
@@ -9,96 +9,96 @@
   },
   "title": {
     "sectionNumber": "SECÇÃO 00",
-    "title": "Recap",
-    "subtitle": "Seis coisas que já conheces, uma ideia nova: o espectro permissionada vs permissionless"
+    "title": "Revisão",
+    "subtitle": "Seis coisas que já sabes, uma ideia nova: o espectro com/sem permissão"
   },
-  "recapBadge": "↩ Recapitulação · de Blockchain Fundamentals",
+  "recapBadge": "↩ Revisão · de Fundamentos de Blockchain",
   "recap": {
-    "heading": "Recapitulação em pontos-chave",
-    "subtitle": "O fio condutor de Fundamentals para este curso. Cada linha remete para onde o aprendeste.",
-    "refPrefix": "↩ Fundamentals",
+    "heading": "Revisão em pontos-chave",
+    "subtitle": "O fio condutor de Fundamentos até este curso. Cada linha aponta para onde aprendeste isto.",
+    "refPrefix": "↩ Fundamentos",
     "items": [
       {
         "ref": "Prologue",
-        "text": "O problema da confiança: estranhos precisam de um único registo em que todos acreditem, sem um árbitro que possa fazer batota ou desaparecer."
+        "text": "O problema da confiança: estranhos precisam de um registo em que todos acreditem, sem árbitro."
       },
       {
         "ref": "§1",
-        "text": "Um ledger partilhado de blocos encadeados por hash, copiado para cada participante, torna esse registo à prova de adulteração."
+        "text": "Um livro-razão partilhado de blocos em hash encadeados, copiado a cada participante, torna a adulteração computacionalmente impossível."
       },
       {
         "ref": "§1",
-        "text": "A descentralização tem a ver com quem controla — quem pode alterar ou censurar o registo. A forma da rede é uma questão separada."
+        "text": "Descentralização é sobre quem controla — quem pode alterar ou censurar o registo. O design decide isso."
       },
       {
         "ref": "§2",
-        "text": "O Bitcoin foi a primeira chain permissionless: fornecimento fixo, Proof of Work, ninguém a quem pedir permissão."
+        "text": "O Bitcoin foi a primeira chain sem permissão: fornecimento fixo, Prova de Trabalho, ninguém que possa ser banido."
       },
       {
         "ref": "§2",
-        "text": "O Bitcoin não consegue executar programas — a sua linguagem de scripting é deliberadamente limitada a mover valor."
+        "text": "O Bitcoin não consegue correr programas — o seu scripting é deliberadamente limitado a mover valor."
       },
       {
         "ref": "§3",
-        "text": "O Ethereum acrescentou smart contracts, contas, gas e tokens — uma plataforma programável."
+        "text": "O Ethereum adicionou smart contracts, contas, gas e tokens — uma plataforma programável construída sobre os mesmos princípios."
       }
     ],
     "nextLabel": "Novo nesta secção",
     "next": [
-      "Espectro permissionada ↔ permissionless",
+      "Espectro com permissão ↔ sem permissão",
       "Chains de consórcio",
-      "A pergunta recorrente: este problema justifica uma blockchain?"
+      "A pergunta recorrente: este problema merece uma blockchain?"
     ],
-    "keyPoint": "Tudo até agora foi uma família de plataformas — agora comparamos plataformas."
+    "keyPoint": "Tudo até agora era uma família de plataformas — agora comparamos plataformas."
   },
   "types": {
     "title": "Tipos de Blockchain",
-    "featureLabel": "Criteria",
-    "option1Label": "Pública Permissionless",
-    "option2Label": "Consórcio / Semiprivada",
-    "option3Label": "Privada Permissionada",
+    "featureLabel": "Critério",
+    "option1Label": "Pública Sem Permissão",
+    "option2Label": "Consórcio / Semi-privada",
+    "option3Label": "Privada Com Permissão",
     "items": [
       {
         "feature": "Quem pode ler?",
-        "option1": "Qualquer pessoa — ledger totalmente público",
+        "option1": "Qualquer um — livro-razão totalmente público",
         "option2": "Apenas participantes autorizados",
         "option3": "Restrito à organização"
       },
       {
         "feature": "Quem pode transacionar?",
-        "option1": "Qualquer pessoa com uma carteira",
+        "option1": "Qualquer um com uma carteira",
         "option2": "Membros verificados do consórcio",
         "option3": "Funcionários / partes aprovadas"
       },
       {
         "feature": "Quem valida?",
-        "option1": "Qualquer nó (mineiros/validadores)",
-        "option2": "Nós pré-selecionados do consórcio",
+        "option1": "Qualquer nó (miners/validadores)",
+        "option2": "Nós de consórcio pré-selecionados",
         "option3": "Autoridade central ou nós internos"
       },
       {
-        "feature": "Transparency",
+        "feature": "Transparência",
         "option1": "Total — cada tx visível",
         "option2": "Parcial — entre membros",
         "option3": "Mínima — apenas interna"
       },
       {
-        "feature": "Examples",
+        "feature": "Exemplos",
         "option1": "Bitcoin, Ethereum, Solana",
         "option2": "Quorum (JPMorgan), R3 Corda, Fabric multi-org",
         "option3": "Hyperledger Fabric (org única), chains privadas"
       }
     ],
     "governanceLabel": "Intuição de governação",
-    "governance": "Permissionada = membros conhecidos acordam as regras e podem corrigir erros. Permissionless = ninguém pode ser excluído e ninguém pode desfazer.",
-    "keyPoint": "Os três tipos diferem em quem pode ler, escrever e validar — não na criptografia subjacente."
+    "governance": "Com permissão = membros conhecidos concordam as regras e podem corrigir erros. Sem permissão = as regras são código e ninguém pode ser exceção.",
+    "keyPoint": "Os três tipos diferem em quem pode ler, escrever e validar — não na criptografia."
   },
   "spectrum": {
-    "heading": "Permissionless ↔ Permissionada: um espectro, não dois campos",
+    "heading": "Sem Permissão ↔ Com Permissão: um espectro, não dois campos",
     "subtitle": "Cada plataforma deste curso situa-se algures nesta linha. Duas perguntas de negócio posicionam um projeto: quem é admitido e quem precisa de ver o quê?",
-    "leftLabel": "Permissionless",
-    "leftSub": "qualquer pessoa pode aderir, ler e validar",
-    "rightLabel": "Permissioned",
+    "leftLabel": "Sem Permissão",
+    "leftSub": "qualquer um pode aderir, ler e validar",
+    "rightLabel": "Com Permissão",
     "rightSub": "apenas organizações conhecidas e verificadas",
     "markers": [
       "Bitcoin",
@@ -108,21 +108,21 @@
       "Chain privada — Fabric (org única)"
     ],
     "gainRight": {
-      "title": "Move-te para a direita e ganhas",
+      "title": "Mover para a direita e ganhares",
       "items": [
         "Privacidade — os concorrentes não veem os teus volumes ou preços",
         "Velocidade — milhares de transações por segundo, sem mining",
-        "Conformidade — identidades conhecidas, papéis auditáveis (KYC, RGPD)",
-        "Controlo — os membros acordam as regras e podem corrigir erros"
+        "Conformidade — identidades conhecidas, funções auditáveis (KYC, GDPR)",
+        "Controlo — os membros concordam as regras e podem corrigir erros"
       ]
     },
     "gainLeft": {
-      "title": "Move-te para a esquerda e ganhas",
+      "title": "Mover para a esquerda e ganhares",
       "items": [
-        "Acesso aberto — sem guardião; qualquer pessoa pode aderir ou construir",
+        "Acesso aberto — sem porteiro; qualquer um pode aderir ou construir",
         "Neutralidade — nenhum membro pode ser bloqueado ou removido",
         "Resistência à censura — regras aplicadas por código e economia",
-        "Efeitos de rede — utilizadores partilhados, liquidez e ferramentas"
+        "Efeitos de rede — utilizadores, liquidez e ferramentas partilhados"
       ]
     },
     "decision": {
@@ -130,15 +130,15 @@
       "items": [
         {
           "q": "Conheces — e podes responsabilizar legalmente — cada participante?",
-          "lean": "sim → tende para permissionada"
+          "lean": "sim → inclinar para com permissão"
         },
         {
-          "q": "Alguns dados têm de permanecer ocultos de alguns participantes?",
-          "lean": "sim → tende para permissionada"
+          "q": "Alguns dados têm de ficar ocultos de alguns participantes?",
+          "lean": "sim → inclinar para com permissão"
         },
         {
           "q": "O valor depende de qualquer pessoa no mundo poder aderir?",
-          "lean": "sim → tende para permissionless"
+          "lean": "sim → inclinar para sem permissão"
         }
       ]
     },
@@ -148,48 +148,48 @@
       "MSP identity",
       "channels"
     ],
-    "keyPoint": "Permissionada vs permissionless é uma questão de quem pode escrever, não da velocidade a que corre."
+    "keyPoint": "Com permissão vs sem permissão é uma questão de quem pode escrever, não de velocidade."
   },
   "usecases": {
-    "heading": "Este problema justifica uma blockchain?",
+    "heading": "Este problema merece uma blockchain?",
     "subtitle": "A pergunta que fazemos a cada plataforma deste curso. Fundamentals §3 cobriu as indústrias; esta é a checklist.",
     "use": {
       "title": "Usa uma blockchain quando…",
       "items": [
-        "Várias partes têm de partilhar um único registo e nenhuma delas é de confiança para o guardar sozinha",
-        "O registo tem de ser à prova de adulteração e auditável por terceiros",
-        "Um intermediário acrescenta custo ou atraso sem acrescentar confiança",
-        "As regras têm de correr automaticamente, ou nenhum participante pode ser excluível"
+        "Várias partes têm de partilhar um registo e nenhuma é de confiança para o manter sozinha",
+        "O registo tem de ser à prova de adulteração e auditável por externos",
+        "Um intermediário acrescenta custo ou demora sem acrescentar confiança",
+        "As regras têm de correr automaticamente, ou nenhum participante pode ser excluído"
       ]
     },
     "dontUse": {
       "title": "Não uses uma blockchain quando…",
       "items": [
-        "Uma organização controla todos os participantes — uma base de dados é mais barata e rápida",
+        "Uma organização controla cada participante — uma base de dados é mais barata e rápida",
         "Todas as partes já confiam numa parte central — um regulador, um banco, um registo",
-        "Os dados têm de permanecer privados e circular em grande volume — as chains públicas expõem tudo e são lentas",
-        "A verdade vive off-chain — uma blockchain não pode verificar aquilo que lhe é dito (o problema do oráculo)"
+        "Os dados têm de ser privados e mover-se em grande volume — chains públicas expõem tudo",
+        "A verdade vive fora da chain — uma blockchain não pode verificar o que lhe dizem (o problema do oráculo)"
       ]
     },
-    "keyPoint": "Pergunta a cada plataforma: este problema justifica uma blockchain e, se sim, qual?"
+    "keyPoint": "Pergunta de cada plataforma: este problema merece uma blockchain, e se sim, qual?"
   },
   "takeaways": {
-    "title": "Secção 00 — Conclusões",
+    "title": "Secção 00 — Pontos-Chave",
     "items": [
-      "O Bitcoin e o Ethereum são ambos chains públicas e permissionless: uma família de plataformas",
-      "Permissionada ↔ permissionless é um espectro, definido por quem pode escrever e validar",
-      "Mover-se para permissionada troca o acesso aberto por privacidade, controlo e conformidade",
-      "Membros conhecidos podem acordar regras e corrigir erros; numa chain permissionless ninguém pode ser excluído e ninguém pode desfazer",
-      "As chains de consórcio permitem que concorrentes partilhem infraestrutura sem entregar o controlo a nenhum deles",
-      "Para cada plataforma, pergunta: este problema justifica uma blockchain e, se sim, qual?"
+      "Bitcoin e Ethereum são ambas chains públicas sem permissão: uma família de plataformas.",
+      "Com permissão ↔ sem permissão é um espectro, definido por quem pode escrever e validar.",
+      "Mover para com permissão troca acesso aberto por privacidade, controlo e conformidade.",
+      "Membros conhecidos podem concordar regras e corrigir erros; numa chain sem permissão ninguém pode.",
+      "Chains de consórcio permitem que concorrentes partilhem infraestrutura sem ceder controlo a um único dono.",
+      "Para cada plataforma, pergunta: este problema merece uma blockchain, e se sim, qual?"
     ]
   },
   "sorter": {
-    "heading": "Quem pode escrever neste ledger?",
-    "subtitle": "Arrasta cada cartão para um balde, ou toca num cartão e depois num balde. A pergunta: quem pode adicionar registos?",
+    "heading": "Quem pode escrever neste livro-razão?",
+    "subtitle": "Arrasta cada cartão para um grupo, ou toca num cartão e depois num grupo.",
     "cardsLabel": "Cartões a ordenar",
-    "dropHint": "Larga aqui",
-    "reset": "↺ Repor",
+    "dropHint": "Largar aqui",
+    "reset": "↺ Reiniciar",
     "scorePrefix": "Pontuação: ",
     "scorePerfect": " — Tudo correto.",
     "scoreGreat": " — Quase lá.",
@@ -197,13 +197,13 @@
     "buckets": [
       {
         "id": "permissionless",
-        "label": "Permissionless",
-        "hint": "qualquer pessoa pode escrever e validar"
+        "label": "Sem Permissão",
+        "hint": "qualquer um pode escrever e validar"
       },
       {
         "id": "permissioned",
-        "label": "Permissioned",
-        "hint": "só membros verificados escrevem"
+        "label": "Com Permissão",
+        "hint": "apenas membros verificados escrevem"
       },
       {
         "id": "none",
@@ -215,35 +215,35 @@
       {
         "id": "bitcoin",
         "label": "Bitcoin",
-        "why": "Qualquer pessoa com uma carteira pode enviar, e qualquer pessoa pode operar um nó ou minerar — nenhum guardião decide quem escreve."
+        "why": "Qualquer um com uma carteira pode enviar, e qualquer um pode correr um nó ou minar — sem porteiro."
       },
       {
         "id": "bank",
-        "label": "O ledger central de um banco",
-        "why": "Uma única instituição é dona dele e edita-o. Um único escritor precisa de uma base de dados bem gerida, não de uma blockchain."
+        "label": "Livro-razão central de um banco",
+        "why": "Uma instituição detém e edita. Um único escritor precisa de uma base de dados bem gerida, não de uma blockchain."
       },
       {
         "id": "fabric",
         "label": "Consórcio Hyperledger",
-        "why": "Várias organizações conhecidas escrevem, cada uma com um certificado emitido ao abrigo das regras do consórcio — permissionada."
+        "why": "Várias organizações conhecidas escrevem, cada uma com certificado emitido pela CA do consórcio."
       },
       {
         "id": "ethereum",
         "label": "Ethereum",
-        "why": "Qualquer pessoa pode fazer deploy de um contrato ou validar fazendo staking de ETH — aberto ao mundo, como o Bitcoin."
+        "why": "Qualquer um pode implementar um contrato ou validar fazendo staking de ETH — aberto ao mundo, como o Bitcoin."
       },
       {
         "id": "sap",
-        "label": "A base de dados SAP de uma empresa",
-        "why": "Um sistema interno com um único dono, não partilhado com ninguém que desconfie da empresa — uma base de dados."
+        "label": "Base de dados SAP de uma empresa",
+        "why": "Um sistema interno com um dono, partilhado com ninguém que desconfie da empresa — a base de dados é a escolha certa."
       },
       {
         "id": "cbdc",
-        "label": "Uma CBDC (moeda digital de banco central)",
-        "why": "O banco central decide quem opera os nós e quem pode emitir. Pilotos como o euro digital usam um ledger permissionado — alguns dispensam totalmente a blockchain."
+        "label": "Uma CBDC (moeda digital do banco central)",
+        "why": "O banco central decide quem corre nós e quem pode emitir. É com permissão por design."
       }
     ],
-    "keyPoint": "Se uma organização controla todos os escritores, não precisas de uma blockchain — precisas de uma base de dados.",
-    "wrongHint": "Não é bem — arrasta-o para outro balde."
+    "keyPoint": "Se uma organização controla cada escritor, não precisas de uma blockchain — precisas de uma base de dados.",
+    "wrongHint": "Não é bem assim — arrasta para outro grupo."
   }
 }

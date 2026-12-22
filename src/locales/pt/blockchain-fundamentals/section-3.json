@@ -9,29 +9,29 @@
   "chapters": {
     "s3-ethereum": "Ethereum",
     "s3-smartcontract": "Smart Contracts",
-    "s3-accounts": "Accounts",
-    "s3-limits": "Limits",
+    "s3-accounts": "Contas",
+    "s3-limits": "Limitações",
     "s3-gas": "Gas",
     "s3-gas-why": "Porquê o Gas",
     "s3-defi": "DeFi",
     "s3-nfts": "NFTs",
     "s3-daos": "DAOs",
     "s3-tokens": "Tokens",
-    "s3-tokens-sort": "Classificador de Tokens",
+    "s3-tokens-sort": "Ordenador de Tokens",
     "s3-usecases-trust": "Confiança sem Intermediários",
-    "s3-usecases-provenance": "Provenance",
-    "s3-usecases-coord": "Coordination",
+    "s3-usecases-provenance": "Proveniência",
+    "s3-usecases-coord": "Coordenação",
     "s3-ecosystem": "Ecossistema Web3",
     "s3-web3": "Web1 → Web3",
     "s3-dapp": "App vs dApp",
     "s3-ethics": "Ética",
-    "s3-ethics-control": "Bom vs Controlo",
+    "s3-ethics-control": "Bem vs Controlo",
     "s3-future": "Tendências Futuras",
     "s3-discussion": "Discussão",
     "s3-quiz": "Quiz",
     "s3-takeaways": "Conclusões",
     "s3-recap": "Muro de Conhecimento",
-    "s3-assignment": "Assignment"
+    "s3-assignment": "Trabalho"
   },
   "title": {
     "sectionNumber": "SECÇÃO 03",
@@ -39,70 +39,70 @@
     "subtitle": "Aplicações, ecossistema, evolução da web, e o futuro da tecnologia descentralizada"
   },
   "peek": {
-    "label": "Sessão posterior →"
+    "label": "Sessão seguinte →"
   },
   "keyPoint": {
     "label": "Ponto-chave"
   },
   "techHint": {
-    "label": "Nos bastidores →",
-    "target": "Platforms §2",
-    "title": "A versão aprofundada está em Blockchain Platforms, Secção 2"
+    "label": "Sob o capô →",
+    "target": "Plataformas §2",
+    "title": "A versão aprofundada está em Plataformas de Blockchain, Secção 2"
   },
   "ethereum": {
-    "recapBadge": "Resumo · Secção 2",
+    "recapBadge": "Revisão · Secção 2",
     "recapA": "O Bitcoin Script era",
     "recapStrong": "intencionalmente limitado",
     "recapTail": ". A resposta do Vitalik: não remendar o Bitcoin — construir uma nova cadeia com uma máquina virtual a sério.",
     "heading": "Ethereum — A Blockchain Programável",
-    "lead": "O Bitcoin é dinheiro. A Ethereum é um computador mundial programável.",
+    "lead": "O Bitcoin é dinheiro. O Ethereum é um computador mundial programável.",
     "vitalikName": "Vitalik Buterin",
     "vitalikRole": "Cofundador da Ethereum",
     "vitalikBio": "Nascido em 1994 na Rússia, criado no Canadá. Publicou o whitepaper da Ethereum no final de 2013 — com",
     "vitalikAge": "19 anos",
-    "originLine": "Ele queria uma blockchain que pudesse correr qualquer programa, não apenas mover moedas.",
+    "originLine": "Queria uma blockchain que pudesse executar qualquer programa, não apenas mover moedas.",
     "worldTitle": "Um computador mundial",
-    "worldBody": "Um único computador partilhado, operado por milhares de máquinas. Qualquer um o pode usar; ninguém é dono dele. Armazena programas e corre-os para quem pagar a taxa.",
+    "worldBody": "Um único computador partilhado gerido por milhares de máquinas. Qualquer pessoa pode usá-lo; ninguém o possui.",
     "milestones": [
       {
         "emoji": "🚀",
         "year": "2015",
-        "label": "Launch",
-        "note": "A Ethereum entra em funcionamento."
+        "label": "Lançamento",
+        "note": "O Ethereum entra em funcionamento."
       },
       {
         "emoji": "🌱",
         "year": "2022",
-        "label": "The Merge → Proof of Stake",
-        "note": "Mineração substituída por staking. O consumo de energia cai ~99.95%."
+        "label": "The Merge → Prova de Participação",
+        "note": "A mineração é substituída pelo staking. O consumo de energia cai ~99,95%."
       },
       {
         "emoji": "🏙️",
-        "year": "Today",
-        "label": "Principal plataforma para apps",
-        "note": "A maior parte da atividade de DeFi, NFT e DAO começou aqui."
+        "year": "Hoje",
+        "label": "Plataforma principal para apps",
+        "note": "A maioria da atividade DeFi, NFT e DAO começou aqui."
       }
     ],
     "walletCta": "Cria a tua primeira carteira",
-    "hood": "EVM & Solidity",
-    "keyPoint": "O Bitcoin armazena saldos; a Ethereum também armazena e corre programas."
+    "hood": "EVM e Solidity",
+    "keyPoint": "O Bitcoin armazena saldos; o Ethereum armazena e executa também programas."
   },
   "ethAccounts": {
-    "recapBadge": "Resumo · Secção 2",
+    "recapBadge": "Revisão · Secção 2",
     "recapA": "Lembra-te — uma carteira guarda chaves, não moedas. A Ethereum corre a mesma ideia, mas com",
     "recapStrong": "dois tipos",
     "recapTail": "de conta: uma controlada por humano, outra controlada por código.",
     "title": "Dois Tipos de Conta",
-    "intro": "Cada conta Ethereum é ou uma carteira controlada por uma pessoa ou um contrato controlado por código.",
-    "examplesLabel": "Examples:",
+    "intro": "Cada conta Ethereum é uma carteira controlada por uma pessoa ou um contrato controlado por código.",
+    "examplesLabel": "Exemplos:",
     "eoa": {
       "abbr": "EOA",
       "title": "A tua carteira",
-      "tagline": "key-controlled",
+      "tagline": "controlada por chave",
       "traits": [
         {
           "emoji": "🔑",
-          "label": "detém a chave"
+          "label": "tem a chave"
         },
         {
           "emoji": "🚀",
@@ -114,16 +114,16 @@
         }
       ],
       "points": [
-        "Quem detém a chave controla a conta",
-        "Inicia ações: enviar ETH, chamar um contrato, fazer deploy de um novo",
-        "Detém um saldo; não contém código"
+        "Quem tem a chave controla a conta",
+        "Inicia ações: enviar ETH, chamar um contrato, criar um novo",
+        "Tem saldo; não contém código"
       ],
-      "examples": "a tua carteira Rabby ou Zerion, uma carteira de hardware, uma carteira de exchange"
+      "examples": "a tua carteira Rabby ou Zerion, uma hardware wallet, uma carteira de exchange"
     },
     "contract": {
-      "abbr": "Contract",
+      "abbr": "Contrato",
       "title": "Smart contract",
-      "tagline": "code-controlled",
+      "tagline": "controlado por código",
       "traits": [
         {
           "emoji": "⚙️",
@@ -135,18 +135,18 @@
         },
         {
           "emoji": "💰",
-          "label": "detém o seu próprio dinheiro"
+          "label": "tem o seu próprio dinheiro"
         }
       ],
       "points": [
         "Sem chave; o código define as regras",
-        "Nunca age por si; espera até que uma carteira ou outro contrato o chame",
-        "Detém o seu próprio saldo e paga conforme as suas regras dizem"
+        "Nunca age por si próprio; espera até uma carteira ou outro contrato o chamar",
+        "Tem o seu próprio saldo e paga conforme as suas regras determinam"
       ],
-      "examples": "a Uniswap, o token USDC, uma coleção de NFTs"
+      "examples": "Uniswap, o token USDC, uma coleção de NFTs"
     },
-    "arrowLabel": "action",
-    "arrowSub": "Começa numa carteira; um contrato apenas reage.",
+    "arrowLabel": "ação",
+    "arrowSub": "Parte de uma carteira; um contrato apenas reage.",
     "quiz": {
       "title": "Quem pode iniciar isto?",
       "hint": "Toca em cada cenário.",
@@ -155,91 +155,91 @@
           "emoji": "🔑",
           "text": "Uma carteira envia ETH",
           "ok": true,
-          "why": "Um detentor de chave assinou-a."
+          "why": "Um detentor de chave assinou."
         },
         {
           "emoji": "⏰",
-          "text": "Um contrato acorda sozinho à meia-noite",
+          "text": "Um contrato acorda à meia-noite sozinho",
           "ok": false,
-          "why": "Os contratos não têm relógio nem chave. Nada o chamou, portanto nada acontece."
+          "why": "Os contratos não têm relógio nem chave. Nada o chamou, por isso nada acontece."
         },
         {
           "emoji": "⚙️",
           "text": "O contrato A chama o contrato B",
           "ok": true,
-          "why": "Apenas porque uma carteira chamou o A primeiro."
+          "why": "Apenas porque uma carteira chamou A primeiro."
         }
       ]
     },
     "hood": "EOA vs contrato, nonce e estado",
     "keyPoint": "Cada ação começa com a chave de um humano; os contratos apenas reagem.",
-    "peek": "Vais fazer deploy de um contrato e chamá-lo a partir da tua carteira."
+    "peek": "Vais implementar um contrato e chamá-lo a partir da tua carteira."
   },
   "contractLimits": {
-    "recapBadge": "Resumo · contas",
+    "recapBadge": "Revisão · contas",
     "recapBody": "Um contrato apenas reage. Dois limites decorrem disso.",
-    "heading": "O que um Smart Contract Não Consegue Fazer",
-    "lead": "O código é fiável, mas vive numa sala fechada: vê apenas a cadeia e move-se apenas quando chamado.",
+    "heading": "O Que Um Smart Contract Não Consegue Fazer",
+    "lead": "O código é fiável, mas vive numa sala fechada: só vê a chain e só age quando uma transação o chama.",
     "oracle": {
       "example": "Seguro de atraso de voo",
-      "title": "Não consegue ler dados do exterior",
-      "body": "O contrato não consegue verificar se o voo se atrasou. Um oráculo, um serviço que escreve factos do exterior na cadeia, publica o atraso; só então o contrato pode pagar.",
+      "title": "Não consegue ler dados externos",
+      "body": "O contrato não pode verificar se o voo atrasou. Um oráculo — um serviço que leva factos do mundo exterior para a chain — faz esse papel. Mas agora tens de confiar no oráculo.",
       "catch": "Agora tens de confiar no oráculo.",
       "svg": {
-        "alt": "Um oráculo transporta um facto do exterior através do muro para a cadeia, onde o contrato o pode ler",
-        "chain": "a cadeia",
-        "contract": "contract",
+        "alt": "Um oráculo transporta um facto exterior através da parede para a chain, onde o contrato o usa",
+        "chain": "a chain",
+        "contract": "contrato",
         "world": "mundo exterior",
         "fact": "voo atrasado 3 h",
         "oracle": "oracle"
       }
     },
     "trigger": {
-      "example": "Processamento salarial mensal",
+      "example": "Pagamento mensal de salários",
       "title": "Não consegue iniciar-se a si próprio",
       "body": "Um contrato não tem relógio. 'Pagar no dia 1' continua a precisar de alguém que envie uma transação no dia 1: uma pessoa, ou um bot pago para o fazer.",
       "catch": "Alguém tem sempre de puxar o gatilho.",
       "svg": {
         "alt": "A transação de uma carteira chega ao contrato; o contrato não tem temporizador próprio",
         "wallet": "wallet",
-        "tx": "transaction",
-        "contract": "contract",
+        "tx": "transação",
+        "contract": "contrato",
         "noClock": "sem temporizador",
-        "caption": "Inativo até chegar uma transação."
+        "caption": "Inativo até uma transação chegar."
       }
     },
     "hood": "oráculos, keepers e automação",
-    "keyPoint": "Um contrato vê apenas a cadeia e corre apenas quando uma transação o chama.",
-    "peek": "O curso de Smart Contracts volta ao problema do oráculo em profundidade."
+    "keyPoint": "Um contrato só vê a chain e corre apenas quando uma transação o chama.",
+    "peek": "O curso de Smart Contracts aprofunda o problema dos oráculos."
   },
   "ethGas": {
-    "recapBadge": "Resumo · smart contracts",
+    "recapBadge": "Revisão · smart contracts",
     "recapBody": "Um contrato corre em milhares de computadores ao mesmo tempo. O gas paga esse trabalho.",
-    "heading": "Gas — Pagar pela Computação",
-    "lead": "Cada ação custa gas. Trabalho maior, mais unidades de gas; rede mais ocupada, preço mais alto por unidade.",
+    "heading": "Gas — Pagar a Computação",
+    "lead": "Cada ação custa gas. Trabalho maior, mais unidades de gas; rede mais ocupada, preço mais alto.",
     "demo": {
-      "badge": "Interactive",
-      "hint": "Arrasta os sliders, ou carrega uma operação típica abaixo.",
-      "gasUsed": "Gas usado",
+      "badge": "Interativo",
+      "hint": "Arrasta os sliders, ou carrega numa operação típica abaixo.",
+      "gasUsed": "Gas utilizado",
       "gasPrice": "Preço do gas",
       "unitGas": "gas",
       "unitGwei": "gwei",
       "feeLabel": "Taxa de transação",
-      "priceNote": "a um valor assumido de {{price}} por ETH",
+      "priceNote": "a um preço assumido de {{price}} por ETH",
       "presetsLabel": "Custos de gas típicos — clica para carregar",
-      "gasAria": "Gas usado",
+      "gasAria": "Gas utilizado",
       "gweiAria": "Preço do gas em gwei"
     },
     "rows": [
       {
         "op": "Ler uma variável pública",
         "gas": "FREE",
-        "note": "Chamada de leitura — nunca chega à cadeia"
+        "note": "Chamada de leitura — nunca chega à chain"
       },
       {
         "op": "Emitir um evento",
         "gas": "~375 gas",
-        "note": "Barato — armazenado em logs, não no estado"
+        "note": "Barato — armazenado em logs, não em estado"
       },
       {
         "op": "Transferir ETH",
@@ -248,11 +248,11 @@
       },
       {
         "op": "Escrever no armazenamento",
-        "gas": "~22,100 gas",
-        "note": "A operação comum mais cara"
+        "gas": "~22.100 gas",
+        "note": "Operação comum mais cara"
       },
       {
-        "op": "Fazer deploy de um contrato",
+        "op": "Implementar um contrato",
         "gas": "500k+ gas",
         "note": "Paga por cada byte de bytecode"
       }
@@ -261,13 +261,13 @@
       "title": "A mesma matemática que atestar um carro",
       "carTitle": "Viagem de carro",
       "carUnits": "40 L",
-      "carPrice": "€1.70 / L",
+      "carPrice": "€1,70 / L",
       "carTotal": "€68",
       "ethTitle": "Transferência de ETH",
       "mapRows": [
         {
-          "car": "litres",
-          "eth": "unidades de gas"
+          "car": "litros",
+          "eth": "gas units"
         },
         {
           "car": "preço por litro",
@@ -282,73 +282,73 @@
     },
     "surge": {
       "title": "Rede ocupada = taxa mais alta",
-      "body": "Como o preço dinâmico: mais procura, preço mais alto por unidade."
+      "body": "Como os preços dinâmicos: mais procura, preço por unidade mais alto."
     },
     "why": {
-      "title": "Porque é que o gas existe",
-      "body": "Sem uma taxa por passo, um único loop infinito podia congelar a rede para todos. Pagar por instrução evita isso, e trava o spam."
+      "title": "Por que existe o gas",
+      "body": "Sem uma taxa por passo, um ciclo infinito poderia bloquear a rede para todos. O gas limita o custo de qualquer transação e impede ataques de negação de serviço."
     },
     "hood": "gwei e o mercado de taxas EIP-1559",
     "demoKeyPoint": "Taxa = unidades de gas × preço do gas: trabalho maior ou rede mais ocupada, taxa mais alta.",
     "whySlide": {
-      "recapBadge": "Resumo · gas",
-      "recapBody": "Taxa = unidades de gas × preço do gas. Agora, porque é que a taxa existe.",
-      "heading": "Porque Existe o Gas",
-      "lead": "A taxa não é apenas uma portagem. É o que mantém utilizável um computador partilhado por milhões."
+      "recapBadge": "Revisão · gas",
+      "recapBody": "Taxa = unidades de gas × preço do gas. Agora, por que existe a taxa.",
+      "heading": "Por Que Existe o Gas",
+      "lead": "A taxa não é apenas um pedágio. É o que mantém um computador partilhado por milhões utilizável."
     },
-    "keyPoint": "O gas põe preço à computação e impede que alguém bloqueie a rede.",
-    "peek": "Vais fazer deploy de um contrato e ver quanto custa em gas."
+    "keyPoint": "O gas paga a computação e impede que alguém bloqueie a rede.",
+    "peek": "Vais implementar um contrato e ver quanto custa em gas."
   },
   "ethApps": {
-    "peekBadge": "Preview",
+    "peekBadge": "Antevisão",
     "replacesLabel": "Substitui:",
     "riskLabel": "Risco:",
-    "hypeLabel": "Hype vs real:",
+    "hypeLabel": "Hype vs realidade:",
     "examplesLabel": "Exemplos concretos",
     "apps": [
       {
         "title": "DeFi",
         "subtitle": "Finanças Descentralizadas",
         "replaces": "Bancos, corretores, exchanges",
-        "tease": "Primeiro uso de dinheiro programável: finanças construídas a partir de smart contracts.",
+        "tease": "Primeiro uso do dinheiro programável: finanças construídas com smart contracts.",
         "description": "Serviços financeiros — empréstimo, crédito, trading, ganhar yield — a correrem inteiramente em smart contracts. Sem KYC, sem horários de abertura, sem intermediário a levar uma fatia.",
         "risk": "Bugs em smart contracts, manipulação de oráculos, cascatas de liquidação",
-        "hype": "Funciona e está aberto 24/7, mas a maior parte do volume é cripto a transacionar cripto, não finanças do dia a dia",
+        "hype": "Funciona e está aberto 24/7, mas a maior parte do volume é cripto a negociar cripto, não uso quotidiano.",
         "stat": "40 mil milhões+ de USD em Total Value Locked em protocolos DeFi",
-        "later": "Vais seguir um swap de tokens real através de um smart contract, passo a passo.",
-        "hood": "AMMs, lending, stablecoins",
-        "keyPoint": "Uma pool e uma fórmula substituem a exchange; hoje é sobretudo cripto a transacionar cripto.",
+        "later": "Vais seguir uma troca de token real através de um smart contract, passo a passo.",
+        "hood": "AMMs, empréstimos, stablecoins",
+        "keyPoint": "Uma pool e uma fórmula substituem a exchange; hoje é maioritariamente cripto a negociar cripto.",
         "visual": {
           "orderBookTitle": "Livro de ordens — exchange tradicional",
-          "orderBookSub": "um intermediário cruza compradores com vendedores · preço em USDC por ETH",
-          "bids": "COMPRAS · compradores",
-          "asks": "VENDAS · vendedores",
+          "orderBookSub": "um intermediário faz corresponder compradores com vendedores · preço em USDC por ETH",
+          "bids": "COMPRA · compradores",
+          "asks": "VENDA · vendedores",
           "spread": "SPREAD = 20",
           "spreadSub": "a margem da exchange",
-          "mid": "preço médio 3,000",
-          "lastTrade": "última transação 3,005",
+          "mid": "preço médio 3.000",
+          "lastTrade": "última negociação 3.005",
           "exchange": "Exchange",
-          "matching": "cruza compra ↔ venda",
+          "matching": "faz corresponder compra ↔ venda",
           "fee": "e cobra uma taxa",
-          "tradeWhen": "Uma transação só acontece quando uma compra e uma venda se encontram",
-          "orderBookNote": "Cada transação precisa de uma contraparte e de um intermediário.",
+          "tradeWhen": "Uma negociação ocorre apenas quando uma compra e uma venda se encontram",
+          "orderBookNote": "Cada negociação precisa de uma contraparte e um intermediário.",
           "ammTitle": "AMM — DeFi",
-          "ammSub": "transacionas contra uma pool, com preço definido por uma fórmula",
-          "you": "transacionas contra a pool",
-          "tokenIn": "USDC entra →",
-          "tokenOut": "← ETH sai",
+          "ammSub": "negoceias contra uma pool, precificada por uma fórmula",
+          "you": "negoceias contra a pool",
+          "tokenIn": "USDC entrada →",
+          "tokenOut": "← ETH saída",
           "pool": "Pool de liquidez",
           "poolFunded": "um contrato, financiado por utilizadores",
           "formula": "x · y = k",
           "axisX": "ETH na pool (x)",
           "axisY": "USDC na pool (y)",
-          "start": "start",
+          "start": "início",
           "priceLabel": "1 ETH =",
           "paid": "pagaste",
-          "swapBtn": "Swap 1 ETH",
-          "swapBigBtn": "Swap 5 ETH",
-          "resetBtn": "↺ repor",
-          "impactHint": "Transações maiores avançam mais ao longo da curva, por isso cada ETH extra custa mais.",
+          "swapBtn": "Trocar 1 ETH",
+          "swapBigBtn": "Trocar 5 ETH",
+          "resetBtn": "↺ reiniciar",
+          "impactHint": "Negociações maiores avançam mais ao longo da curva, por isso cada ETH extra custa mais.",
           "ammNote": "Não é preciso contraparte — a fórmula define o preço.",
           "bottomLine": "Livro de ordens: um intermediário. AMM: uma fórmula."
         }
@@ -357,7 +357,7 @@
         "title": "NFTs",
         "subtitle": "Tokens Não-Fungíveis",
         "replaces": "Marchands, autoridades de certificação, notários",
-        "tease": "Segundo uso de dinheiro programável: tokens que são únicos.",
+        "tease": "Segundo uso do dinheiro programável: tokens que são únicos.",
         "description": "Propriedade digital provável e transferível on-chain. Cada NFT é um token único (ERC-721) cujo histórico de propriedade fica permanentemente registado. Ninguém pode negar a propriedade — a blockchain é a escritura.",
         "examples": [
           {
@@ -374,24 +374,24 @@
           }
         ],
         "risk": "Metadata armazenada off-chain (IPFS) pode desaparecer — \"não és dono da imagem, és dono do recibo\"",
-        "hype": "A especulação de 2021 colapsou; a prova de propriedade transferível continua útil",
-        "later": "Vais fazer mint de um token e ver o que fica armazenado on-chain.",
-        "hood": "ERC-721 & metadata off-chain",
-        "keyPoint": "Um token único com um histórico de propriedade público; és dono do registo, não necessariamente do ficheiro.",
+        "hype": "A especulação de 2021 colapsou; a prova de propriedade transferível mantém-se útil para bilhetes e diplomas.",
+        "later": "Vais criar um token e ver o que fica armazenado na chain.",
+        "hood": "ERC-721 e metadados off-chain",
+        "keyPoint": "Um token único com histórico de propriedade público; tens o registo, não necessariamente o ficheiro.",
         "visual": {
           "provenance": "Histórico on-chain do #001",
-          "minted": "mintado pelo artista",
+          "minted": "criado pelo artista",
           "sold": "vendido a",
           "currentOwner": "proprietário atual",
           "forever": "registo permanente",
-          "bottomLine": "Um token, um proprietário, um histórico que ninguém pode editar."
+          "bottomLine": "Um token, um dono, uma história que ninguém pode editar."
         }
       },
       {
         "title": "DAOs",
         "subtitle": "Organizações Autónomas Descentralizadas",
         "replaces": "Empresas, ONGs, cooperativas, fundos",
-        "tease": "Terceiro uso de dinheiro programável: um contrato gere a organização.",
+        "tease": "Terceiro uso do dinheiro programável: um contrato gere a organização.",
         "description": "Uma organização governada por smart contracts e votos de tokens em vez de uma direção. Qualquer um com tokens de governação pode propor e votar em decisões — o resultado executa automaticamente on-chain.",
         "examples": [
           {
@@ -404,22 +404,22 @@
           }
         ],
         "risk": "Apatia dos eleitores, captura por baleias, governação lenta para emergências",
-        "hype": "Na prática, alguns grandes detentores de tokens decidem muitas vezes, e alguém continua a fazer o trabalho",
+        "hype": "Na prática, uns poucos grandes detentores de tokens decidem frequentemente, e alguém faz ainda assim o trabalho operacional.",
         "stat": "DAOs detêm coletivamente mais de 20 mil milhões de USD em tesourarias",
-        "later": "Vais analisar um voto de governação real e perguntar quem detinha realmente o poder.",
-        "hood": "contratos de governação e tesourarias",
-        "keyPoint": "As regras são código e as decisões são votos de tokens: transparente, mas lento.",
+        "later": "Vais analisar uma votação de governação real e perguntar quem detinha realmente o poder.",
+        "hood": "contratos de governação e tesouros",
+        "keyPoint": "As regras são código e as decisões são votos de token: transparente, mas lento.",
         "visual": {
           "holders": "token holders",
-          "holdersSub": "qualquer um que detenha o token",
+          "holdersSub": "qualquer detentor do token",
           "proposal": "proposal",
-          "proposalSub": "\"Financiar o projeto X: 50k DAI\"",
+          "proposalSub": "\"Financiar projeto X: 50k DAI\"",
           "vote": "vote",
           "voteSub": "ponderado pelos tokens detidos",
           "yes": "yes",
           "no": "no",
-          "autoExec": "Auto-executes",
-          "autoExecSub": "a tesouraria paga automaticamente",
+          "autoExec": "Auto-executa",
+          "autoExecSub": "o tesouro paga automaticamente",
           "bottomLine": "O código conta os votos e age."
         }
       }
@@ -428,96 +428,96 @@
   "smartContract": {
     "kicker": "Ideia central",
     "kickerBody": "Contas, gas, DeFi, NFTs, DAOs e tokens constroem-se todos sobre isto.",
-    "heading": "O que é um Smart Contract?",
-    "lead": "Uma máquina de venda automática feita de código: insere a moeda e a regra corre sozinha, sem ninguém pelo meio.",
+    "heading": "O Que É Um Smart Contract?",
+    "lead": "Uma máquina de venda automática feita de código: introduz a moeda e a regra executa sozinha, sem ninguém no meio.",
     "principles": [
       {
         "emoji": "💰",
-        "title": "Detém o seu próprio dinheiro",
-        "body": "Sem lojista nem conta bancária pelo meio."
+        "title": "Tem o seu próprio dinheiro",
+        "body": "Sem lojista nem conta bancária no meio."
       },
       {
         "emoji": "📜",
-        "title": "Corre exatamente como foi escrito",
+        "title": "Corre exatamente como escrito",
         "body": "Mesmo input, mesmo resultado, sempre — para todos."
       },
       {
         "emoji": "🚫",
         "title": "Ninguém o pode parar ou reverter",
-        "body": "Nem o dono, nem o autor, nem um tribunal."
+        "body": "Nem o proprietário, nem o autor, nem um tribunal."
       },
       {
         "emoji": "🐛",
-        "title": "Um bug também corre como foi escrito",
-        "body": "O hack da DAO (2016): cerca de $60M drenados por código a fazer exatamente o que dizia. A correção dividiu a cadeia em ETH e ETC."
+        "title": "Um bug corre como escrito também",
+        "body": "O ataque à The DAO (2016): ~60M$ drenados por código a fazer exatamente o que dizia. A correção dividiu a chain em ETH e ETC."
       }
     ],
     "business": {
-      "strong": "Porque é que as empresas se interessam:",
-      "body": "um acordo que se faz cumprir a si próprio elimina o intermediário que pagavas para o fazer cumprir."
+      "strong": "Por que as empresas se importam:",
+      "body": "um acordo que se aplica a si próprio remove o intermediário que antes pagavas para o aplicar."
     },
     "demo": {
-      "badge": "Interactive",
+      "badge": "Interativo",
       "hint": "Insere uma moeda e vê a regra correr sozinha.",
       "machineTitle": "SNACK-O-MATIC",
-      "priceLabel": "Price",
-      "balanceLabel": "A máquina contém",
-      "insert": "Inserir {{amount}}",
+      "priceLabel": "Preço",
+      "balanceLabel": "A máquina tem",
+      "insert": "Introduzir {{amount}}",
       "undo": "↩ Tentar desfazer",
       "reset": "↺ Começar de novo",
-      "dispensed": "dispensed",
+      "dispensed": "dispensado",
       "display": {
-        "idle": "INSERIR MOEDA",
+        "idle": "INTRODUZ UMA MOEDA",
         "short": "INSUFICIENTE · MOEDA DEVOLVIDA",
         "checking": "A VERIFICAR REGRA…",
-        "done": "DISPENSED"
+        "done": "DISPENSADO"
       },
       "displayExploit": "DISPENSADO · POR €1",
       "trace": {
         "inputLabel": "Input",
         "inputIdle": "à espera de uma moeda…",
-        "inputCoin": "{{amount}} inserido",
-        "ruleLabel": "Rule",
-        "rule": "se moeda ≥ {{price}} → dispensar · senão → devolver moeda",
+        "inputCoin": "{{amount}} introduzido",
+        "ruleLabel": "Regra",
+        "rule": "se moeda ≥ {{price}} → dispensar · caso contrário → devolver moeda",
         "rulePass": "condição satisfeita — executa automaticamente",
         "ruleFail": "condição não satisfeita — nada acontece",
-        "ruleTypo": "se moeda ≤ {{price}} → dispensar · senão → devolver moeda · erro: ≤ em vez de ≥",
-        "ruleTypoPass": "condição satisfeita — o erro deixa passar uma moeda barata, tal como está escrito",
-        "outcomeLabel": "Outcome",
+        "ruleTypo": "se moeda ≤ {{price}} → dispensar · caso contrário → devolver moeda · erro: ≤ em vez de ≥",
+        "ruleTypoPass": "condição satisfeita — o erro permite uma moeda barata passar, como escrito",
+        "outcomeLabel": "Resultado",
         "outcomeIdle": "—",
         "outcomeShort": "moeda devolvida, nada mudou",
-        "outcomeDone": "lata dispensada · registada permanentemente",
-        "outcomeExploit": "lata de €2 dispensada por {{amount}} · registada permanentemente"
+        "outcomeDone": "lata dispensada · registado permanentemente",
+        "outcomeExploit": "lata de €2 dispensada por {{amount}} · registado permanentemente"
       },
       "undoMsg": "Não há desfazer. A regra já correu; ninguém pode recuperar a lata.",
-      "escrowNote": "Troca a lata por uma escritura de casa e a moeda pelo preço de compra — isto é escrow sem notário.",
+      "escrowNote": "Troca a lata por uma escritura de imóvel e a moeda pelo preço de compra — isso é escrow sem notário.",
       "typo": {
         "toggle": "A regra tem um erro",
-        "hint": "Insere €1 — o erro deixa passar. Depois tenta desfazer.",
-        "undoMsg": "Ninguém o pode corrigir depois do facto. É para isso que existem as auditorias.",
-        "pillsLabel": "Keywords:",
+        "hint": "Introduz €1 — o erro deixa passar. Depois tenta desfazer.",
+        "undoMsg": "Ninguém o pode corrigir depois do facto. É por isso que existem auditorias.",
+        "pillsLabel": "Palavras-chave:",
         "pills": [
-          "audits",
-          "immutability",
+          "auditorias",
+          "imutabilidade",
           "proxies atualizáveis"
         ]
       }
     },
     "hood": "EVM, Solidity, bytecode",
-    "keyPoint": "Um acordo que se faz cumprir a si próprio, bugs incluídos.",
-    "peek": "Vais escrever e fazer deploy de um contrato como este tu próprio."
+    "keyPoint": "Um acordo que se aplica a si próprio, bugs incluídos.",
+    "peek": "Vais escrever e implementar um contrato como este tu mesmo."
   },
   "tokens": {
-    "kicker": "Lente de negócio",
-    "kickerBody": "DeFi, NFTs e DAOs movem todos os mesmos dois tipos de token.",
+    "kicker": "Perspetiva empresarial",
+    "kickerBody": "DeFi, NFTs e DAOs movem os mesmos dois tipos de token.",
     "heading": "Tokens",
-    "lead": "Um token é uma unidade de valor padronizada. Como o standard é partilhado, qualquer carteira, exchange e app o pode deter.",
+    "lead": "Um token é uma unidade de valor estandardizada. Como a norma é partilhada, qualquer carteira, exchange ou app consegue tê-la.",
     "fungible": {
       "standard": "ERC-20",
       "title": "Fungível — unidades intercambiáveis",
       "sub": "1 = 1, como euros ou ações",
       "examples": [
-        "Pontos de fidelização",
+        "Pontos de fidelidade",
         "Ações de empresa",
         "Stablecoins (dólares digitais)"
       ],
@@ -525,32 +525,32 @@
     },
     "unique": {
       "standard": "ERC-721",
-      "title": "Único — exemplar único",
+      "title": "Único — um de um",
       "sub": "#001 ≠ #002, como uma escritura ou um lugar",
       "examples": [
-        "Escrituras de imóveis",
-        "Bilhetes de eventos",
+        "Escrituras de propriedade",
+        "Bilhetes para eventos",
         "Memberships"
       ],
-      "verb": "Dá-lhes nome."
+      "verb": "Nomeia-os."
     },
     "sorter": {
       "title": "Fungível ou único?",
-      "hint": "Classifica cada item: Fungível (ERC-20, conta-os) ou Não-fungível (ERC-721, dá-lhes nome).",
-      "countBtn": "Fungible",
-      "nameBtn": "Non-fungible",
+      "hint": "Ordena cada item: Fungível (ERC-20, conta-os) ou Não-fungível (ERC-721, nomeia-os).",
+      "countBtn": "Fungível",
+      "nameBtn": "Não-fungível",
       "right": "✓",
       "wrong": "✗",
-      "score": "{{correct}} / {{total}} certas",
-      "badge": "Interactive",
-      "recap": "ERC-20 conta unidades idênticas; ERC-721 dá nome a itens únicos.",
-      "keyPoint": "Se qualquer unidade se troca por qualquer outra, é fungível; se cada uma tem nome, não é.",
+      "score": "{{correct}} / {{total}} corretos",
+      "badge": "Interativo",
+      "recap": "ERC-20 conta unidades idênticas; ERC-721 nomeia itens únicos.",
+      "keyPoint": "Se qualquer unidade se troca por outra, é fungível; se cada uma é nomeada, não é.",
       "cards": [
         {
           "emoji": "💶",
           "label": "Uma nota de €10",
           "answer": "fungible",
-          "why": "Qualquer nota de €10 vale tanto como outra — conta-as."
+          "why": "Qualquer nota de €10 é igual a outra — conta-as."
         },
         {
           "emoji": "✈️",
@@ -568,7 +568,7 @@
           "emoji": "🎓",
           "label": "Um diploma universitário",
           "answer": "unique",
-          "why": "Emitido a uma pessoa específica; trocar dois não faz sentido."
+          "why": "Emitido para uma pessoa específica; trocar dois não faz sentido."
         },
         {
           "emoji": "📈",
@@ -580,17 +580,17 @@
           "emoji": "🏠",
           "label": "Uma escritura de casa",
           "answer": "unique",
-          "why": "Uma escritura, uma casa específica — dá-lhe nome."
+          "why": "Uma escritura, uma casa específica — nomeia-a."
         }
       ]
     },
-    "hood": "standards ERC-20 e ERC-721",
-    "keyPoint": "Dois standards: unidades contáveis (ERC-20) ou itens com nome (ERC-721).",
-    "peek": "Vais criar um token de cada tipo e ver o standard por trás dele."
+    "hood": "Normas ERC-20 e ERC-721",
+    "keyPoint": "Duas normas: unidades contáveis (ERC-20) ou itens nomeados (ERC-721).",
+    "peek": "Vais criar um token de cada tipo e ver a norma por trás."
   },
   "useCases": {
-    "recapBadge": "Resumo · Secção 1",
-    "recapBody": "Lembras-te do livro-razão da aldeia — cada problema de confiança que viste aí reaparece, à escala da indústria.",
+    "recapBadge": "Revisão · Secção 1",
+    "recapBody": "Os problemas de confiança do livro de registo da aldeia reaparecem à escala industrial.",
     "heading": "Casos de Uso de Blockchain — Três Padrões, Doze Indústrias",
     "patternLabel": "Padrão",
     "patternCount": "Padrão {{n}} de 3",
@@ -669,7 +669,7 @@
     "noticeBodyTail": ") aparece na cadeia de abastecimento, saúde e media. As indústrias são superfícies diferentes; a primitiva subjacente é a mesma — é por isso que uma escolha de plataforma no Curso 2 pode servir múltiplos casos de negócio do Curso 3."
   },
   "ecosystem": {
-    "recapBadge": "Resumo · Secções 1–2",
+    "recapBadge": "Revisão · Secções 1–2",
     "recapBody": "Cada caso de uso que acabaste de ver vive algures nesta stack — os mesmos nós do §1 em baixo, os mesmos contratos que DeFi/NFTs no meio, tu no topo.",
     "heading": "O Ecossistema Blockchain e Web3",
     "lead": "Uma stack em camadas — desde a infraestrutura crua em baixo até aos utilizadores finais no topo.",
@@ -717,7 +717,7 @@
     ]
   },
   "web3": {
-    "kickerBadge": "Context",
+    "kickerBadge": "Contexto",
     "kickerBodyA": "Contexto histórico rápido: como é que o",
     "kickerStrong": "modelo de propriedade",
     "kickerTail": "da web mudou em 30 anos — e porque é que a Web3 parece diferente do que veio antes.",
@@ -732,7 +732,7 @@
         "Sem interação ou contas de utilizador",
         "A informação flui num único sentido",
         "Conteúdo possuído apenas pelos editores",
-        "Yahoo, GeoCities, fóruns iniciais"
+        "Yahoo, GeoCities, primeiros fóruns"
       ],
       "quote": "\"A internet era uma biblioteca. Só podias olhar.\""
     },
@@ -741,8 +741,8 @@
       "period": "2004 – Presente",
       "tagline": "✏️ LEITURA + ESCRITA",
       "bullets": [
-        "Redes sociais e conteúdo gerado pelo utilizador",
-        "As plataformas possuem e monetizam os teus dados",
+        "Redes sociais e conteúdo gerado por utilizadores",
+        "As plataformas detêm e monetizam os teus dados",
         "Serviços gratuitos — tu és o produto",
         "Infraestrutura cloud centralizada",
         "Google, Facebook, YouTube, Amazon"
@@ -754,18 +754,18 @@
       "period": "Agora → Futuro",
       "tagline": "🔑 LEITURA + ESCRITA + POSSE",
       "bullets": [
-        "Dados e ativos possuídos pelo utilizador via carteiras",
+        "Dados e ativos do utilizador via carteiras",
         "Aplicações descentralizadas (dApps)",
         "Economias e governação baseadas em tokens",
-        "Identidade soberana",
+        "Identidade auto-soberana",
         "Ethereum, Solana, IPFS, DAOs"
       ],
-      "quote": "\"A internet passa a ser possuída pelos seus utilizadores. Nenhuma plataforma a pode tirar.\""
+      "quote": "\"Os utilizadores têm as chaves dos seus próprios dados e ativos.\""
     }
   },
   "dappComparison": {
-    "title": "App Tradicional vs dApp Hoje",
-    "subtitle": "O mesmo trabalho para o utilizador — uma canalização muito diferente por baixo.",
+    "title": "App Atual vs dApp",
+    "subtitle": "Mesmo trabalho para o utilizador — encanamento muito diferente por baixo.",
     "option1Label": "App Tradicional",
     "option2Label": "App Descentralizada (dApp)",
     "items": [
@@ -780,7 +780,7 @@
         "option2": "Os utilizadores possuem os seus dados e ativos"
       },
       {
-        "feature": "Downtime",
+        "feature": "Tempo de inatividade",
         "option1": "Falha no servidor = todo o serviço offline",
         "option2": "Sem ponto único de falha — corre enquanto a rede existir"
       },
@@ -800,69 +800,69 @@
         "option2": "Audius — os artistas fazem upload diretamente, os fãs pagam via tokens $AUDIO"
       }
     ],
-    "peek": "Vais construir um pequeno front-end de dApp que comunica com o teu próprio contrato."
+    "peek": "Vais construir um front-end simples de dApp que fala com o teu próprio contrato."
   },
   "ethics": {
-    "recapBadge": "Resumo · Secção 2",
+    "recapBadge": "Revisão · Secção 2",
     "recapA": "A mesma",
     "recapStrong": "imutabilidade",
-    "recapTail": "que protege a cadeia de adulteração também protege regras más de serem desfeitas. Mesma propriedade, duas faces.",
+    "recapTail": "que protege a chain da adulteração também impede que regras más sejam desfeitas.",
     "heading": "Considerações Éticas",
-    "lead": "A blockchain não é inerentemente boa ou má — o seu impacto depende de como é desenhada, governada e usada.",
+    "lead": "O impacto depende de como o sistema é desenhado, governado e usado.",
     "tensionsLabel": "Quatro tensões",
-    "askLabel": "Pergunta a ti próprio:",
+    "askLabel": "Pergunta a ti mesmo:",
     "themes": [
       {
         "title": "⚡ Energia",
-        "desc": "O PoW do Bitcoin usa tanta energia como alguns países. O PoS da Ethereum reduziu a sua pegada em 99,95%.",
-        "ask": "Vale a pena \"seguro porque é caro\" à custa da fatura da eletricidade?"
+        "desc": "O PoW do Bitcoin consome tanta energia quanto alguns países. O PoS do Ethereum cortou a pegada em 99,95%.",
+        "ask": "Vale a pena \"seguro porque é caro\" pela conta de eletricidade?"
       },
       {
         "title": "👁️ Vigilância vs Privacidade",
-        "desc": "As cadeias públicas são transparentes para sempre — a responsabilização e a privacidade estão em tensão direta.",
-        "ask": "Quererias o teu extrato bancário público — para sempre?"
+        "desc": "As chains públicas são transparentes para sempre — responsabilidade e privacidade estão em tensão direta.",
+        "ask": "Querias que o teu extrato bancário fosse público — para sempre?"
       },
       {
         "title": "🔒 Irreversibilidade",
-        "desc": "\"O código é a lei\" tem limites. As transações não podem ser revertidas, mesmo quando pessoas reais são prejudicadas.",
+        "desc": "\"Code is law\" tem limites. As transações não podem ser revertidas, mesmo quando pessoas reais são prejudicadas.",
         "ask": "A quem ligas quando o código está errado?"
       },
       {
         "title": "🌍 Acesso e Inclusão",
-        "desc": "1,4 mil milhões de adultos sem banco podiam aceder a serviços financeiros apenas com um smartphone e uma carteira.",
-        "ask": "Uma carteira precisa de um telemóvel, de sinal e de uma seed phrase segura — quem fornece isso?"
+        "desc": "1,4 mil milhões de adultos sem conta bancária poderiam aceder a serviços financeiros com apenas um smartphone e uma carteira.",
+        "ask": "Uma carteira precisa de um telemóvel, sinal e uma seed phrase segura — quem os fornece?"
       }
     ],
-    "footer": "Próximo slide: a mesma tecnologia usada de duas formas opostas."
+    "footer": "Próximo diapositivo: a mesma tecnologia usada de duas formas opostas."
   },
   "ethicsControl": {
-    "recapBadge": "Resumo · Secção 1",
+    "recapBadge": "Revisão · Secção 1",
     "recapA": "A Secção 1 perguntou:",
-    "recapStrong": "quem a controla?",
-    "recapTail": "Mesma tecnologia, duas respostas.",
+    "recapStrong": "quem controla?",
+    "recapTail": "A mesma tecnologia, duas respostas.",
     "heading": "Blockchain para o Bem vs Blockchain como Controlo",
-    "lead": "Um livro-razão que ninguém pode alterar em silêncio pode proteger as pessoas das instituições, ou dar às instituições um painel de controlo. O design decide qual.",
+    "lead": "Um registo que ninguém pode alterar silenciosamente pode proteger pessoas de instituições, ou dar às instituições um painel de controlo. O design decide qual deles.",
     "goodHeader": "Blockchain para o bem",
     "goodTag": "Ninguém pode parar a transferência",
     "controlHeader": "Blockchain como controlo",
-    "controlTag": "Alguém pode parar todas as transferências",
+    "controlTag": "Alguém pode parar cada transferência",
     "good": [
       {
         "title": "GiveDirectly",
         "subtitle": "Ajuda humanitária transparente",
         "points": [
-          "Dinheiro enviado diretamente para pessoas em pobreza extrema — uma carteira no telemóvel, sem necessidade de conta bancária",
+          "Dinheiro enviado diretamente a pessoas em pobreza extrema — uma carteira móvel, sem necessidade de conta bancária",
           "Cada transferência é rastreável on-chain: os doadores podem verificar que o dinheiro chegou",
-          "Corta os até 30% que a ajuda tradicional perde em administração e corrupção"
+          "Elimina os até 30% que a ajuda tradicional perde em administração e corrupção"
         ]
       },
       {
         "title": "Proof of Humanity",
         "subtitle": "Identidade sem instituições",
         "points": [
-          "Prova que és um humano real com um vídeo curto + validação por membros existentes",
-          "Nenhum governo ou empresa é dono da lista — ninguém te pode apagar",
-          "Permite governação de uma-pessoa-um-voto e experiências de rendimento básico universal on-chain"
+          "Prova que és um humano real com um breve vídeo + validação de membros existentes",
+          "Nenhum governo ou empresa detém a lista — ninguém te pode apagar",
+          "Permite governação de uma-pessoa-um-voto e experiências de rendimento básico on-chain"
         ]
       }
     ],
@@ -873,21 +873,21 @@
         "points": [
           "Datas de validade e bloqueios geográficos — dinheiro de estímulo que desaparece se não for gasto",
           "Proibições por categoria: álcool, jogo ou donativos podem ser bloqueados automaticamente",
-          "Qualquer carteira congelada em segundos; cada transação visível para o Estado por design"
+          "Qualquer carteira congelada em segundos; cada transação visível ao Estado por design"
         ]
       },
       {
         "title": "Euro Digital",
-        "subtitle": "CBDC planeada pelo BCE",
+        "subtitle": "CBDC planeado pelo BCE",
         "points": [
           "Uma CBDC emitida pelo BCE, apresentada como dinheiro digital",
-          "Um limite de detenção proposto de €3,000 orienta o comportamento por design",
-          "Ao contrário do dinheiro físico, cada pagamento é registado; podem ser adicionadas restrições mais tarde"
+          "Um limite de detenção proposto de €3.000 orienta o comportamento por design",
+          "Ao contrário do dinheiro em espécie, cada pagamento é registado; restrições podem ser adicionadas mais tarde"
         ]
       }
     ],
     "footerStrong": "A pergunta decisiva:",
-    "footerBody": "quem detém as chaves, e quem pode mudar as regras?"
+    "footerBody": "quem tem as chaves, e quem pode alterar as regras?"
   },
   "future": {
     "title": "Tendências Futuras",
@@ -895,19 +895,19 @@
     "trends": [
       {
         "title": "🤖 IA + Blockchain",
-        "blurb": "Provar o que é real — proveniência para dados e outputs de IA."
+        "blurb": "Prova que é real — proveniência para dados e outputs de IA."
       },
       {
         "title": "🔮 Provas de Conhecimento Zero",
-        "blurb": "Provar um facto sem revelar os dados por trás dele."
+        "blurb": "Prova um facto sem revelar os dados por trás dele."
       },
       {
         "title": "🔗 Layer 0 e Interoperabilidade",
-        "blurb": "Uma rede de redes — cadeias que comunicam entre si."
+        "blurb": "Uma rede de redes — chains que comunicam entre si."
       },
       {
         "title": "🪪 Identidade Descentralizada (DID)",
-        "blurb": "Credenciais que te pertencem. Prova a tua idade sem partilhar a tua data de nascimento."
+        "blurb": "Credenciais que são tuas. Prova a tua idade sem partilhar a data de nascimento."
       },
       {
         "title": "🧾 Abstração de Conta",
@@ -915,11 +915,11 @@
       },
       {
         "title": "🏗️ Ativos do Mundo Real (RWAs)",
-        "blurb": "Obrigações, imóveis e fundos tokenizados on-chain."
+        "blurb": "Obrigações, propriedades e fundos tokenizados on-chain."
       }
     ],
     "footerStrong": "Para além deste curso:",
-    "footerBody": "cada um é um tema por si só; esta secção dá-te o vocabulário para os acompanhares."
+    "footerBody": "cada um é um tema em si mesmo; esta secção dá-te o vocabulário para os acompanhar."
   },
   "discussion": {
     "prompt": "Que indústria achas que poderia beneficiar mais da tecnologia blockchain nos próximos 10 anos?",
@@ -1018,8 +1018,8 @@
     "leadStrong": "{{count}} tijolos no total.",
     "firstMet": "Aparece pela 1ª vez em",
     "sectionNames": {
-      "1": "Intro",
-      "2": "Bitcoin",
+      "1": "Secção 2 · Ethereum",
+      "2": "Secção 3 · Apps",
       "3": "O que se Segue"
     },
     "hoverHint": "Passa o rato ou toca num tijolo abaixo para ler a sua definição.",
@@ -1032,11 +1032,11 @@
             "defn": "Distributed Ledger Technology — uma base de dados replicada em muitos computadores independentes, sem autoridade central."
           },
           {
-            "term": "Hash",
+            "term": "Merkle Tree",
             "defn": "Uma função de sentido único que transforma qualquer input numa impressão digital de tamanho fixo. Não consegues revertê-la; pequenas alterações ao input mudam o output por completo."
           },
           {
-            "term": "SHA-256",
+            "term": "Árvore de Merkle",
             "defn": "A função de hash específica que o Bitcoin usa. Produz sempre 64 caracteres hexadecimais."
           },
           {
@@ -1085,7 +1085,7 @@
             "defn": "Um único hash que resume cada transação num bloco. Muda qualquer tx → a raiz muda."
           },
           {
-            "term": "Nonce",
+            "term": "Prova de Participação (PoS)",
             "defn": "Um número que um mineiro percorre até que o hash do bloco cumpra o alvo de dificuldade."
           },
           {
@@ -1093,7 +1093,7 @@
             "defn": "Quantos zeros iniciais o hash tem de ter. Ajusta-se a cada 2 016 blocos para manter o tempo de bloco perto dos 10 min."
           },
           {
-            "term": "Timestamp",
+            "term": "Corte (Slashing)",
             "defn": "Hora aproximada em que o mineiro carimbou o bloco. Vive dentro do cabeçalho."
           }
         ]
@@ -1118,7 +1118,7 @@
             "defn": "Um hash curto da chave pública. Como um IBAN ou uma caixa de correio — qualquer um pode enviar para lá."
           },
           {
-            "term": "Seed phrase",
+            "term": "Frase Semente (Seed Phrase)",
             "defn": "12 ou 24 palavras inglesas comuns que codificam o segredo mestre. Regenera toda a carteira em qualquer dispositivo."
           },
           {
@@ -1143,11 +1143,11 @@
             "defn": "Como milhares de nós independentes concordam no mesmo estado da cadeia."
           },
           {
-            "term": "Proof of Work",
+            "term": "Pool de Memória",
             "defn": "Os mineiros gastam eletricidade a adivinhar nonces. Quem encontrar primeiro um hash válido ganha o direito de adicionar um bloco."
           },
           {
-            "term": "Proof of Stake",
+            "term": "Finalidade",
             "defn": "Validadores apostam tokens como garantia. Portam-se mal e a aposta é cortada. A Ethereum mudou para PoS em 2022."
           },
           {
@@ -1176,11 +1176,11 @@
         "name": "Bitcoin",
         "bricks": [
           {
-            "term": "Satoshi Nakamoto",
+            "term": "Prova de Trabalho",
             "defn": "O criador pseudónimo do Bitcoin. Publicou o whitepaper em out 2008, minerou o bloco génesis em jan 2009, desapareceu em 2010."
           },
           {
-            "term": "Whitepaper",
+            "term": "Output de Transação Não-Gasto (UTXO)",
             "defn": "O documento fundador de 9 páginas do Bitcoin. Surpreendentemente legível. Linkado na Bibliografia."
           },
           {
@@ -1188,19 +1188,19 @@
             "defn": "O número máximo absoluto de bitcoins que alguma vez existirão. Hard-coded por cada full node."
           },
           {
-            "term": "Halving",
+            "term": "Pool de Memória (Mempool)",
             "defn": "A cada ~4 anos a recompensa de bloco reduz a metade. Agenda o decaimento da oferta; último halving esperado por volta de 2140."
           },
           {
-            "term": "UTXO",
+            "term": "Nó Completo",
             "defn": "Unspent Transaction Output. O Bitcoin segue \"pedaços de moeda não gastos\", não saldos de conta."
           },
           {
-            "term": "Bitcoin Script",
+            "term": "Nó SPV",
             "defn": "A linguagem de scripting intencionalmente limitada do Bitcoin. Não Turing-completa — sem ciclos, sem estado persistente."
           },
           {
-            "term": "Lightning Network",
+            "term": "Taxa de Mining",
             "defn": "Uma rede Layer-2 em cima do Bitcoin para micropagamentos rápidos e baratos. Liquida-se de volta na L1 periodicamente."
           },
           {
@@ -1213,7 +1213,7 @@
         "name": "Ethereum",
         "bricks": [
           {
-            "term": "Ethereum",
+            "term": "Conta de Propriedade Externa (EOA)",
             "defn": "A primeira blockchain programável. Lançada em 2015 pelo Vitalik Buterin. Onde os smart contracts se tornaram práticos."
           },
           {
@@ -1221,7 +1221,7 @@
             "defn": "Ethereum Virtual Machine. O computador global que executa smart contracts de forma idêntica em cada nó."
           },
           {
-            "term": "Smart contract",
+            "term": "Gas",
             "defn": "Código armazenado numa blockchain que corre deterministicamente quando chamado. Os dados SÃO o código SÃO as regras."
           },
           {
@@ -1229,7 +1229,7 @@
             "defn": "A unidade que mede trabalho computacional na EVM. Cada operação custa gas; pagas pelo que usas."
           },
           {
-            "term": "Gwei",
+            "term": "ABI (Interface Binária de Aplicação)",
             "defn": "1 gwei = 0,000 000 001 ETH. A unidade em que os preços de gas são cotados."
           },
           {
@@ -1241,11 +1241,11 @@
             "defn": "Uma conta controlada por código, não por uma chave. Guarda o estado de um smart contract. Não consegue iniciar transações por si só."
           },
           {
-            "term": "EIP-1559",
+            "term": "Contrato de Proxy",
             "defn": "A atualização ao mercado de taxas de 2021. A base fee é queimada, a tip opcional vai para o validador."
           },
           {
-            "term": "The Merge",
+            "term": "Oráculo",
             "defn": "Set 2022 — a Ethereum trocou de PoW para PoS. Cortou o seu uso de energia em 99,95%."
           }
         ]
@@ -1254,11 +1254,11 @@
         "name": "Ecossistema Web3",
         "bricks": [
           {
-            "term": "dApp",
+            "term": "Finanças Descentralizadas (DeFi)",
             "defn": "Aplicação descentralizada — um frontend a falar com smart contracts on-chain em vez de um servidor de empresa."
           },
           {
-            "term": "DeFi",
+            "term": "NFT",
             "defn": "Finanças Descentralizadas. Empréstimo, trading, derivados a correrem inteiramente em smart contracts."
           },
           {
@@ -1270,15 +1270,15 @@
             "defn": "Organização Autónoma Descentralizada. Governação por smart contract + votos de tokens em vez de uma direção."
           },
           {
-            "term": "ERC-20",
+            "term": "Stablecoin",
             "defn": "O standard da Ethereum para tokens fungíveis (cada USDC, cada DAI, cada LINK)."
           },
           {
-            "term": "ERC-721",
+            "term": "AMM (Criador de Mercado Automatizado)",
             "defn": "O standard da Ethereum para tokens não-fungíveis (NFTs)."
           },
           {
-            "term": "Stablecoin",
+            "term": "Pool de Liquidez",
             "defn": "Um token indexado a um ativo estável, normalmente o dólar dos EUA. USDC, USDT, DAI."
           },
           {
@@ -1286,7 +1286,7 @@
             "defn": "Um serviço que traz dados off-chain para a cadeia (preços, resultados desportivos, meteorologia). A Chainlink é o fornecedor principal."
           },
           {
-            "term": "IPFS",
+            "term": "Abstração de Contas",
             "defn": "InterPlanetary File System. Armazenamento descentralizado endereçado por conteúdo, frequentemente usado para alojar metadata de NFTs."
           }
         ]
@@ -1295,7 +1295,7 @@
         "name": "Tendências Futuras",
         "bricks": [
           {
-            "term": "Layer 1",
+            "term": "Prova de Conhecimento Zero",
             "defn": "Uma blockchain de camada base (Bitcoin, Ethereum, Solana). Onde acontece o consenso + liquidação final."
           },
           {
@@ -1307,7 +1307,7 @@
             "defn": "Uma L2 que agrupa transações off-chain e publica uma prova comprimida de volta na L1."
           },
           {
-            "term": "ZK proof",
+            "term": "Prova ZK",
             "defn": "Prova de Conhecimento Zero. Prova que uma afirmação é verdadeira sem revelar os dados subjacentes."
           },
           {
@@ -1331,7 +1331,7 @@
     }
   },
   "assignment": {
-    "title": "Trabalho #1 — Poderá uma blockchain resolver isto?",
+    "title": "Trabalho #1 — Poderia uma blockchain resolver isto?",
     "meta": [
       "Individual",
       "1 página",
@@ -1339,19 +1339,19 @@
       "entrega Ter 17 Nov 23:59"
     ],
     "framing": "Escolhe um problema — real ou inventado/fictício — e argumenta se uma blockchain é uma boa forma de o resolver.",
-    "grading": "Avaliamos como raciocinas sobre o problema, a solução e a tecnologia em conjunto, não o sim/não. Um bem-argumentado \"não, uma base de dados chega\" vale tanto como um sim.",
+    "grading": "Avaliamos como raciocinas sobre o problema, a solução e a tecnologia em conjunto, não o sim/não. Um 'não, uma base de dados chega' bem argumentado pontua tão bem quanto um sim.",
     "parts": [
       {
         "title": "Enunciado do problema",
-        "desc": "Quem é afetado, o que corre mal hoje, e porque é que a confiança ou a coordenação estão no cerne disto."
+        "desc": "Quem é afetado, o que corre mal hoje, e por que a confiança ou coordenação está no centro do problema."
       },
       {
-        "title": "Poderá uma blockchain resolvê-lo?",
-        "desc": "Como funcionaria uma abordagem baseada em blockchain, em linguagem simples — ou porque não funcionaria. Quem operaria a rede e quem a usaria?"
+        "title": "Uma blockchain poderia resolver?",
+        "desc": "Como funcionaria uma abordagem baseada em blockchain, em linguagem simples — ou por que não funcionaria. Quem geriria a rede e quem a usaria?"
       },
       {
         "title": "Prós e contras",
-        "desc": "O que uma blockchain acrescenta genuinamente aqui — e quanto custa. Uma folha de cálculo ou um intermediário de confiança resolveriam o problema?"
+        "desc": "O que uma blockchain acrescenta genuinamente aqui — e o que custa. Uma folha de cálculo ou um intermediário de confiança fariam o trabalho?"
       }
     ],
     "rules": [
@@ -1361,18 +1361,18 @@
       },
       {
         "emoji": "✅",
-        "text": "Pontos em lista são aceitáveis"
+        "text": "Pontos de tópico são aceitáveis"
       },
       {
         "emoji": "📤",
-        "text": "Submete em PDF no Moodle"
+        "text": "Submeter como PDF no Moodle"
       }
     ],
     "seedsLabel": "Precisas de uma ideia?",
     "seeds": [
       {
         "emoji": "🚚",
-        "title": "Fraude na cadeia de abastecimento"
+        "title": "Fraude na cadeia de fornecimento"
       },
       {
         "emoji": "🎓",
@@ -1388,7 +1388,7 @@
       },
       {
         "emoji": "🎟️",
-        "title": "Revenda especulativa de bilhetes"
+        "title": "Revenda de bilhetes (scalping)"
       }
     ]
   }

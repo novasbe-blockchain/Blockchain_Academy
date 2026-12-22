@@ -115,14 +115,14 @@
   "discussion": {
     "badge": "💬 Class discussion",
     "duration": "10 min",
-    "title": "Discussão: aplicar a estrutura a um exemplo, em conjunto",
-    "lead": "Escolham, em turma, UM exemplo partilhado — o rasto QR do frango biológico da Carrefour, ou o seguro de atraso de voos — e percorram-no pelas oito perguntas do slide anterior, ao vivo e em voz alta.",
+    "title": "Discussão: aplica o framework a um exemplo juntos",
+    "lead": "Escolhe UM exemplo partilhado como turma — o trilho de QR de frango biológico da Carrefour, ou seguro de atraso de voo — e percorre o framework.",
     "questions": [
-      "Respondam a cada uma das oito perguntas para o exemplo com a resposta honesta, não a desejada. Onde é que a turma discorda, e porquê?",
+      "Responde a cada uma das oito perguntas para o exemplo com a resposta honesta, não a esperançosa.",
       "Land on a verdict — ✅ smart contract · ⚠️ hybrid · ❌ database — then say in two sentences why a sceptical CFO should believe it.",
-      "Identifiquem o ponto mais fraco do desenho: a fonte de dados, o enquadramento jurídico, a admin key, ou os parceiros que têm de aderir?"
+      "Nomeia o ponto mais fraco no design: o feed de dados, o invólucro legal, a chave de admin, ou outra coisa."
     ],
-    "note": "Estas são as perguntas a fazer sobre qualquer contrato, incluindo aquele, em funcionamento, para o qual vão enviar uma transação no trabalho da Secção 8."
+    "note": "Estas são as perguntas a fazer de qualquer contrato, incluindo o ao vivo que vais enviar uma transação na Secção 5."
   },
   "decisionYes": {
     "heading": "Quando os Smart Contracts Fazem Sentido ✅",
@@ -831,7 +831,7 @@
     ]
   },
   "keyPoints": {
-    "s4-decision-intro": "Os projetos de blockchain mais caros falharam logo na primeira pergunta: isto precisava mesmo de uma blockchain?",
+    "s4-decision-intro": "Os projetos de blockchain mais caros falharam na primeira pergunta: isto precisava de uma blockchain?",
     "s4-decision-chart": "Most paths end at a database — a smart contract is the answer only when every cheaper option falls short.",
     "s4-decision-flow": "Answered honestly, most ideas land on 'hybrid' or 'database' — that is a good outcome, not a failure.",
     "s4-decision-yes": "Many parties, no trusted referee, value in automation and shared truth — when all three hold, the engineering cost pays off.",
@@ -839,14 +839,14 @@
     "s4-case-success": "Estonia won by treating blockchain as boring infrastructure for integrity — not as a product to sell.",
     "s4-case-sc-fail": "The DAO's use case fit blockchain perfectly; one bug drained $60M because code is enforced even when it is wrong.",
     "s4-case-org-fail": "ASX spent $255M on a blockchain for a problem one trusted party already solved — the framework would have said no on day one.",
-    "s4-adoption-intro": "A adoção é uma mudança organizacional; são as equipas de estratégia, jurídico e risco que decidem o resultado.",
+    "s4-adoption-intro": "A adoção é uma mudança organizacional; as equipas de estratégia, legal e risco decidem o resultado.",
     "s4-adoption-strategy": "Começa pelo problema de negócio e pelas partes que têm de aderir; uma blockchain a que ninguém adere é uma base de dados cara.",
-    "s4-adoption-tech": "A chain elimina um intermediário, não o teu departamento de TI.",
-    "s4-adoption-legal": "Combina o código com um acordo jurídico normal; os tribunais fazem cumprir contratos, não código.",
-    "s4-adoption-risk": "Auditorias, timelocks e caminhos de atualização são o preço de código que não podes corrigir.",
-    "s4-adoption-finance": "Custo inicial elevado, custo marginal baixo; as poupanças só chegam se a rede for usada.",
-    "s4-adoption": "A árvore de decisão pergunta se um smart contract poderia funcionar; estas três verificações perguntam se a tua organização o deve construir.",
-    "s4-opps-challenges": "A velocidade de liquidação e os fluxos de caixa programáveis são ganhos mensuráveis; escala, interoperabilidade e usabilidade são problemas que nenhuma empresa resolve sozinha.",
+    "s4-adoption-tech": "A chain remove um intermediário, não o teu departamento de IT.",
+    "s4-adoption-legal": "Junta o código a um acordo legal normal; os tribunais aplicam contratos, não código.",
+    "s4-adoption-risk": "Auditorias, timelocks e caminhos de atualização são o preço do código que não podes corrigir.",
+    "s4-adoption-finance": "Custo inicial elevado, custo marginal baixo; a poupança chega apenas se a rede for usada.",
+    "s4-adoption": "A árvore de decisão pergunta se um smart contract poderia funcionar; estas três verificações perguntam se a tua organização está pronta.",
+    "s4-opps-challenges": "A velocidade de liquidação e os fluxos de caixa programáveis são ganhos mensuráveis; a escala, a interoperabilidade e o enquadramento regulatório ainda estão em evolução.",
     "s4-strategies": "A vantagem vem da rede, não da tecnologia; o código está aberto a todos os concorrentes."
   }
 }

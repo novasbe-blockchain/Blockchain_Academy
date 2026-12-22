@@ -17,7 +17,7 @@
     "s1-chain": "Ligar Blocos",
     "s1-cascade": "A Cascata",
     "s1-network": "A Rede",
-    "s1-control": "Quem o Controla?",
+    "s1-control": "Quem Controla?",
     "s1-network-sort": "Ordenar os Sistemas",
     "s1-consensus": "Consenso",
     "s1-protocols": "O Zoo de Protocolos",
@@ -385,25 +385,25 @@
         "desc": "Uma rede distribuída mais uma forma de os pares concordarem em qual é a cadeia verdadeira."
       }
     ],
-    "note": "Estas são formas de rede — onde estão as máquinas. Quem está realmente no controlo é uma questão separada, que resolvemos a seguir."
+    "note": "Estas são formas de rede — onde ficam as máquinas. Quem tem realmente o controlo é uma questão separada, que abordamos a seguir."
   },
   "control": {
-    "heading": "Quem o Controla?",
-    "lead": "Acabou de ver onde estão as máquinas — a forma da rede. Essa é uma questão diferente de quem está realmente no comando. Um sistema pode funcionar em milhares de máquinas e ainda assim ser controlado por uma única empresa.",
+    "heading": "Quem Controla?",
+    "lead": "Acabaste de ver onde ficam as máquinas — a forma da rede. Isso é diferente de quem está realmente a tomar as decisões. Um sistema pode correr em milhares de máquinas e ainda assim ser controlado por uma única empresa.",
     "calloutTitle": "Forma não é controlo",
-    "calloutBody": "A descentralização tem que ver com poder, não com geografia. A verdadeira questão não é em quantos computadores um sistema funciona — é se alguma entidade isolada pode alterar as regras, congelar a sua conta ou desligá-lo.",
+    "calloutBody": "A descentralização é sobre poder, não sobre geografia. A verdadeira pergunta não é em quantos computadores um sistema corre — é se uma única parte pode alterar as regras, congelar a tua conta ou desligá-lo.",
     "cards": {
       "centralized": {
         "label": "Controlo centralizado",
-        "desc": "Uma empresa ou autoridade está no comando. Pode alterar as regras, congelar fundos, censurar transações ou encerrar tudo. Está a confiar que se comportará bem."
+        "desc": "Uma empresa ou autoridade está encarregue. Pode alterar as regras, congelar fundos, censurar transações ou encerrar tudo. Estás a confiar que ela se comporta bem."
       },
       "decentralized": {
         "label": "Controlo descentralizado",
-        "desc": "Nenhuma entidade isolada pode fazer essas coisas sozinha. O poder está distribuído por muitos participantes independentes, e as regras só mudam por amplo acordo. Confia no sistema, não numa empresa."
+        "desc": "Nenhuma parte singular pode fazer essas coisas sozinha. O poder está distribuído por muitos participantes independentes, e as regras só mudam com amplo acordo. Confias no sistema, não numa empresa."
       }
     },
-    "distributedTitle": "Onde se encaixa o distribuído?",
-    "distributedBody": "Distribuído descreve a forma — o trabalho espalhado por muitas máquinas. É geralmente a base sobre a qual a descentralização assenta, mas, por si só, não garante descentralização. A Google está distribuída por enormes centros de dados, mas uma única empresa controla tudo. O Bitcoin é distribuído E descentralizado: muitas máquinas, ninguém no comando.",
+    "distributedTitle": "Onde encaixa o distribuído?",
+    "distributedBody": "Distribuído descreve a forma — o trabalho espalhado por muitas máquinas. É normalmente a base sobre a qual a descentralização é construída, mas por si só não garante descentralização. A Google é distribuída por enormes centros de dados, mas uma única empresa controla tudo. O Bitcoin é distribuído E descentralizado: muitas máquinas, ninguém a tomar decisões.",
     "tableHeaders": {
       "system": "Sistema",
       "control": "Controlo",
@@ -414,7 +414,7 @@
         "system": "Banco",
         "kind": "centralized",
         "control": "Centralizado",
-        "shape": "Funciona nos seus próprios servidores"
+        "shape": "Corre nos seus próprios servidores"
       },
       {
         "system": "Google",
@@ -429,7 +429,7 @@
         "shape": "Distribuído por muitos nós independentes"
       }
     ],
-    "closing": "Agora experimente — ordene estes sistemas por quem está realmente no controlo."
+    "closing": "Agora és tu — ordena estes sistemas por quem está realmente a controlar."
   },
   "networkTopo": {
     "ariaSuffix": "topologia de rede",
@@ -609,20 +609,20 @@
     "txPlural": "txs"
   },
   "wallet": {
-    "headPrefix": "Conheça ",
-    "headBrand": "a Sua Nova Carteira",
-    "lead": "Uma carteira não guarda as suas moedas. Guarda as chaves criptográficas que provam que controla um endereço na blockchain. Não precisa da maior marca — precisa de uma que seja aberta, segura e fácil. Aqui estão duas de que gostamos.",
+    "headPrefix": "Conhece ",
+    "headBrand": "A Tua Nova Carteira",
+    "lead": "Uma carteira não guarda as tuas moedas. Guarda as chaves criptográficas que provam que controlas um endereço na chain. Não precisas da maior marca — precisas de uma que seja aberta, segura e fácil. Aqui estão duas de que gostamos.",
     "rabby": {
       "name": "Rabby",
-      "tag": "Primeiro no navegador · open source",
-      "body": "Uma extensão de navegador que lhe mostra exatamente o que cada transação vai fazer antes de assinar — e avisa-o se algo parecer uma burla. A melhor forma de criar hábitos seguros.",
+      "tag": "Primeira no browser · código aberto",
+      "body": "Uma extensão de browser que te mostra exatamente o que cada transação vai fazer antes de assinares — e avisa-te se algo parece uma burla. A melhor forma de criar hábitos seguros.",
       "cta": "Obter Rabby",
       "url": "https://rabby.io"
     },
     "zerion": {
       "name": "Zerion",
-      "tag": "Primeiro no telemóvel · feito em Lisboa 🇵🇹",
-      "body": "Uma aplicação de telemóvel simples que é ao mesmo tempo uma carteira e uma vista de portefólio — a forma mais amigável de levar cripto no bolso. Bónus: a equipa está sediada aqui mesmo em Portugal.",
+      "tag": "Primeiro no móvel · criado em Lisboa 🇵🇹",
+      "body": "Uma aplicação limpa para telemóvel que é ao mesmo tempo carteira e vista de portfólio — a forma mais amigável de levar cripto no bolso. Bónus: a equipa está sediada aqui em Portugal.",
       "cta": "Obter Zerion",
       "url": "https://zerion.io"
     },
@@ -635,43 +635,43 @@
     "compare": [
       {
         "feature": "Melhor em",
-        "rabby": "Portátil / navegador",
+        "rabby": "Computador / browser",
         "zerion": "Telemóvel"
       },
       {
-        "feature": "Parece",
-        "rabby": "Um cockpit que prioriza a segurança",
-        "zerion": "Uma aplicação bancária simples"
+        "feature": "Parece-se com",
+        "rabby": "Um cockpit orientado para a segurança",
+        "zerion": "Uma aplicação bancária limpa"
       },
       {
         "feature": "Destaque",
-        "rabby": "Mostra o que está a assinar",
-        "zerion": "Carteira + portefólio num só"
+        "rabby": "Mostra o que estás a assinar",
+        "zerion": "Carteira + portfólio numa só"
       },
       {
-        "feature": "Open source",
+        "feature": "Código aberto",
         "rabby": "Sim",
         "zerion": "Sim"
       }
     ],
-    "bothNote": "Ambas são de auto-custódia — as suas chaves, as suas moedas — e ambas funcionam em Ethereum e chains semelhantes, incluindo as testnets que vamos usar no trabalho prático. Escolha a que melhor se adequa à forma como a vai usar. Pode até experimentar as duas.",
-    "basicsHead": "O Que uma Carteira Faz Realmente",
-    "basicsLead": "Seja qual for a que escolher, todas as carteiras fazem as mesmas três coisas. É este todo o trabalho.",
+    "bothNote": "Ambas são self-custody — as tuas chaves, as tuas moedas — e ambas funcionam no Ethereum e cadeias semelhantes, incluindo as testnets que usaremos na atividade prática. Escolhe a que melhor se adapta à forma como a vais usar. Podes até experimentar as duas.",
+    "basicsHead": "O Que Uma Carteira Realmente Faz",
+    "basicsLead": "Independentemente da que escolheres, qualquer carteira faz as mesmas três coisas. Este é o trabalho todo.",
     "ctaCaptionA": "Aprofundamos carteiras, chaves e assinaturas no",
     "ctaCaptionCourse": "Curso 2 — Smart Contracts",
-    "ctaCaptionB": ". Por agora: instale uma, explore, veja qual o aspeto de um endereço.",
+    "ctaCaptionB": ". Por agora: instala uma, explora, vê como é um endereço.",
     "facts": [
       {
         "tag": "Guarda",
-        "body": "As suas chaves privadas — não as suas moedas. As moedas vivem na blockchain; a carteira apenas prova quem as controla."
+        "body": "As tuas chaves privadas — não as tuas moedas. As moedas vivem na chain; a carteira apenas prova quem as controla."
       },
       {
         "tag": "Assina",
-        "body": "Transações, usando a sua chave privada — o equivalente criptográfico de uma assinatura que diz \"isto vem de mim\"."
+        "body": "Transações, usando a tua chave privada — o equivalente criptográfico de uma assinatura que diz \"isto é de mim\"."
       },
       {
         "tag": "Liga",
-        "body": "A si a dApps — DeFi, NFTs, jogos on-chain, qualquer coisa que viva em Ethereum e chains semelhantes."
+        "body": "Tu às dApps — DeFi, NFTs, jogos on-chain, tudo o que vive no Ethereum e cadeias semelhantes."
       }
     ]
   },

@@ -33,7 +33,7 @@
         "level": "O mais fraco"
       },
       {
-        "label": "Oracle",
+        "label": "Oráculo",
         "guard": "De poucos a algumas dezenas de nós",
         "level": "Mais forte"
       },
@@ -145,7 +145,7 @@
     },
     "items": [
       {
-        "title": "MEV — Maximal Extractable Value",
+        "title": "MEV — Valor Máximo Extraível",
         "what": "Os produtores de blocos reordenam transações por lucro",
         "why": "Escolhem que transações entram e por que ordem, por isso podem fazer front-run ou sandwich a uma operação à espera na mempool.",
         "fix": "Encaminhamento privado de transações (Flashbots Protect), commit-reveal, DEXs de leilão em lote (CoW Protocol).",
@@ -282,7 +282,7 @@
     "phases": {
       "upfront": "Inicial",
       "upfrontNote": "antes do lançamento",
-      "deploy": "Deploy",
+      "deploy": "Implementar",
       "deployNote": "a parte barata",
       "ongoing": "Contínuo",
       "ongoingNote": "após o lançamento, enquanto o contrato correr"
@@ -452,7 +452,7 @@
       "logicOld": "Lógica v1",
       "logicNew": "Lógica v2",
       "logicNote": "as regras; podem ser trocadas",
-      "admin": "Admin key",
+      "admin": "Chave de admin",
       "adminNote": "quem a tiver pode apontar o proxy para novas regras"
     },
     "demo": {
@@ -499,7 +499,7 @@
         "whoLabel": "Quem autoriza a atualização?",
         "options": [
           {
-            "label": "Admin key",
+            "label": "Chave de admin",
             "rule": "1 assinatura",
             "note": "Uma única chave decide. Rápido, mas é um ponto único de falha: quem a roubar ou usar mal muda as regras de imediato."
           },
